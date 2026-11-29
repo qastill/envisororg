@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Envisor Consulting — Company Profile</title>
+<meta name="description" content="Envisor Consulting company profile: services, leadership, twelve energy experts across four countries and 74 projects in solar, storage, wind, hydro, grid, transformers, efficiency, policy and strategy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--ivory:#F4EFE4;--paper:#FBF8F2;--ink:#0E1726;--muted:#5C6370;--navy:#0E1726;--navy-2:#16233A;--gold:#C5A15A;--champagne:#E3CB95;--gold-ink:#94713A;--line:rgba(14,23,38,.12);--font-d:'Cormorant Garamond',Georgia,serif;--font-b:'DM Sans',Helvetica,Arial,sans-serif}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:var(--font-b);color:var(--ink);background:#D9D4C8;font-size:9.6pt;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+
+/* Screen: show A4 sheets */
+.doc{width:210mm;margin:0 auto}
+.sheet{position:relative;width:210mm;min-height:297mm;background:var(--paper);margin:18px auto;box-shadow:0 12px 40px rgba(14,23,38,.18);padding:18mm 16mm 16mm;overflow:hidden}
+.sheet.fixed{height:297mm}
+.dl-bar{position:fixed;right:20px;bottom:20px;z-index:10;display:flex;gap:10px}
+.dl-bar a{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;padding:13px 20px;border-radius:40px;background:var(--navy);color:var(--champagne);box-shadow:0 10px 30px rgba(14,23,38,.3)}
+.dl-bar a.o{background:#fff;color:var(--gold-ink);border:1px solid var(--gold)}
+
+@page{size:A4;margin:0}
+@media print{
+  body{background:none}
+  .dl-bar{display:none}
+  .sheet{margin:0;box-shadow:none;break-after:page;page-break-after:always}
+  .sheet:last-child{break-after:auto;page-break-after:auto}
+  *{animation:none!important;transition:none!important}
+}
+
+/* Typography */
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:7.5pt;font-weight:700;letter-spacing:3pt;text-transform:uppercase;color:var(--gold-ink)}
+.eyebrow::before{content:'';width:22px;height:1px;background:var(--gold)}
+h1,h2,h3{font-family:var(--font-d);font-weight:600;line-height:1.08}
+h2.sec{font-size:30pt;margin:6px 0 4px}
+h2.sec em{font-style:italic;color:var(--gold-ink)}
+.lead{font-size:11pt;line-height:1.6;color:#2B3240;max-width:150mm}
+.muted{color:var(--muted)}
+.rule{height:1px;background:var(--line);margin:12px 0}
+.sec-no{position:absolute;right:16mm;top:16mm;font-family:var(--font-d);font-size:40pt;font-weight:600;color:rgba(197,161,90,.25);line-height:1}
+.foot{position:absolute;left:16mm;right:16mm;bottom:8mm;display:flex;justify-content:space-between;font-size:6.8pt;letter-spacing:1.4pt;text-transform:uppercase;color:#9A9FA8}
+
+/* Cover */
+.cover{background:radial-gradient(ellipse 70% 50% at 85% 10%,rgba(227,203,149,.22),transparent 60%),radial-gradient(ellipse 60% 50% at 0% 100%,rgba(197,161,90,.16),transparent 60%),linear-gradient(160deg,#16233A,#0B1220);color:#fff;padding:20mm 18mm}
+.cover .brand{display:flex;align-items:center;gap:12px}
+.cover .brand svg{width:44px;height:44px}
+.cover .brand b{font-family:var(--font-d);font-size:22pt;font-weight:600;letter-spacing:6px}
+.cover .mid{position:absolute;left:18mm;right:18mm;top:92mm}
+.cover .kicker{font-size:8pt;font-weight:700;letter-spacing:4pt;text-transform:uppercase;color:var(--champagne)}
+.cover h1{font-size:54pt;font-weight:500;margin-top:10px;line-height:1}
+.cover h1 em{font-style:italic;font-weight:600;color:var(--champagne)}
+.cover .tag{font-size:12.5pt;line-height:1.6;color:rgba(255,255,255,.78);max-width:135mm;margin-top:16px}
+.cover .flags{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.cover .flags span{display:inline-flex;align-items:center;gap:8px;font-size:8.5pt;font-weight:600;letter-spacing:.5px;padding:6px 12px 6px 7px;border-radius:30px;border:1px solid rgba(227,203,149,.35);color:#fff}
+.flags img,.flag{width:20px;height:13px;object-fit:cover;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
+.cover .bottom{position:absolute;left:18mm;right:18mm;bottom:18mm;display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid rgba(227,203,149,.3);padding-top:12px}
+.cover .bottom div{font-size:8pt;letter-spacing:2pt;text-transform:uppercase;color:rgba(255,255,255,.7);line-height:1.8}
+.cover .bottom b{color:var(--champagne);font-weight:700}
+.cover .grid-art{position:absolute;right:-30mm;top:40mm;width:150mm;height:150mm;opacity:.16}
+
+/* About / numbers */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
+.kpi{padding:12px 12px 10px;border-radius:10px;background:linear-gradient(160deg,var(--navy-2),var(--navy));color:#fff}
+.kpi b{display:block;font-family:var(--font-d);font-size:22pt;font-weight:600;line-height:1;color:var(--champagne)}
+.kpi span{display:block;font-size:6.8pt;font-weight:700;letter-spacing:1.3pt;text-transform:uppercase;color:rgba(255,255,255,.72);margin-top:6px}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.box{padding:12px 14px;border-radius:10px;background:#fff;border:1px solid var(--line)}
+.box h3{font-size:14pt;margin-bottom:4px}
+.box p{font-size:9pt;color:#3A4150}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.pillar{padding:12px;border-radius:10px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold)}
+.pillar b{display:block;font-family:var(--font-d);font-size:13pt}
+.pillar span{display:block;font-size:8.6pt;color:#3A4150;margin-top:3px}
+.toc{list-style:none;margin-top:10px;counter-reset:t}
+.toc li{display:flex;align-items:baseline;gap:10px;padding:6px 0;border-bottom:1px dashed var(--line);font-size:10pt}
+.toc li b{font-family:var(--font-d);font-size:13pt;color:var(--gold-ink);min-width:26px}
+
+/* Services */
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
+.svc .s{position:relative;padding:14px 14px 12px 14px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.svc .s .n{font-family:var(--font-d);font-size:20pt;color:rgba(197,161,90,.6);line-height:1}
+.svc .s h3{font-size:15pt;margin:4px 0 4px}
+.svc .s p{font-size:8.8pt;color:#3A4150}
+.svc .s ul{list-style:none;margin-top:6px;display:flex;flex-wrap:wrap;gap:4px}
+.svc .s li{font-size:7.4pt;font-weight:600;padding:2px 8px;border-radius:20px;background:var(--ivory);border:1px solid rgba(197,161,90,.35)}
+.svc .s .k{font-size:7pt;font-weight:700;letter-spacing:1.5pt;text-transform:uppercase;color:var(--gold-ink)}
+
+/* Capabilities */
+.caps{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:14px}
+.cap{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border-radius:12px;background:linear-gradient(160deg,var(--navy-2),var(--navy));color:#fff}
+.cap .ic{width:34px;height:34px;flex-shrink:0;color:var(--champagne)}
+.ic svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cap b{display:block;font-family:var(--font-d);font-size:12.5pt;line-height:1.1}
+.cap span{display:block;font-size:7.6pt;color:rgba(255,255,255,.7);margin-top:3px}
+.cap i{display:block;font-style:normal;font-size:7pt;font-weight:700;letter-spacing:1.2pt;text-transform:uppercase;color:var(--champagne);margin-top:5px}
+
+/* Team */
+.lead2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.ldr{display:flex;gap:14px;padding:14px;border-radius:14px;background:#fff;border:1px solid rgba(197,161,90,.45)}
+.av{width:30mm;height:30mm;flex-shrink:0;border-radius:50%;padding:3px;background:conic-gradient(from 210deg,var(--gold),var(--champagne),var(--gold-ink),var(--gold))}
+.av img,.av .ini{width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid var(--paper);background:#e9e4d8}
+.av .ini{display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,var(--navy-2),var(--navy));color:var(--champagne);font-family:var(--font-d);font-size:20pt;font-weight:600}
+.pos{display:inline-block;font-size:6.8pt;font-weight:700;letter-spacing:1.2pt;text-transform:uppercase;color:var(--champagne);background:var(--navy);padding:3px 9px;border-radius:20px}
+.ldr h3{font-size:16pt;margin:5px 0 2px}
+.role{font-size:7.4pt;font-weight:700;letter-spacing:1.2pt;text-transform:uppercase;color:var(--gold-ink)}
+.ctry{display:flex;align-items:center;gap:6px;font-size:8pt;font-weight:600;color:var(--muted);margin-top:3px}
+.ctry img{width:16px;height:10px;object-fit:cover;border-radius:1.5px;box-shadow:0 0 0 1px rgba(14,23,38,.15)}
+.ldr p{font-size:8.6pt;color:#3A4150;margin-top:5px}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:12px}
+.tm{text-align:center;padding:11px 8px 10px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.tm .av{width:20mm;height:20mm;margin:0 auto}
+.tm .av .ini{font-size:14pt}
+.tm b{display:block;font-family:var(--font-d);font-size:11.5pt;line-height:1.15;margin-top:6px}
+.tm .role{font-size:6.4pt;margin-top:3px;letter-spacing:.8pt;line-height:1.35}
+.tm .ctry{justify-content:center;font-size:7pt}
+
+/* Expert profile */
+.xp-head{display:grid;grid-template-columns:36mm 1fr;gap:14px;align-items:center;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.xp-head .av{width:36mm;height:36mm}
+.xp-head .av .ini{font-size:26pt}
+.xp-head h2{font-size:23pt;margin:4px 0 3px}
+.xp-head .brief{font-size:9.4pt;color:#2B3240;margin-top:4px}
+.deg{display:inline-block;font-size:7.6pt;font-weight:700;letter-spacing:.4pt;padding:3px 10px;border-radius:20px;background:var(--champagne);color:var(--navy);margin-top:6px}
+.spec{margin-top:10px;padding:10px 14px;border-radius:10px;background:linear-gradient(160deg,var(--navy-2),var(--navy));color:#fff}
+.spec small{display:block;font-size:6.6pt;font-weight:700;letter-spacing:2pt;text-transform:uppercase;color:var(--champagne)}
+.spec b{display:block;font-family:var(--font-d);font-size:13.5pt;font-weight:600;line-height:1.15;margin-top:2px}
+.creds{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:9px}
+.cred{padding:7px 9px;border-radius:8px;background:#fff;border:1px solid rgba(197,161,90,.4)}
+.cred b{display:block;font-size:8pt;line-height:1.25}
+.cred span{display:block;font-size:7.2pt;color:var(--muted);line-height:1.35;margin-top:2px}
+.h4{font-size:7pt;font-weight:700;letter-spacing:2pt;text-transform:uppercase;color:var(--gold-ink);margin:11px 0 5px;display:flex;align-items:center;gap:8px}
+.h4::after{content:'';flex:1;height:1px;background:var(--line)}
+.sps{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.sp{padding:8px 10px;border-radius:8px;background:#fff;border:1px solid var(--line);break-inside:avoid}
+.sp b{display:block;font-family:var(--font-d);font-size:11pt;line-height:1.15}
+.sp p{font-size:7.8pt;color:#3A4150;margin-top:2px;line-height:1.45}
+.summary{font-size:8.8pt;color:#2B3240;line-height:1.55}
+.jobs{display:grid;gap:5px}
+.job{display:grid;grid-template-columns:30mm 1fr;gap:8px;break-inside:avoid}
+.job .pd{font-size:7.2pt;font-weight:700;color:var(--gold-ink);padding-top:1px}
+.job b{font-size:8.6pt;display:block;line-height:1.3}
+.job i{font-style:normal;font-size:7.8pt;color:var(--muted);display:block}
+.pts{list-style:none;margin-top:2px}
+.pts li{position:relative;padding-left:10px;font-size:7.8pt;color:#3A4150;line-height:1.42}
+.pts li::before{content:'';position:absolute;left:0;top:5px;width:4px;height:4px;border-radius:50%;background:var(--gold)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.edu div{font-size:8pt;line-height:1.4;margin-bottom:4px}
+.edu b{display:block;font-size:8.2pt}
+.edu span{color:var(--muted);font-size:7.6pt}
+.tags{display:flex;flex-wrap:wrap;gap:4px}
+.tags span{font-size:7.2pt;font-weight:600;padding:2px 8px;border-radius:20px;background:#fff;border:1px solid rgba(197,161,90,.45)}
+
+/* Projects */
+.cat-h{display:flex;align-items:center;gap:12px;margin:14px 0 8px;padding:9px 12px;border-radius:10px;background:linear-gradient(160deg,var(--navy-2),var(--navy));color:#fff;break-after:avoid}
+.cat-h .ic{width:28px;height:28px;color:var(--champagne)}
+.cat-h b{font-family:var(--font-d);font-size:15pt;font-weight:600}
+.cat-h span{margin-left:auto;font-size:7pt;font-weight:700;letter-spacing:1.4pt;text-transform:uppercase;color:var(--champagne)}
+.pjs{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.pj{padding:9px 11px;border-radius:10px;background:#fff;border:1px solid var(--line);border-top:2.5px solid var(--gold);break-inside:avoid}
+.pj-t{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.pj h3{font-size:11.5pt;line-height:1.15}
+.yr{flex-shrink:0;font-size:7pt;font-weight:700;color:var(--navy);background:var(--champagne);padding:1px 7px;border-radius:20px}
+.loc{font-size:7.6pt;font-weight:600;color:var(--muted);margin-top:1px}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.chip{font-size:7.2pt;font-weight:700;padding:1px 7px;border-radius:20px;background:var(--navy);color:var(--champagne)}
+.chip small{font-size:6pt;letter-spacing:.8pt;text-transform:uppercase;color:rgba(255,255,255,.7);margin-right:3px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:1px 8px;margin-top:4px;font-size:7.6pt}
+.kv dt{font-size:6.4pt;font-weight:700;letter-spacing:1pt;text-transform:uppercase;color:var(--gold-ink);padding-top:1.5px}
+.kv dd{color:#2B3240}
+
+.fbody{position:relative}
+
+/* Executive brief */
+.sheet.brief{display:grid;grid-template-columns:1fr 62mm;gap:0;padding:0}
+.br-l{padding:18mm 12mm 16mm 16mm}
+.br-l h2.sec{font-size:27pt}
+.br-p{font-size:9.6pt;line-height:1.6;color:#2B3240;margin-top:9px}
+.br-p b{color:var(--ink)}
+.br-r{background:linear-gradient(180deg,#16233A,#0E1726);color:#fff;padding:18mm 9mm 16mm}
+.gl{padding:9px 0;border-bottom:1px solid rgba(227,203,149,.18)}
+.gl b{display:block;font-family:var(--font-d);font-size:22pt;font-weight:600;line-height:1;color:var(--champagne)}
+.gl span{display:block;font-size:7.4pt;letter-spacing:.6pt;color:rgba(255,255,255,.72);margin-top:3px}
+.br-flags{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
+.br-flags span{display:inline-flex;align-items:center;gap:5px;font-size:7pt;font-weight:600;padding:3px 8px 3px 4px;border-radius:20px;border:1px solid rgba(227,203,149,.35)}
+.br-flags img{width:14px;height:9px;object-fit:cover;border-radius:1px}
+.br-flags.dark span{border-color:rgba(14,23,38,.18);color:var(--ink)}
+.brief .toc{columns:2;column-gap:14px}
+.brief .toc li{break-inside:avoid;font-size:8.6pt;padding:4px 0}
+.brief .toc li b{font-size:11pt;min-width:22px}
+.brief .foot{right:70mm}
+
+/* Organogram */
+.orgc{margin-top:4px}
+.o-top{display:flex;justify-content:center}
+.on{display:flex;align-items:center;gap:9px;padding:7px 14px 7px 7px;border-radius:40px;background:var(--navy);color:#fff;min-width:62mm}
+.on img{width:30px;height:30px;border-radius:50%;object-fit:cover;border:1.5px solid var(--champagne)}
+.on small{display:block;font-size:6pt;font-weight:700;letter-spacing:1.4pt;text-transform:uppercase;color:var(--champagne)}
+.on b{display:block;font-family:var(--font-d);font-size:11.5pt;line-height:1.1}
+.on span{display:block;font-size:6.8pt;color:rgba(255,255,255,.7)}
+.on.l1{background:#1F3A5F}
+.o-v{width:1px;height:10px;background:var(--gold);margin:0 auto}
+.o-row{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:5px;padding-top:10px}
+.o-row::before{content:'';position:absolute;top:0;left:8.33%;right:8.33%;height:1px;background:var(--gold)}
+.o-col{position:relative}
+.o-col::before{content:'';position:absolute;top:-10px;left:50%;width:1px;height:10px;background:var(--gold)}
+.o-g{font-size:7pt;font-weight:700;line-height:1.25;text-align:center;padding:6px 4px;border-radius:7px;background:var(--champagne);color:var(--navy);min-height:11mm;display:flex;align-items:center;justify-content:center}
+.om{display:flex;align-items:center;gap:5px;margin-top:4px;padding:4px;border-radius:7px;background:#fff;border:1px solid var(--line)}
+.om img,.om .oi{width:20px;height:20px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.om .oi{display:flex;align-items:center;justify-content:center;background:var(--navy);color:var(--champagne);font-size:6.5pt;font-weight:700}
+.om b{display:block;font-size:6.8pt;line-height:1.2}
+.om span{display:flex;align-items:center;gap:3px;font-size:5.8pt;color:var(--muted)}
+.om span img{width:10px;height:6.5px;border-radius:0}
+
+/* Why */
+.why{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:14px;border-top:1px solid var(--line)}
+.w{padding:22px 14px 22px 0;border-bottom:1px solid var(--line)}
+.w:nth-child(odd){padding-right:18px;border-right:1px solid var(--line)}
+.w:nth-child(even){padding-left:18px}
+.wn{display:block;font-family:var(--font-d);font-size:26pt;font-weight:600;line-height:1;color:var(--gold)}
+.w b{display:block;font-family:var(--font-d);font-size:17pt;font-weight:600;margin-top:6px;line-height:1.1}
+.w p{font-size:9.6pt;line-height:1.6;color:#3A4150;margin-top:7px}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);margin-top:24px;border-radius:12px;overflow:hidden;background:var(--navy)}
+.proof div{padding:12px 14px;border-right:1px solid rgba(227,203,149,.18)}
+.proof div:last-child{border-right:none}
+.proof b{display:block;font-family:var(--font-d);font-size:20pt;color:var(--champagne);line-height:1}
+.proof span{display:block;font-size:7pt;color:rgba(255,255,255,.72);margin-top:4px}
+
+/* Solve table */
+.sol{width:100%;border-collapse:collapse;margin-top:14px;font-size:9.2pt}
+.sol th{text-align:left;font-size:6.8pt;font-weight:700;letter-spacing:1.6pt;text-transform:uppercase;color:var(--gold-ink);padding:6px 8px;border-bottom:1.5px solid var(--gold)}
+.sol td{padding:14px 8px;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.45;color:#3A4150}
+.sol td b{color:var(--ink);font-size:10pt}
+.sol .st{display:inline-block;font-size:6.4pt;font-weight:700;letter-spacing:1pt;text-transform:uppercase;padding:2px 7px;border-radius:20px;background:var(--navy);color:var(--champagne);white-space:nowrap}
+.sol .res{color:var(--ink);font-weight:600}
+.sol tr:nth-child(even) td{background:rgba(227,203,149,.08)}
+
+/* Mind map */
+.mm{width:100%;margin-top:8px}
+.mm-b{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;fill:#E3CB95}
+.mm-l{font-family:'DM Sans',sans-serif;font-size:11.5px;fill:#2B3240}
+.mm-c{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:700;letter-spacing:3px;fill:#0E1726}
+.mm-cs{font-family:'DM Sans',sans-serif;font-size:8.5px;font-weight:700;letter-spacing:2px;fill:#0E1726;text-transform:uppercase}
+
+/* Charts */
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.chb{padding:10px 12px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.ch-h{font-size:7pt;font-weight:700;letter-spacing:1.6pt;text-transform:uppercase;color:var(--gold-ink);margin-bottom:6px}
+.dn{display:grid;grid-template-columns:34mm 1fr;gap:8px;align-items:center}
+.dn svg,.dn2 svg{width:100%}
+.dn2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dn2>div{display:grid;grid-template-columns:20mm 1fr;gap:6px;align-items:center}
+.dn-n{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;fill:#0E1726}
+.dn-s{font-family:'DM Sans',sans-serif;font-size:7px;font-weight:700;letter-spacing:1.5px;fill:#94713A}
+.lg{list-style:none}
+.lg li{display:grid;grid-template-columns:8px 1fr auto;gap:5px;align-items:center;font-size:6.9pt;line-height:1.5;color:#2B3240}
+.lg i{width:8px;height:8px;border-radius:2px}
+.lg b{font-weight:700}
+.lg small{color:var(--muted);font-weight:600}
+.hist{width:100%}
+.ch-v{font-family:'DM Sans',sans-serif;font-size:9px;font-weight:700;fill:#0E1726}
+.ch-x{font-family:'DM Sans',sans-serif;font-size:8.5px;fill:#5C6370}
+.ch-note{font-size:6.8pt;color:var(--muted);margin-top:4px}
+.capx{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.capx>div{padding:9px 8px;border-radius:10px;background:var(--navy);color:#fff}
+.capx .ic{display:block;width:22px;height:22px;color:var(--champagne)}
+.capx b{display:block;font-family:var(--font-d);font-size:14pt;line-height:1;margin-top:5px;color:var(--champagne)}
+.capx span{display:block;font-size:6.6pt;color:rgba(255,255,255,.72);margin-top:3px}
+.capx .rng{background:var(--champagne);color:var(--navy);display:flex;flex-direction:column;justify-content:center}
+.capx .rng b{color:var(--navy);font-size:11pt}
+.capx .rng span{color:rgba(14,23,38,.7)}
+
+/* Maps */
+.mapbox{position:relative;margin-top:10px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.mapbox img,.mapbox svg,.mapw img,.mapw svg{display:block;width:100%}
+.mapbox svg,.mapw svg{position:absolute;inset:0;height:100%}
+.mp-n{font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;fill:#E3CB95}
+.mp-l{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;fill:#2B3240;paint-order:stroke;stroke:#F7F3EA;stroke-width:3px}
+.maprow{display:grid;grid-template-columns:1.6fr 1fr;gap:10px;margin-top:10px;align-items:start}
+.mapw{position:relative;border-radius:12px;overflow:hidden}
+.mapleg{padding:2px 2px}
+.ml{display:flex;justify-content:space-between;font-size:8pt;padding:3px 0;border-bottom:1px dashed var(--line)}
+.ml b{font-weight:700}
+/* Partners & back */
+.wms{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:12px}
+.wm{display:flex;align-items:center;justify-content:center;text-align:center;min-height:15mm;padding:6px;border-radius:10px;background:#fff;border:1px solid var(--line);font-family:var(--font-d);font-size:11.5pt;font-weight:700;color:#2B3240;line-height:1.15}
+.back{background:linear-gradient(160deg,#16233A,#0B1220);color:#fff}
+.back h2{font-size:38pt;font-weight:500;line-height:1.05}
+.back h2 em{font-style:italic;color:var(--champagne)}
+.contact{display:grid;gap:10px;margin-top:22px;max-width:120mm}
+.contact div{padding:12px 16px;border-radius:12px;border:1px solid rgba(227,203,149,.3)}
+.contact small{display:block;font-size:7pt;font-weight:700;letter-spacing:2pt;text-transform:uppercase;color:var(--champagne)}
+.contact b{display:block;font-size:13pt;font-weight:600;margin-top:2px}
+.disc{position:absolute;left:18mm;right:18mm;bottom:18mm;font-size:7.4pt;line-height:1.6;color:rgba(255,255,255,.55)}
+</style>
+</head>
+<body>
+<div class="dl-bar"><a class="o" href="index.html">&larr; Website</a><a href="Envisor-Company-Profile.pdf" download>Download PDF &#8595;</a></div>
+<div class="doc" id="doc"></div>
+<script src="experts.js"></script>
+<script>
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(function(){
+  function esc(t){var d=document.createElement('div');d.textContent=t==null?'':String(t);return d.innerHTML}
+  var NAT={ID:'Indonesia',MY:'Malaysia',PH:'Philippines',KH:'Cambodia'};
+  function flag(c){c=c||'ID';return '<img src="flags/'+c.toLowerCase()+'.svg" alt="">'}
+  function av(e){return '<div class="av">'+(e.img?'<img src="'+e.img+'" alt="">':'<div class="ini">'+esc(e.ini||'')+'</div>')+'</div>'}
+  function cat(x){if(x.cat)return x.cat;var t=x.t;
+    if(/Floating PV/i.test(t))return 'Floating PV';if(/Hybrid|BESS/i.test(t))return 'Hybrid & BESS';if(/Wind/i.test(t))return 'Wind';
+    if(/Hydro/i.test(t))return 'Hydro';if(/Transformer/i.test(t))return 'Transformer & OLTC';if(/PV/i.test(t))return 'Solar PV';return 'Studies & Consulting'}
+  function year(y){var m=String(y).match(/\d{4}/);return m?+m[0]:0}
+  var W='M-24 38c4-3 8-3 12 0s8 3 12 0 8-3 12 0 8 3 12 0 8-3 12 0 8 3 12 0 8-3 12 0';
+  var ICON={
+    'Solar PV':'<g class="a-spin" style="transform-origin:35px 12px"><circle cx="35" cy="12" r="4.5"/><path d="M35 3.5v2.5M35 18v2.5M26.5 12H29M41 12h2.5M29 6l1.8 1.8M39.2 16.2L41 18M29 18l1.8-1.8M39.2 7.8L41 6"/></g><path d="M6 42l6-16h24l-6 16z"/><path d="M9 34h24M20 26l-5 16M28 26l-5 16"/>',
+    'Floating PV':'<path d="M10 30l4-11h22l-4 11z"/><path d="M12 24.5h22M22 19l-4 11M29 19l-4 11"/><g class="a-wave"><path d="'+W+'"/><path d="'+W.replace('38','44')+'" opacity=".6"/></g>',
+    'Hybrid & BESS':'<rect x="8" y="14" width="30" height="22" rx="3"/><path d="M38 21h3v8h-3"/><rect class="a-fill" x="12" y="18" width="6" height="14" rx="1" fill="currentColor" stroke="none"/><rect class="a-fill d2" x="20" y="18" width="6" height="14" rx="1" fill="currentColor" stroke="none"/><rect class="a-fill d3" x="28" y="18" width="6" height="14" rx="1" fill="currentColor" stroke="none"/><path d="M22 4l-3 6h5l-3 6" class="a-zap"/>',
+    'Wind':'<path d="M24 22v22M19 44h10"/><g class="a-spin a-fast" style="transform-origin:24px 20px"><circle cx="24" cy="20" r="2.2"/><path d="M24 17.8V4M26 21.2l11.8 6.8M22 21.2L10.2 28"/></g>',
+    'Hydro':'<path d="M5 8h13l6 32H5z"/><path d="M9 16h9M9 24h11M9 32h12"/><g class="a-drop"><path d="M32 12c0 0-3 4-3 6a3 3 0 0 0 6 0c0-2-3-6-3-6z"/></g><g class="a-drop d2"><path d="M39 10c0 0-2.5 3.4-2.5 5a2.5 2.5 0 0 0 5 0c0-1.6-2.5-5-2.5-5z"/></g><path d="M26 44c3-2 6-2 9 0s6 2 9 0"/>',
+    'Transformer & OLTC':'<rect x="9" y="14" width="30" height="24" rx="2"/><path d="M15 38v5M33 38v5M14 8v6M24 8v6M34 8v6"/><path class="a-zap" d="M25 18l-5 8h6l-4 8"/>',
+    'Grid, Metering & Analytics':'<path d="M15 44L20 8h8l5 36M17.5 26h13M16 35h16M20 8l-8 6h24l-8-6M18 26l12 9M30 26l-12 9"/><path class="a-flow" d="M2 14h10M36 14h10"/>',
+    'Geothermal & O&G':'<path class="a-flick" d="M24 6c6 8 10 12 10 20a10 10 0 0 1-20 0c0-5 3-8 5-11 1 4 3 5 5 6 0-5-2-9 0-15z"/><path d="M8 44h32"/>',
+    'Policy, Regulation & ESG':'<path d="M24 8v34M15 42h18"/><circle cx="24" cy="8" r="2"/><g class="a-tilt" style="transform-origin:24px 13px"><path d="M9 13h30"/><path d="M9 13l-5 11h10zM39 13l-5 11h10z"/></g>',
+    'Strategy & Transformation':'<path d="M6 43h36"/><rect class="a-bar" x="10" y="29" width="6" height="14" rx="1"/><rect class="a-bar d2" x="20" y="21" width="6" height="22" rx="1"/><rect class="a-bar d3" x="30" y="13" width="6" height="30" rx="1"/><path d="M8 24l10-8 8 4 13-12M33 8h6v6"/>',
+    'Energy Efficiency & Audit':'<path d="M7 34a17 17 0 0 1 34 0"/><path d="M11 34h26M24 17v3M12 22l2 2M36 22l-2 2"/><g class="a-needle" style="transform-origin:24px 34px"><path d="M24 34V21"/></g><circle cx="24" cy="34" r="2.4" fill="currentColor"/><path d="M15 42h18"/>',
+    'Studies & Consulting':'<circle class="a-pulse" cx="21" cy="21" r="11"/><path d="M29 29l12 12"/>'
+  };
+
+  function icon(c){return '<svg viewBox="0 0 48 48" aria-hidden="true">'+(ICON[c]||ICON['Studies & Consulting'])+'</svg>'}
+  var TAG={'Hybrid & BESS':'Battery storage & hybrid power plants','Solar PV':'Ground-mounted, rooftop & C&I solar','Floating PV':'Reservoir & lake-based solar','Strategy & Transformation':'Corporate strategy & value chains','Energy Efficiency & Audit':'Industrial, water & resource audits','Grid, Metering & Analytics':'Planning, metering & grid studies','Wind':'Wind resource & plant design','Geothermal & O&G':'Geothermal, oil & gas economics','Policy, Regulation & ESG':'Energy law, climate policy & ESG','Transformer & OLTC':'Power transformers & tap changers','Hydro':'Mini & run-of-river hydro','Studies & Consulting':'Technical studies & advisory'};
+
+  // ---------- data ----------
+  var ORDER=['qh','rm'].concat(EXPERT_ORDER.filter(function(i){return i!=='qh'&&i!=='rm'}));
+  var all=[];EXPERT_ORDER.forEach(function(id){(EXPERTS[id].projects||[]).forEach(function(p){all.push({p:p,c:cat(p)})})});
+  all.sort(function(a,b){return year(b.p.y)-year(a.p.y)});
+  var pv=0,bess=0,wh=0,countries={};
+  all.forEach(function(r){var p=r.p;pv+=p.pv||0;bess+=p.bess||0;wh+=p.mw||0;
+    String(p.loc).split(/,|&/).forEach(function(l){l=l.trim();var m=l.match(/New Zealand|China|Malaysia|Australia|Taiwan|United States|Switzerland|Cambodia|Philippines/);if(m)countries[m[0]]=1;else if(!/remote/i.test(l))countries.Indonesia=1})});
+  var nC=Object.keys(countries).length;
+  var cmap={};all.forEach(function(r){(cmap[r.c]=cmap[r.c]||[]).push(r)});
+  var cats=Object.keys(cmap).sort(function(a,b){return cmap[b].length-cmap[a].length});
+  function metric(c){var a=cmap[c],s=0;
+    if(/Solar|Floating/.test(c)){a.forEach(function(r){s+=r.p.pv||0});return s?(s>=1000?(s/1000).toFixed(1)+' GWp':Math.round(s)+' MWp'):''}
+    if(/BESS/.test(c)){a.forEach(function(r){s+=r.p.bess||0});return s?Math.round(s)+' MWh':''}
+    if(/Wind|Hydro/.test(c)){a.forEach(function(r){s+=r.p.mw||0});return s?Math.round(s)+' MW':''}
+    return ''}
+  var nExp=EXPERT_ORDER.length,nNat={};EXPERT_ORDER.forEach(function(i){nNat[EXPERTS[i].country||'ID']=1});
+
+  // ---------- page machinery ----------
+  var doc=document.getElementById('doc'),pages=[];
+  var MARK='<svg viewBox="0 0 40 40"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1DDAE"/><stop offset="1" stop-color="#C5A15A"/></linearGradient></defs><circle cx="20" cy="20" r="19" fill="#0E1726"/><circle cx="20" cy="20" r="17.2" fill="none" stroke="url(#cg)" stroke-width="1.2" opacity=".55"/><g fill="none" stroke="url(#cg)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M27 11.5H13.5v17H27"/><path d="M13.5 20c2-3.2 4-3.2 5.5 0s3.6 3.2 5.5 0"/></g><circle cx="27.6" cy="20" r="1.9" fill="#F1DDAE"/></svg>';
+  function sheet(cls,html,noFoot){var s=document.createElement('section');s.className='sheet fixed '+(cls||'');s.innerHTML=html||'';doc.appendChild(s);pages.push({el:s,foot:!noFoot});return s}
+  // Flow a list of HTML blocks into as many A4 sheets as needed.
+  function flow(title,blocks,opts){opts=opts||{};
+    var first=true,s,body,grid;
+    function open(){s=sheet('flow',(first?title:(opts.cont?opts.cont:''))+'<div class="fbody"></div>');body=s.querySelector('.fbody');grid=null;first=false}
+    open();
+    var limit=function(){return s.clientHeight-parseFloat(getComputedStyle(s).paddingBottom)-24};
+    blocks.forEach(function(b){
+      var wrap=document.createElement('div');wrap.innerHTML=b.html;var node=wrap.firstElementChild;
+      var target=body;
+      if(b.grid){if(!grid||grid.getAttribute('data-g')!==b.grid){grid=document.createElement('div');grid.className=b.grid;grid.setAttribute('data-g',b.grid);body.appendChild(grid)}target=grid}else grid=null;
+      target.appendChild(node);
+      var used=node.getBoundingClientRect().bottom-s.getBoundingClientRect().top;
+      if((used>limit()||(b.keep&&limit()-used<(b.keep===true?150:b.keep)))&&body.children.length>(b.grid?0:1)){
+        target.removeChild(node);if(target!==body&&!target.children.length)body.removeChild(target);
+        open();
+        if(b.grid){grid=document.createElement('div');grid.className=b.grid;grid.setAttribute('data-g',b.grid);body.appendChild(grid);grid.appendChild(node)}else body.appendChild(node);
+      }
+    });
+    return s}
+
+  // ---------- 1. Cover ----------
+  sheet('cover','<div class="brand">'+MARK+'<b>ENVISOR</b></div>'
+    +'<svg class="grid-art" viewBox="0 0 200 200" fill="none" stroke="#E3CB95" stroke-width=".6"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="72"/><circle cx="100" cy="100" r="48"/><circle cx="100" cy="100" r="24"/><path d="M4 100h192M100 4v192M32 32l136 136M168 32L32 168"/><path d="M4 120c16-30 32-30 48 0s32 30 48 0 32-30 48 0 32 30 48 0" stroke-width="1.4"/></svg>'
+    +'<div class="mid"><div class="kicker">Company Profile &middot; 2026</div><h1>Envisor <em>Consulting</em></h1>'
+    +'<p class="tag">Energy and power-systems expertise for Southeast Asia &mdash; from transformer diagnostics and energy audits to gigawatt-scale renewables, grid planning and energy policy.</p>'
+    +'<div class="flags">'+Object.keys(NAT).map(function(c){return '<span>'+flag(c)+NAT[c]+'</span>'}).join('')+'</div></div>'
+    +'<div class="bottom"><div><b>'+nExp+' experts</b> &middot; '+Object.keys(nNat).length+' nationalities<br><b>'+all.length+' projects</b> &middot; '+nC+' countries</div><div style="text-align:right">envisor.org<br>+62 851-2153-2407</div></div>',true);
+
+  // ---------- helpers for charts ----------
+  var PAL=['#0E1726','#1F3A5F','#2F5D8A','#5B86B0','#93B1CE','#C5A15A','#D9BB7C','#EAD7AE','#94713A','#6E7D92','#B3BCC8','#3E4C63'];
+  function donut(data,R,r,cx,cy){var tot=data.reduce(function(a,d){return a+d.v},0),a0=-Math.PI/2,o='';
+    data.forEach(function(d,i){var a1=a0+2*Math.PI*d.v/tot,lg=a1-a0>Math.PI?1:0;
+      var p=function(a,rr){return (cx+rr*Math.cos(a)).toFixed(2)+' '+(cy+rr*Math.sin(a)).toFixed(2)};
+      o+='<path d="M'+p(a0,R)+' A'+R+' '+R+' 0 '+lg+' 1 '+p(a1,R)+' L'+p(a1,r)+' A'+r+' '+r+' 0 '+lg+' 0 '+p(a0,r)+' Z" fill="'+(d.c||PAL[i%PAL.length])+'" stroke="#FBF8F2" stroke-width="1.5"/>';a0=a1});
+    return o}
+  function legend(data,showPct){var tot=data.reduce(function(a,d){return a+d.v},0);
+    return '<ul class="lg">'+data.map(function(d,i){return '<li><i style="background:'+(d.c||PAL[i%PAL.length])+'"></i><span>'+esc(d.l)+'</span><b>'+d.v+(showPct?' <small>'+Math.round(d.v/tot*100)+'%</small>':'')+'</b></li>'}).join('')+'</ul>'}
+  function eduLevel(e){var d=(e.education||[]).map(function(x){return x.degree}).join(' | ');var clean=d.replace(/PhD \(ongoing\)|PhD candidate/ig,'');
+    return /\b(PhD|Ph\.D|Doctor|Doctorate)\b/i.test(clean)?'Doctorate':/Master|M\.Sc|MSc|M\.T\b|LL\.M|M\.P\.E|M\.Eng|Magister/i.test(d)?'Master':'Bachelor'}
+  function ctype(p){var c=(p.client||p.org||'');
+    if(!c||/Independent/i.test(c))return 'Independent & research';
+    if(/University|Institut|KEPCO|Curtin|Graduate School/i.test(c)&&!/PLN/.test(c))return 'Independent & research';
+    if(/UNIDO|GIZ|WWF|FAO|JICA|SWITCH|CAPRED|United Nations|Geres|UNDP|World Bank|ADB/i.test(c))return 'Development partners';
+    if(/Ministry|Department of Energy|Government|DPR|House of Representatives|legislature|Members of/i.test(c))return 'Government & regulators';
+    if(/PLN|Pertamina|NEA|National Electrification|Patra Niaga|Subholding/i.test(c))return 'Utilities & state-owned';
+    return 'Private sector & IPPs'}
+
+  // ---------- 2. Executive brief ----------
+  var lv={Doctorate:0,Master:0,Bachelor:0};EXPERT_ORDER.forEach(function(i){lv[eduLevel(EXPERTS[i])]++});
+  var nCand=EXPERT_ORDER.filter(function(i){return /PhD (\(ongoing\)|candidate)/i.test((EXPERTS[i].education||[]).map(function(x){return x.degree}).join(' '))}).length;
+  var brief=sheet('brief','<div class="br-l"><div class="eyebrow">Executive brief</div><h2 class="sec">Energy expertise,<br><em>assembled around your problem.</em></h2>'
+    +'<div class="br-p"><b>Who we are.</b> Envisor Consulting is an energy and power-systems consultancy built on a bench of practising experts &mdash; engineers, planners, economists and lawyers who have worked inside utilities, power producers, equipment makers, ministries and development agencies.</div>'
+    +'<div class="br-p"><b>What we do.</b> We test and diagnose electrical assets, audit energy use, design and model renewable and storage plants, study grid connections and long-term system plans, and advise on regulation, markets, carbon and strategy.</div>'
+    +'<div class="br-p"><b>How we work.</b> For every assignment we assemble the experts who have solved that problem before, back the work with measurement and simulation, and hand over results that can be verified.</div>'
+    +'<div class="h4" style="margin-top:14px">Outline of this profile</div><ol class="toc" id="toc"></ol></div>'
+    +'<aside class="br-r"><div class="eyebrow" style="color:var(--champagne)">At a glance</div>'
+    +[[nExp,'experts on the bench'],[Object.keys(nNat).length,'nationalities'],[all.length,'projects &amp; engagements'],[nC,'countries of work'],[(pv/1000).toFixed(1)+' GWp','solar PV designed'],[Math.round(bess).toLocaleString('en')+' MWh','battery storage'],[Math.round(wh).toLocaleString('en')+' MW','wind &amp; hydro'],[lv.Doctorate+lv.Master,'experts with postgraduate degrees']].map(function(k){return '<div class="gl"><b>'+k[0]+'</b><span>'+k[1]+'</span></div>'}).join('')
+    +'<div class="br-flags">'+Object.keys(NAT).map(function(c){return '<span>'+flag(c)+NAT[c]+'</span>'}).join('')+'</div></aside>');
+  brief.dataset.toc='Executive brief';
+
+  // ---------- 3. Leadership & organogram ----------
+  var GROUPS=[['Power Systems &amp; Grid',['dh','da']],['Renewables &amp; Storage',['ca']],['Transformers &amp; Substations',['rm']],['Efficiency, Safety &amp; Nuclear',['fn','pp','nz']],['Policy, Markets &amp; Regulation',['ma','ab']],['Strategy, ESG &amp; Economics',['yg','am']]];
+  function mini(id){var e=EXPERTS[id];return '<div class="om">'+(e.img?'<img src="'+e.img+'" alt="">':'<span class="oi">'+esc(e.ini||'')+'</span>')+'<div><b>'+esc(e.short)+'</b><span>'+flag(e.country)+NAT[e.country||'ID']+'</span></div></div>'}
+  function node(id,cls){var e=EXPERTS[id];return '<div class="on '+(cls||'')+'">'+(e.img?'<img src="'+e.img+'" alt="">':'')+'<div><small>'+esc(e.pos)+'</small><b>'+esc(e.short)+'</b><span>'+esc(e.card)+'</span></div></div>'}
+  var org=sheet('','<span class="sec-no">02</span><div class="eyebrow">Leadership &amp; organisation</div><h2 class="sec">A lean board, <em>a deep bench.</em></h2>'
+    +'<p class="lead">Envisor is led by its Managing Partner and Deputy Managing Partner, who scope each engagement and assemble the team from six practice groups. Experts work across groups whenever a project calls for it.</p>'
+    +'<div class="lead2">'+ldr('qh')+ldr('rm')+'</div>'
+    +'<div class="h4" style="margin-top:16px">Organisation chart</div>'
+    +'<div class="orgc"><div class="o-top">'+node('qh','l0')+'</div><div class="o-v"></div><div class="o-top">'+node('rm','l1')+'</div><div class="o-v"></div>'
+    +'<div class="o-row">'+GROUPS.map(function(g){return '<div class="o-col"><div class="o-g">'+g[0]+'</div>'+g[1].map(mini).join('')+'</div>'}).join('')+'</div></div>');
+  org.dataset.toc='Leadership &amp; organisation';
+
+  // ---------- 4. Why Envisor ----------
+  var WHY=[
+    ['Practitioners, not generalists','Our experts come from PLN, Pertamina, Akuo Energy, Reinhausen, Huaming, Chevron, ministries, WRI and UN agencies &mdash; they have operated, built and regulated the systems they advise on.'],
+    ['Engineering to policy, in one team','From a transformer\'s dissolved gases to national market design: one firm covers assets, plants, grids, regulation, carbon and corporate strategy, so nothing is lost between specialists.'],
+    ['Scale from 100 kWp to 1 GW','Rooftop solar for a single site, 400+ MWp floating PV, a 1 GW hybrid pre-feasibility and national supply plans &mdash; the same rigour at every size.'],
+    ['Measured and verifiable','Recommendations rest on on-site measurement and industry tools (PVsyst, HOMER, DIgSILENT, PLEXOS, ETAP) with transparent assumptions you can audit.'],
+    ['Regional reach','Experts from Indonesia, Malaysia, the Philippines and Cambodia, and project experience in '+nC+' countries &mdash; with local language, regulation and stakeholder knowledge.'],
+    ['Built around your problem','We assemble only the experts an assignment needs, from a one-day advisory session to multi-month studies, and stay accountable from scoping to handover.']];
+  var why=sheet('','<span class="sec-no">03</span><div class="eyebrow">Why Envisor</div><h2 class="sec">Six reasons clients <em>work with us.</em></h2>'
+    +'<div class="why">'+WHY.map(function(w,i){return '<div class="w"><span class="wn">0'+(i+1)+'</span><b>'+w[0]+'</b><p>'+w[1]+'</p></div>'}).join('')+'</div>'
+    +'<div class="proof"><div><b>'+all.length+'</b><span>projects delivered by our experts</span></div><div><b>'+(pv/1000).toFixed(1)+' GWp</b><span>solar PV designed</span></div><div><b>'+nC+'</b><span>countries</span></div><div><b>'+cats.length+'</b><span>practice areas</span></div></div>');
+  why.dataset.toc='Why Envisor';
+
+  // ---------- 5. What we solve ----------
+  var SOLVE=[
+    ['Energy &amp; Efficiency','The electricity bill carries kVAR penalties','Measured audit, power-factor and harmonics analysis, correction design','PF &ge; 0.92 and penalties removed &mdash; proven by re-measurement'],
+    ['Renewables','Is this solar or hybrid project bankable?','Site, sizing and hour-by-hour yield simulation, hybrid &amp; BESS modelling','Investment-grade design and energy yield for financing'],
+    ['Grid','Will the grid accept our plant?','Interconnection and grid-impact studies: load flow, short circuit, stability','A connection-ready study and the upgrades required'],
+    ['Assets','Transformers are ageing or failing','Tan Delta, TTR, SFRA, DGA and BDV testing; OLTC service and retrofit','Condition-based maintenance and avoided outages'],
+    ['Carbon','EU CBAM exposure on exports','Facility Scope 1&ndash;3 footprint and embedded-emissions calculation','Pay CBAM on actual emissions, not default values'],
+    ['Industry','High energy and water cost in factories','Energy, water and resource-efficiency audits with ROI','Investment-ready savings measures'],
+    ['Policy','Regulatory or market uncertainty','Regulatory analysis, market design, policy briefs and legislative support','Evidence-based decisions for regulators and investors'],
+    ['Planning','Long-term system or portfolio plans','Generation &amp; transmission expansion planning, portfolio optimisation, PMO','Robust plans with tracked value delivery'],
+    ['People','Teams lack hands-on capability','Practitioner-led training through Electra Academy','Safer, certified and more capable teams']];
+  var solve=sheet('','<span class="sec-no">04</span><div class="eyebrow">What we solve</div><h2 class="sec">From problem <em>to measurable result.</em></h2>'
+    +'<table class="sol"><thead><tr><th></th><th>Your challenge</th><th>What we do</th><th>The result</th></tr></thead><tbody>'
+    +SOLVE.map(function(r){return '<tr><td><span class="st">'+r[0]+'</span></td><td><b>'+r[1]+'</b></td><td>'+r[2]+'</td><td class="res">'+r[3]+'</td></tr>'}).join('')+'</tbody></table>');
+  solve.dataset.toc='What we solve';
+
+  // ---------- 3. Services ----------
+  var SV=[
+    ['Consulting','Expert Advisory','Consulting sessions and assignments with certified practitioners on power systems, electrical safety, regulation, ESG, and carbon &amp; CBAM.',['Power systems','Electrical safety (K3)','Regulation &amp; policy','ESG &amp; carbon']],
+    ['Industrial','Energy Audit &amp; Efficiency','Measured energy audits, power quality, power factor and harmonics, with savings strategies and ROI to remove kVAR penalties and cut energy cost.',['Energy audit','Power quality','Power factor &amp; kVAR','Harmonics','ROI']],
+    ['Diagnostics','Transformer Testing &amp; Oil Analysis','On-site electrical tests of insulation, windings and core, plus laboratory oil analysis to reveal the internal condition of power transformers.',['Tan Delta','TTR','Winding','SFRA','DGA','BDV']],
+    ['Carbon','Carbon &amp; CBAM Consulting','Scope 1, 2 and 3 carbon footprints per facility and EU CBAM readiness for exporters &mdash; paying CBAM on actual emissions, not default values.',['Scope 1-2-3','CBAM','Embedded emissions']],
+    ['Renewables','Renewable Energy &amp; Storage Studies','Feasibility, plant sizing and yield simulation, hybrid and BESS modelling, grid interconnection and impact studies, and tender &amp; EPC support.',['Solar &amp; floating PV','BESS &amp; hybrid','Wind &amp; hydro','Grid studies']],
+    ['Planning &amp; Policy','System Planning, Markets &amp; Strategy','Generation and transmission expansion planning, electricity market design, energy law and climate policy, and corporate strategy for energy companies.',['Expansion planning','Market design','Energy law','Strategy']],
+    ['Training','Electra Academy','Practitioner-led training in electrical safety, distribution, transformers and energy auditing &mdash; at electraacademy.com.',['Electrical safety','Distribution','Transformers','Energy audit']],
+    ['EPC &amp; Service','Trafohaus &mdash; Substations &amp; Transformers','Engineering, procurement and construction of substations, plus transformer service and maintenance &mdash; at trafohausservice.com.',['Substation EPC','Transformer service','Maintenance']]
+  ];
+  sheet('','<span class="sec-no">05</span><div class="eyebrow">What we do</div><h2 class="sec">Services from <em>advice to delivery.</em></h2><p class="lead">Choose the need &mdash; a single facility, a utility-scale plant or a national policy question &mdash; and we assemble the right experts around it.</p>'
+    +'<div class="svc">'+SV.map(function(s,i){return '<div class="s"><span class="n">0'+(i+1)+'</span><div class="k">'+s[0]+'</div><h3>'+s[1]+'</h3><p>'+s[2]+'</p><ul>'+s[3].map(function(t){return '<li>'+t+'</li>'}).join('')+'</ul></div>'}).join('')+'</div>');
+
+  pages[pages.length-1].el.dataset.toc='Services';
+  // ---------- 7. Capability mind map ----------
+  var MM=[['Power Systems &amp; Grid',['Generation &amp; transmission planning','Grid interconnection &amp; impact','Load flow, stability &amp; protection','Metering &amp; loss analytics']],
+    ['Renewables &amp; Storage',['Solar &amp; floating PV design','BESS &amp; hybrid systems','Wind &amp; hydro','Feasibility &amp; yield studies']],
+    ['Transformers &amp; Substations',['Testing: Tan Delta, TTR, SFRA','Oil analysis: DGA, BDV','OLTC service &amp; retrofit','Substation EPC (Trafohaus)']],
+    ['Efficiency, Safety &amp; Carbon',['Energy &amp; water audits','Power quality &amp; PF correction','Electrical safety (K3)','Carbon footprint &amp; CBAM']],
+    ['Policy, Markets &amp; Regulation',['Energy law &amp; climate policy','Electricity market design','Utility regulation &amp; tariffs','Nuclear security &amp; safeguards']],
+    ['Strategy, ESG &amp; Capability',['Corporate strategy &amp; PMO','ESG &amp; GHG accounting','Energy economics','Training (Electra Academy)']]];
+  function mindmap(){var W=820,H=640,cx=410,cy=320,o='';
+    var ang=[-90,-30,30,90,150,210];
+    MM.forEach(function(b,i){var a=ang[i]*Math.PI/180,bx=cx+(Math.abs(Math.cos(a))>0.2?150:0)*Math.sign(Math.cos(a))+0*Math.cos(a),by=cy+(Math.abs(Math.cos(a))>0.2?105:190)*Math.sign(Math.sin(a));
+      o+='<path d="M'+cx+' '+cy+' Q '+(cx+95*Math.cos(a))+' '+(cy+95*Math.sin(a)+(i%3===0?0:20*Math.sign(Math.sin(a))))+' '+bx+' '+by+'" stroke="#C5A15A" stroke-width="2.2" fill="none"/>';
+      var right=Math.cos(a)>0.2,left=Math.cos(a)<-0.2,vert=!right&&!left;
+      b[1].forEach(function(l,j){var lx,ly,anchor;
+        if(vert){lx=bx-255+j*170;ly=by+(Math.sin(a)<0?-58:58)+((j%2)?(Math.sin(a)<0?-24:24):0);anchor='middle'}
+        else{lx=bx+(right?92:-92);ly=by-48+j*32;anchor=right?'start':'end'}
+        o+='<path d="M'+bx+' '+by+' C '+(vert?bx:bx+(right?40:-40))+' '+(vert?(by+ly)/2:by)+' '+(vert?lx:lx+(right?-30:30))+' '+(vert?(by+ly)/2:ly)+' '+lx+' '+ly+'" stroke="#C9CED6" stroke-width="1.1" fill="none"/>';
+        o+='<circle cx="'+lx+'" cy="'+ly+'" r="3" fill="#C5A15A"/>';
+        var tx=vert?lx:lx+(right?7:-7),ty=vert?ly+(Math.sin(a)<0?-8:14):ly+3.5;
+        o+='<text x="'+tx+'" y="'+ty+'" text-anchor="'+anchor+'" class="mm-l">'+l+'</text>'});
+      o+='<rect x="'+(bx-92)+'" y="'+(by-18)+'" width="184" height="36" rx="18" fill="#0E1726"/><text x="'+bx+'" y="'+(by+4)+'" text-anchor="middle" class="mm-b">'+b[0]+'</text>'});
+    o+='<circle cx="'+cx+'" cy="'+cy+'" r="54" fill="#C5A15A"/><circle cx="'+cx+'" cy="'+cy+'" r="47" fill="none" stroke="#FBF8F2" stroke-width="1"/><text x="'+cx+'" y="'+(cy-2)+'" text-anchor="middle" class="mm-c">ENVISOR</text><text x="'+cx+'" y="'+(cy+15)+'" text-anchor="middle" class="mm-cs">Consulting</text>';
+    return '<svg class="mm" viewBox="0 0 '+W+' '+H+'">'+o+'</svg>'}
+  var mmS=sheet('','<span class="sec-no">06</span><div class="eyebrow">Capability map</div><h2 class="sec">Everything we cover, <em>at a glance.</em></h2><p class="lead">Six practice groups and the capabilities behind them. Most assignments draw on more than one branch.</p>'+mindmap());
+  mmS.dataset.toc='Capability map';
+
+  // ---------- 8. Track record in numbers ----------
+  var byCat=cats.map(function(c){return {l:c.replace(/&/g,'&'),v:cmap[c].length}});
+  var yrs={};all.forEach(function(r){var y=year(r.p.y);if(y)yrs[y]=(yrs[y]||0)+1});
+  var ys=Object.keys(yrs).map(Number).sort(),y0=ys[0],y1=ys[ys.length-1],maxY=Math.max.apply(null,ys.map(function(y){return yrs[y]}));
+  var hist='',HW=400,HH=170,bw=(HW-20)/(y1-y0+1);
+  for(var y=y0;y<=y1;y++){var v=yrs[y]||0,h=v/maxY*(HH-34),x=10+(y-y0)*bw;
+    hist+='<rect x="'+(x+3).toFixed(1)+'" y="'+(HH-18-h).toFixed(1)+'" width="'+(bw-6).toFixed(1)+'" height="'+h.toFixed(1)+'" rx="2" fill="'+(y>=2024?'#C5A15A':'#1F3A5F')+'"/>'
+      +(v?'<text x="'+(x+bw/2).toFixed(1)+'" y="'+(HH-22-h).toFixed(1)+'" text-anchor="middle" class="ch-v">'+v+'</text>':'')
+      +'<text x="'+(x+bw/2).toFixed(1)+'" y="'+(HH-5)+'" text-anchor="middle" class="ch-x">'+("'"+String(y).slice(2))+'</text>'}
+  hist='<svg viewBox="0 0 '+HW+' '+HH+'" class="hist"><line x1="10" x2="'+(HW-10)+'" y1="'+(HH-18)+'" y2="'+(HH-18)+'" stroke="#C9CED6"/>'+hist+'</svg>';
+  var ct={};all.forEach(function(r){var t=ctype(r.p);ct[t]=(ct[t]||0)+1});
+  var CTC={'Utilities & state-owned':'#0E1726','Private sector & IPPs':'#2F5D8A','Government & regulators':'#93B1CE','Development partners':'#C5A15A','Independent & research':'#EAD7AE'};
+  var ctd=Object.keys(ct).sort(function(a,b){return ct[b]-ct[a]}).map(function(k){return {l:k,v:ct[k],c:CTC[k]}});
+  var nat={};EXPERT_ORDER.forEach(function(i){var c=EXPERTS[i].country||'ID';nat[c]=(nat[c]||0)+1});
+  var natd=Object.keys(nat).map(function(k,i){return {l:NAT[k],v:nat[k],c:['#0E1726','#C5A15A','#2F5D8A','#93B1CE'][i]}});
+  var eld=[{l:'Doctorate',v:lv.Doctorate,c:'#0E1726'},{l:'Master\'s',v:lv.Master,c:'#C5A15A'},{l:'Bachelor\'s / diploma',v:lv.Bachelor,c:'#93B1CE'}];
+  var pvs=all.filter(function(r){return r.p.pv}).map(function(r){return r.p.pv}),pvMax=Math.max.apply(null,pvs),pvMin=Math.min.apply(null,pvs);
+  function cap(c,u){var s=0;(cmap[c]||[]).forEach(function(r){s+=r.p[u]||0});return s}
+  var nums=sheet('','<span class="sec-no">07</span><div class="eyebrow">Track record in numbers</div><h2 class="sec">'+all.length+' projects, <em>by the data.</em></h2>'
+    +'<div class="charts"><div class="chb"><div class="ch-h">Projects by practice area</div><div class="dn"><svg viewBox="0 0 160 160">'+donut(byCat,76,46,80,80)+'<text x="80" y="78" text-anchor="middle" class="dn-n">'+all.length+'</text><text x="80" y="94" text-anchor="middle" class="dn-s">PROJECTS</text></svg>'+legend(byCat)+'</div></div>'
+    +'<div class="chb"><div class="ch-h">Projects by start year</div>'+hist+'<p class="ch-note">Gold bars: 2024 onwards. Multi-year engagements counted in their first year.</p></div>'
+    +'<div class="chb"><div class="ch-h">Who we have worked for</div><div class="dn"><svg viewBox="0 0 160 160">'+donut(ctd,76,46,80,80)+'</svg>'+legend(ctd,true)+'</div></div>'
+    +'<div class="chb"><div class="ch-h">The bench</div><div class="dn2"><div><svg viewBox="0 0 160 160">'+donut(natd,76,50,80,80)+'<text x="80" y="86" text-anchor="middle" class="dn-n">'+nExp+'</text></svg>'+legend(natd)+'</div><div><svg viewBox="0 0 160 160">'+donut(eld,76,50,80,80)+'<text x="80" y="86" text-anchor="middle" class="dn-n">'+(lv.Doctorate+lv.Master)+'</text></svg>'+legend(eld)+'</div></div><p class="ch-note">'+(lv.Doctorate+lv.Master)+' of '+nExp+' experts hold postgraduate degrees; '+nCand+' more are PhD candidates.</p></div></div>'
+    +'<div class="h4">Capacity designed or studied</div><div class="capx">'
+    +[[(cap('Floating PV','pv')/1000).toFixed(2)+' GWp','Floating PV','Floating PV'],[Math.round(cap('Solar PV','pv'))+' MWp','Ground &amp; rooftop PV','Solar PV'],[Math.round(bess)+' MWh','Battery storage','Hybrid & BESS'],[Math.round(cap('Wind','mw'))+' MW','Wind','Wind'],[Math.round(cap('Hydro','mw'))+' MW','Hydro','Hydro']].map(function(k){return '<div><span class="ic">'+icon(k[2])+'</span><b>'+k[0]+'</b><span>'+k[1]+'</span></div>'}).join('')
+    +'<div class="rng"><b>'+(pvMin<1?Math.round(pvMin*1000)+' kWp':pvMin+' MWp')+' &rarr; '+pvMax+' MWp</b><span>range of single solar plants</span></div></div>');
+  nums.dataset.toc='Track record in numbers';
+
+  // ---------- 9. Map ----------
+  var GEO={'Aceh':[4.7,96.7],'North Sumatra':[2.1,99.5],'West Sumatra':[-0.75,100.6],'Lampung':[-4.9,105.1],'Banten':[-6.4,106.1],'Jakarta':[-6.2,106.85],'Indramayu':[-6.33,108.32],'West Java':[-6.95,107.6],'Central Java':[-7.15,110.15],'East Java':[-7.6,112.5],'Java':[-7.3,109.5],'Bali':[-8.4,115.2],'West Nusa Tenggara':[-8.65,117.4],'East Nusa Tenggara':[-9.6,121.0],'Belitung':[-2.87,107.95],'East Kalimantan':[0.5,116.6],'West Sulawesi':[-2.5,119.3],'South Sulawesi':[-4.3,120.1],'Southeast Sulawesi':[-4.4,122.4],'North Sulawesi':[1.0,124.6],'Sulawesi':[-1.8,121.0],'North Maluku':[0.8,127.7],'Papua':[-4.3,138.2],'Eastern Indonesia':[-3.3,130.0],'Philippines':[13.0,121.8],'Cambodia':[12.4,104.9],'Malaysia':[3.6,102.0]};
+  var WGEO={'Indonesia':[-2.5,118],'Malaysia':[3.6,102],'Philippines':[13,122],'Cambodia':[12.4,104.9],'Australia':[-25,134],'Taiwan':[23.7,121],'China':[34,104],'New Zealand':[-41.5,173],'United States':[31.5,-99.5],'Switzerland':[47.1,8.5]};
+  var pts={},nat2=0,wc={};
+  all.forEach(function(r){var L=String(r.p.loc),hit=false;
+    String(L).split(/,|&/).forEach(function(part){part=part.trim();
+      Object.keys(GEO).sort(function(a,b){return b.length-a.length}).some(function(k){if(part===k||part.indexOf(k)>-1&&!(k==='Java'&&/West Java|Central Java|East Java/.test(part))&&!(k==='Sulawesi'&&/(North|South|West|Southeast) Sulawesi/.test(part))){pts[k]=(pts[k]||0)+1;hit=true;return true}})});
+    if(!hit&&/Indonesia/.test(L))nat2++;
+    Object.keys(WGEO).forEach(function(k){if(L.indexOf(k)>-1)wc[k]=(wc[k]||0)+1});
+    if(/Indonesia|Java|Sulawesi|Sumatra|Kalimantan|Papua|Bali|Maluku|Nusa|Jakarta|Banten|Lampung|Aceh|Belitung/.test(L)&&L.indexOf('Indonesia')<0)wc.Indonesia=(wc.Indonesia||0)+1});
+  function mSEA(lat,lon){var k=925.989,tx=-1390.9,ty=364.63,l=lon*Math.PI/180,p=lat*Math.PI/180;return [k*l+tx,-k*Math.log(Math.tan(Math.PI/4+p/2))+ty]}
+  function mW(lat,lon){var k=159.155,l=(lon-10)*Math.PI/180,p=lat*Math.PI/180;return [k*l+500,-k*Math.log(Math.tan(Math.PI/4+p/2))+296]}
+  var bub='';Object.keys(pts).sort(function(a,b){return pts[b]-pts[a]}).forEach(function(k){var xy=mSEA(GEO[k][0],GEO[k][1]),n=pts[k],r=7+Math.sqrt(n)*5;
+    bub+='<circle cx="'+xy[0].toFixed(1)+'" cy="'+xy[1].toFixed(1)+'" r="'+r.toFixed(1)+'" fill="#0E1726" fill-opacity=".86" stroke="#FBF8F2" stroke-width="1.5"/><text x="'+xy[0].toFixed(1)+'" y="'+(xy[1]+4).toFixed(1)+'" text-anchor="middle" class="mp-n">'+n+'</text>'});
+  var lab=['Aceh','North Sumatra','West Java','Central Java','East Java','South Sulawesi','North Maluku','Papua','East Kalimantan','Philippines','Cambodia','Bali','East Nusa Tenggara'];
+  lab.forEach(function(k){if(!pts[k])return;var xy=mSEA(GEO[k][0],GEO[k][1]),r=7+Math.sqrt(pts[k])*5,below=/Java|Bali|Nusa/.test(k);bub+='<text x="'+xy[0].toFixed(1)+'" y="'+(below?xy[1]+r+12:xy[1]-r-5).toFixed(1)+'" text-anchor="middle" class="mp-l">'+k+'</text>'});
+  var wd='';Object.keys(wc).forEach(function(k){var xy=mW(WGEO[k][0],WGEO[k][1]);wd+='<circle cx="'+xy[0].toFixed(1)+'" cy="'+xy[1].toFixed(1)+'" r="'+(4+Math.sqrt(wc[k])*1.6).toFixed(1)+'" fill="#E3CB95" stroke="#16233A" stroke-width="1"/>'});
+  var mapS=sheet('','<span class="sec-no">08</span><div class="eyebrow">Where we have worked</div><h2 class="sec">Across Indonesia, <em>Southeast Asia and beyond.</em></h2><p class="lead">Number of projects by province or country. '+nat2+' further engagements were national in scope.</p>'
+    +'<div class="mapbox"><img src="assets/map-sea.svg" alt=""><svg viewBox="0 0 1000 560">'+bub+'</svg></div>'
+    +'<div class="maprow"><div class="mapw"><img src="assets/map-world.svg" alt=""><svg viewBox="0 0 1000 460">'+wd+'</svg></div><div class="mapleg"><div class="ch-h">Countries of work</div>'
+    +Object.keys(wc).sort(function(a,b){return wc[b]-wc[a]}).map(function(k){return '<div class="ml"><span>'+k+'</span><b>'+wc[k]+'</b></div>'}).join('')
+    +'<div class="ch-h" style="margin-top:10px">Expert nationalities</div><div class="br-flags dark">'+Object.keys(NAT).map(function(c){return '<span>'+flag(c)+NAT[c]+'</span>'}).join('')+'</div></div></div>');
+  mapS.dataset.toc='Where we have worked';
+
+  // ---------- 4. Capabilities ----------
+  sheet('','<span class="sec-no">09</span><div class="eyebrow">Practice areas</div><h2 class="sec">Track record by <em>technology.</em></h2><p class="lead">'+all.length+' projects and engagements delivered by Envisor experts across '+cats.length+' practice areas and '+nC+' countries. Full project details follow in the portfolio section.</p>'
+    +'<div class="caps">'+cats.map(function(c){var m=metric(c);return '<div class="cap"><span class="ic">'+icon(c)+'</span><div><b>'+esc(c)+'</b><span>'+esc(TAG[c]||'')+'</span><i>'+cmap[c].length+' project'+(cmap[c].length>1?'s':'')+(m?' &middot; '+m:'')+'</i></div></div>'}).join('')+'</div>'
+    +'<div class="h4" style="margin-top:18px">Where our experts have worked</div><p class="summary">'+Object.keys(countries).sort().join(' &middot; ')+'</p>');
+
+  pages[pages.length-1].el.dataset.toc='Practice areas';
+  // ---------- 5. Leadership & team ----------
+  function ldr(id){var e=EXPERTS[id];return '<div class="ldr">'+av(e)+'<div><span class="pos">'+esc(e.pos||'')+'</span><h3>'+esc(e.short)+'</h3><div class="role">'+esc(e.card)+'</div><div class="ctry">'+flag(e.country)+NAT[e.country||'ID']+'</div><p>'+esc(e.brief)+'</p></div></div>'}
+  sheet('','<span class="sec-no">10</span><div class="eyebrow">Our experts</div><h2 class="sec">'+nExp+' experts, <em>'+Object.keys(nNat).length+' countries.</em></h2>'
+    
+    +'<div class="team">'+ORDER.map(function(id){var e=EXPERTS[id];return '<div class="tm">'+av(e)+'<b>'+esc(e.short)+'</b><div class="role">'+esc(e.card)+'</div><div class="ctry">'+flag(e.country)+NAT[e.country||'ID']+'</div></div>'}).join('')+'</div>');
+
+  pages[pages.length-1].el.dataset.toc='Our experts';
+  // ---------- 6. Expert profiles ----------
+  var firstExpertPage=null;
+  ORDER.forEach(function(id,k){var e=EXPERTS[id],B=[];
+    B.push({html:'<div class="xp-head">'+av(e)+'<div>'+(e.pos?'<span class="pos">'+esc(e.pos)+'</span> ':'')+'<h2>'+esc(e.name)+'</h2><div class="role">'+esc(e.role)+'</div><div class="ctry">'+flag(e.country)+'Expert from '+NAT[e.country||'ID']+'</div>'+(e.deg?'<span class="deg">'+esc(e.deg)+'</span>':'')+'<p class="brief">'+esc(e.brief||'')+'</p></div></div>'});
+    if(e.specialist)B.push({html:'<div class="spec"><small>Specialist in</small><b>'+esc(e.specialist)+'</b></div>'});
+    if(e.credentials)B.push({html:'<div class="creds">'+e.credentials.map(function(c){return '<div class="cred"><b>'+esc(c.k)+'</b><span>'+esc(c.v)+'</span></div>'}).join('')+'</div>'});
+    if(e.summary)B.push({html:'<div><div class="h4">Profile</div><p class="summary">'+esc(e.summary)+'</p></div>'});
+    if(e.specializations){B.push({keep:true,html:'<div class="h4">Core specializations</div>'});
+      e.specializations.forEach(function(x){B.push({grid:'sps',html:'<div class="sp"><b>'+esc(x.t)+'</b><p>'+esc(x.d)+'</p></div>'})})}
+    if(e.experience){B.push({keep:true,html:'<div class="h4">Professional experience</div>'});
+      e.experience.forEach(function(j){B.push({grid:'jobs',html:'<div class="job"><div class="pd">'+esc(j.period||'')+'</div><div><b>'+esc(j.role)+'</b><i>'+esc(j.org||'')+'</i>'+(j.points?'<ul class="pts">'+j.points.map(function(p){return '<li>'+esc(p)+'</li>'}).join('')+'</ul>':'')+'</div></div>'})})}
+    var left='',right='';
+    if(e.education)left='<div class="h4">Education</div><div class="edu">'+e.education.map(function(d){return '<div><b>'+esc(d.degree)+'</b><span>'+esc(d.inst||'')+(d.period?' &middot; '+esc(d.period):'')+'</span></div>'}).join('')+'</div>';
+    var ct=(e.certifications||[]).concat(e.training||[]);
+    if(ct.length)right='<div class="h4">Certifications &amp; training</div><ul class="pts">'+ct.slice(0,9).map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul>';
+    if(left||right)B.push({html:'<div class="two"><div>'+left+'</div><div>'+right+'</div></div>'});
+    if(e.achievements&&e.achievements.length)B.push({html:'<div><div class="h4">Achievements &amp; publications</div><ul class="pts">'+e.achievements.slice(0,8).map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul></div>'});
+    if(e.tags)B.push({html:'<div><div class="h4">Key skills</div><div class="tags">'+e.tags.map(function(t){return '<span>'+esc(t)+'</span>'}).join('')+'</div></div>'});
+    var title='<div class="eyebrow">Expert profile &middot; '+(k+1<10?'0':'')+(k+1)+' / '+ORDER.length+'</div><div style="height:8px"></div>';
+    var s=flow(title,B,{cont:'<div class="eyebrow">'+esc(e.short)+' &middot; continued</div><div style="height:8px"></div>'});
+    if(!firstExpertPage)firstExpertPage=pages.length-1;
+  });
+  // fix: firstExpertPage should point to the first expert sheet
+  firstExpertPage=null;pages.forEach(function(p,i){if(firstExpertPage===null&&p.el.innerHTML.indexOf('Expert profile &middot; 01')>-1)firstExpertPage=i});
+  if(firstExpertPage===null)pages.forEach(function(p,i){if(firstExpertPage===null&&/Expert profile · 01/.test(p.el.textContent))firstExpertPage=i});
+
+  // ---------- 7. Project portfolio ----------
+  var PB=[],firstPf=pages.length;
+  cats.forEach(function(c){var m=metric(c);
+    PB.push({keep:170,html:'<div class="cat-h"><span class="ic">'+icon(c)+'</span><b>'+esc(c)+'</b><span>'+cmap[c].length+' project'+(cmap[c].length>1?'s':'')+(m?' &middot; '+m:'')+'</span></div>'});
+    cmap[c].forEach(function(r){var p=r.p,ch=[];
+      if(p.pv)ch.push(['Solar',p.pv<1?Math.round(p.pv*1000)+' kWp':p.pv+' MWp']);if(p.bess)ch.push(['BESS',p.bess+' MWh']);if(p.mw)ch.push([/Wind/i.test(p.t)?'Wind':'Hydro',p.mw+' MW']);
+      var kv=[];if(p.client)kv.push(['Client',p.client]);if(p.tech&&p.tech.length)kv.push(['Technology',p.tech.join(' · ')]);if(p.role)kv.push(['Role',p.role]);
+      PB.push({grid:'pjs',html:'<div class="pj"><div class="pj-t"><h3>'+esc(p.t)+'</h3><span class="yr">'+esc(p.y)+'</span></div><div class="loc">'+esc(p.loc)+'</div>'
+        +(ch.length?'<div class="chips">'+ch.map(function(x){return '<span class="chip"><small>'+x[0]+'</small>'+esc(x[1])+'</span>'}).join('')+'</div>':'')
+        +(kv.length?'<dl class="kv">'+kv.map(function(x){return '<dt>'+x[0]+'</dt><dd>'+esc(x[1])+'</dd>'}).join('')+'</dl>':'')
+        +'<ul class="pts" style="margin-top:4px">'+(p.scope||[p.d]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>'})});
+  });
+  var pfStart=pages.length;flow('<span class="sec-no">12</span><div class="eyebrow">Project portfolio</div><h2 class="sec">'+all.length+' projects, <em>in detail.</em></h2><p class="lead" style="margin-bottom:4px">Projects and engagements delivered by Envisor experts, grouped by practice area and listed newest first.</p>',PB,{cont:'<div class="eyebrow">Project portfolio &middot; continued</div><div style="height:6px"></div>'});
+
+  pages[pfStart].el.dataset.toc='Project portfolio';
+  // ---------- 8. Organisations ----------
+  var ORGS=['PLN (Persero)','Pertamina','Akuo Energy','Ministry of Energy &amp; Mineral Resources','Ministry of Finance','House of Representatives (DPR RI)','JICA','Institut Teknologi Bandung','Universitas Gadjah Mada','Maschinenfabrik Reinhausen','Huaming Power','Sintra Power','Chevron','WRI Indonesia','Tetra Tech','UNIDO','GIZ','WWF','FAO','EU SWITCH-Asia','CAPRED','Geres','Department of Energy (Philippines)','National Electrification Administration (Philippines)','Philippine Institute for Development Studies','Curtin University','KEPCO KINGS','NIOSH Malaysia'];
+  var orgPage=pages.length;
+  sheet('','<span class="sec-no">13</span><div class="eyebrow">Experience with</div><h2 class="sec">Organisations our <em>experts have worked with.</em></h2><p class="lead">Utilities, energy companies, governments, development partners and universities our experts have worked for or with across their careers.</p>'
+    +'<div class="wms">'+ORGS.map(function(o){return '<div class="wm">'+o+'</div>'}).join('')+'</div>'
+    +'<p class="muted" style="font-size:7.6pt;margin-top:12px">Names identify past employers, clients and partners of Envisor experts and do not imply endorsement of Envisor Consulting.</p>');
+
+  pages[pages.length-1].el.dataset.toc='Organisations';
+  // ---------- 9. Back cover ----------
+  sheet('back','<div class="brand" style="display:flex;align-items:center;gap:12px"><span style="width:40px;height:40px;display:block">'+MARK+'</span><b style="font-family:var(--font-d);font-size:20pt;letter-spacing:6px">ENVISOR</b></div>'
+    +'<div style="margin-top:60mm"><div class="eyebrow" style="color:var(--champagne)">Let\'s work together</div><h2 style="margin-top:8px">Talk to a certified <em>energy expert.</em></h2>'
+    +'<p style="font-size:11pt;color:rgba(255,255,255,.75);margin-top:12px;max-width:130mm;line-height:1.6">Tell us about your facility, project or policy question and we will connect you with the right practitioner.</p>'
+    +'<div class="contact"><div><small>WhatsApp</small><b>+62 851-2153-2407</b></div><div><small>Email</small><b>hello@envisorai.com</b></div><div><small>Website</small><b>envisor.org</b></div></div></div>'
+    +'<p class="disc">Projects and engagements in this profile were delivered by Envisor experts in their professional roles, including with current and previous employers and as independent consultants. Figures are compiled from expert records as of 2026. &copy; 2026 Envisor Consulting.</p>',true);
+
+  pages[pages.length-1].el.dataset.toc='Contact';
+  // ---------- footers, numbers, contents ----------
+  pages.forEach(function(p,i){if(!p.foot)return;var f=document.createElement('div');f.className='foot';f.innerHTML='<span>Envisor Consulting &middot; Company Profile 2026</span><span>'+(i+1<10?'0':'')+(i+1)+'</span>';p.el.appendChild(f)});
+  function pg(i){return (i+1<10?'0':'')+(i+1)}
+  if(firstExpertPage!==null)pages[firstExpertPage].el.dataset.toc='Expert profiles';
+  var T=[];pages.forEach(function(p,i){if(p.el.dataset.toc)T.push([p.el.dataset.toc,i])});
+  document.getElementById('toc').innerHTML=T.map(function(t){return '<li><b>'+pg(t[1])+'</b>'+t[0]+'</li>'}).join('');
+  // section number for expert pages
+  if(firstExpertPage!==null){var x=pages[firstExpertPage].el;var n=document.createElement('span');n.className='sec-no';n.textContent='11';x.appendChild(n)}
+  window.__ready=true;
+});
+</script>
+</body>
+</html>
