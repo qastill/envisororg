@@ -276,10 +276,11 @@ h1 em{font-style:italic;font-weight:600;color:var(--gold-ink)}
     'Policy, Regulation & ESG':'<path d="M24 8v34M15 42h18"/><circle cx="24" cy="8" r="2"/><g class="a-tilt" style="transform-origin:24px 13px"><path d="M9 13h30"/><path d="M9 13l-5 11h10zM39 13l-5 11h10z"/></g>',
     'Strategy & Transformation':'<path d="M6 43h36"/><rect class="a-bar" x="10" y="29" width="6" height="14" rx="1"/><rect class="a-bar d2" x="20" y="21" width="6" height="22" rx="1"/><rect class="a-bar d3" x="30" y="13" width="6" height="30" rx="1"/><path d="M8 24l10-8 8 4 13-12M33 8h6v6"/>',
     'Energy Efficiency & Audit':'<path d="M7 34a17 17 0 0 1 34 0"/><path d="M11 34h26M24 17v3M12 22l2 2M36 22l-2 2"/><g class="a-needle" style="transform-origin:24px 34px"><path d="M24 34V21"/></g><circle cx="24" cy="34" r="2.4" fill="currentColor"/><path d="M15 42h18"/>',
+    'Bioenergy':'<g class="a-tilt" style="transform-origin:14px 40px"><path d="M12 40C12 22 22 10 40 8c0 18-10 30-28 32z"/><path d="M12 40L30 20M20 31h7M24 26v-6"/></g><path d="M6 44h28"/>',
     'Studies & Consulting':'<circle class="a-pulse" cx="21" cy="21" r="11"/><path d="M29 29l12 12"/>'
   };
   function icon(c){return '<svg viewBox="0 0 48 48" aria-hidden="true">'+(ICON[c]||ICON['Studies & Consulting'])+'</svg>'}
-  var TAG={'Hybrid & BESS':'Battery storage & hybrid power plants','Solar PV':'Ground-mounted, rooftop & C&I solar','Floating PV':'Reservoir & lake-based solar','Strategy & Transformation':'Corporate strategy & value chains','Energy Efficiency & Audit':'Industrial, water & resource audits','Grid, Metering & Analytics':'Planning, metering & grid studies','Wind':'Wind resource & plant design','Geothermal & O&G':'Geothermal, oil & gas economics','Policy, Regulation & ESG':'Energy law, climate policy & ESG','Transformer & OLTC':'Power transformers & tap changers','Hydro':'Mini & run-of-river hydro','Studies & Consulting':'Technical studies & advisory'};
+  var TAG={'Hybrid & BESS':'Battery storage & hybrid power plants','Solar PV':'Ground-mounted, rooftop & C&I solar','Floating PV':'Reservoir & lake-based solar','Strategy & Transformation':'Corporate strategy & value chains','Energy Efficiency & Audit':'Industrial, water & resource audits','Grid, Metering & Analytics':'Planning, metering & grid studies','Wind':'Wind resource & plant design','Geothermal & O&G':'Geothermal, oil & gas economics','Policy, Regulation & ESG':'Energy law, climate policy & ESG','Transformer & OLTC':'Power transformers & tap changers','Hydro':'Mini & run-of-river hydro','Bioenergy':'Biomass power plants','Studies & Consulting':'Technical studies & advisory'};
 
   var all=[];
   EXPERT_ORDER.forEach(function(id){var e=EXPERTS[id];(e.projects||[]).forEach(function(p){all.push({p:p,c:cat(p)})})});
@@ -335,7 +336,7 @@ h1 em{font-style:italic;font-weight:600;color:var(--gold-ink)}
     barR.innerHTML='<button class="pill" data-go="all">View all '+all.length+' projects &#8594;</button>'+MAP;
     return '<div class="cats">'+cats.map(function(c,i){var m=metric(c);
       return '<button class="tile" data-c="'+esc(c)+'" style="animation-delay:'+(i*45)+'ms"><span class="ico">'+icon(c)+'</span><span><span class="t-name">'+esc(c)+'</span><span class="t-tag">'+esc(TAG[c]||'')+'</span><span class="t-sub"><span><b>'+cmap[c].length+'</b> project'+(cmap[c].length>1?'s':'')+(m?' · <b>'+m+'</b>':'')+'</span><span class="t-go">&#8594;</span></span></span></button>'}).join('')
-      +'<button class="tile all" data-go="all" style="animation-delay:'+(cats.length*45)+'ms"><span class="ico">'+icon('Studies & Consulting')+'</span><span><span class="t-name">All projects</span><span class="t-tag">Every engagement, newest first</span><span class="t-sub"><span><b>'+all.length+'</b> projects · <b>'+Object.keys(countries).length+'</b> countries</span><span class="t-go">&#8594;</span></span></span></button></div>'}
+      +'</div>'}
 
   function layout(){var w=view.clientWidth,h=view.clientHeight,gap=12;
     var cols=w>=1150?4:w>=820?3:w>=520?2:1;
