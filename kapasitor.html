@@ -258,8 +258,8 @@
   <div class="card">
     <div class="lbl" style="font-size:11px;font-family:var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--hazard-d);margin-bottom:8px">Metode basis</div>
     <div class="seg" id="methodseg">
-      <button data-m="S" class="on" onclick="setMethod('S')">kVA langganan (S tetap)</button>
-      <button data-m="P" onclick="setMethod('P')">Beban nyata (P tetap)</button>
+      <button data-m="P" class="on" onclick="setMethod('P')">Beban nyata (P tetap)</button>
+      <button data-m="S" onclick="setMethod('S')">kVA langganan (S tetap)</button>
     </div>
     <div class="grid2" style="margin-top:14px">
       <div class="inp"><label>cos φ awal</label><input id="b_cos1" type="number" step="0.01" inputmode="decimal" placeholder="0.70"></div>
@@ -280,10 +280,10 @@
   <h2 style="font-size:21px;margin-bottom:8px">Cara baca & laporan</h2>
 
   <div class="card">
+    <div class="field"><div class="lbl">Metode P tetap (beban nyata) — bawaan</div>
+      <p>Qc = P·(tan φ₁ − tan φ₂), dengan P = S·cos φ₁. Rumus baku: kapasitor tidak mengubah daya aktif beban. Pakai ini untuk menentukan ukuran bank.</p></div>
     <div class="field"><div class="lbl">Metode S tetap (kVA langganan)</div>
-      <p>Menahan daya semu = kVA langganan. Konservatif, cocok bila sizing ke kapasitas kontrak. Cenderung <b>oversize</b> bila beban nyata di bawah langganan.</p></div>
-    <div class="field"><div class="lbl">Metode P tetap (beban nyata)</div>
-      <p>Qc = P·(tan φ₁ − tan φ₂). Lebih akurat — kapasitor tak menambah daya aktif. Pakai ini bila P diukur dari kWh meter.</p></div>
+      <p>Qc = S·(sin φ₁ − sin φ₂). Menganggap daya semu tetap setelah koreksi. Untuk S yang sama hasilnya selalu <b>lebih kecil</b> daripada P tetap, jadi bank bisa kurang bila beban aktif tidak berubah. Pakai sebagai pembanding.</p></div>
     <div class="field tj"><div class="lbl">Target cos φ</div>
       <p>0,95 aman untuk margin denda. Mengejar 0,99 dengan step besar berisiko PF leading saat beban ringan — pilih step kecil bila target tinggi.</p></div>
   </div>
@@ -608,7 +608,7 @@ function setMethod(m){STATE.baru.method=m;document.querySelectorAll("#methodseg 
 function persistBaru(){mem.cbstate=JSON.stringify(STATE);try{localStorage.setItem("cbstate",mem.cbstate);}catch(e){}updateVerdict();}
 function sizing(){
   var c1=nB("b_cos1")||0.7,c2=nB("b_cos2")||0.95,S=nB("b_s"),V=nB("b_v")||400;
-  var method=STATE.baru.method||"S";
+  var method=STATE.baru.method||"P";
   var o=document.getElementById("baruout"),st=document.getElementById("stepout");
   if(o==null)return;
   if(S==null||c1<=0||c1>1||c2<=0||c2>1||c2<=c1){
@@ -644,7 +644,7 @@ function render(){
   document.querySelectorAll("#safelist .chk").forEach(function(c,i){c.classList.toggle("done",!!STATE.safe[SAFE[i][0]]);});
   var allSafe=SAFE.every(function(s){return STATE.safe[s[0]];});
   var g=document.getElementById("gate");if(g)g.disabled=!allSafe;
-  document.querySelectorAll("#methodseg button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-m")===(STATE.baru.method||"S"));});
+  document.querySelectorAll("#methodseg button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-m")===(STATE.baru.method||"P"));});
   calc();ctCompare();sizing();renderDx();updateVerdict();
 }
 render();
