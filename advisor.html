@@ -264,6 +264,20 @@ h1 em{font-style:italic;font-weight:600;color:var(--gold-ink)}
 .row .ex{gap:16px!important}
 .row .ex-pos{white-space:normal!important;line-height:1.35!important;max-width:100%}
 @media(max-height:760px) and (min-width:1101px){.row .av{width:min(12.4vh,92px)!important}.row .ex-brief{-webkit-line-clamp:1!important}}
+
+/* Managing partners: distinguished navy cards */
+.row .ex.mp{background:linear-gradient(150deg,#1B2A44 0%,#0E1726 70%)!important;border:1px solid rgba(227,203,149,.6)!important;box-shadow:0 16px 36px rgba(14,23,38,.22),inset 0 1px 0 rgba(227,203,149,.25);position:relative;overflow:hidden}
+.row .ex.mp::before{content:'';position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(227,203,149,.18),transparent 70%);pointer-events:none}
+.row .ex.mp:hover{background:linear-gradient(150deg,#22324F 0%,#101B2D 70%)!important}
+.row .ex.mp .ex-name{color:#fff}
+.row .ex.mp .ex-ctry{color:rgba(255,255,255,.72)}
+.row .ex.mp .ex-ctry img{box-shadow:0 0 0 1px rgba(255,255,255,.3)}
+.row .ex.mp .ex-pos{background:linear-gradient(135deg,#F1DDAE,#C5A15A);color:#0E1726}
+.row .ex.mp .ex-role{background:rgba(227,203,149,.12);border-color:rgba(227,203,149,.5);color:#E3CB95}
+.row .ex.mp .ex-brief{color:rgba(255,255,255,.72);opacity:1}
+.row .ex.mp .av{background:conic-gradient(from 210deg,#F1DDAE,#C5A15A,#E3CB95,#94713A,#F1DDAE)!important;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.row .ex.mp .av img{border-color:#0E1726!important}
+.row .ex.mp .av::after{background:#C5A15A;color:#0E1726;border-color:#0E1726}
 </style>
 </head>
 <body>
@@ -328,7 +342,7 @@ var NAT={ID:'Indonesia',MY:'Malaysia',PH:'Philippines',KH:'Cambodia'};
 function card(id,lead){var e=EXPERTS[id];if(!e)return '';var c=e.country||'ID';
   var av='<div class="av">'+(e.img?'<img src="'+e.img+'" alt="'+esc(e.name)+'">':'<div class="ini">'+esc(e.ini||'')+'</div>')+'</div>';
   var txt=(e.pos?'<div class="ex-pos">'+esc(e.pos)+'</div>':'')+'<div class="ex-name">'+esc(e.short)+'</div><div class="ex-ctry" title="Expert from '+NAT[c]+'"><img src="flags/'+c.toLowerCase()+'.svg" alt="">'+''+NAT[c]+'</div><div class="ex-deg">'+esc(e.deg||'')+'</div><div class="ex-role">'+esc(e.card)+'</div><div class="ex-brief">'+esc(e.brief||'')+'</div><div class="ex-more">View full CV &#8594;</div>';
-  return '<a class="ex" href="expert.html?id='+id+'">'+av+'<div class="ex-txt">'+txt+'</div></a>'}
+  return '<a class="ex'+(e.pos?' mp':'')+'" href="expert.html?id='+id+'">'+av+'<div class="ex-txt">'+txt+'</div></a>'}
 function fill(el,ids){document.getElementById(el).innerHTML=ids.map(function(id){return card(id,el==='lead')}).join('')}
 fill('r1',R1);fill('r2',R2);fill('r3',R3);
 document.querySelectorAll('.modal').forEach(function(m){m.addEventListener('click',function(ev){if(ev.target===m||ev.target.hasAttribute('data-close'))closeModals()})});
