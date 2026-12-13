@@ -25,22 +25,22 @@ window.EXPERTS = {
     links: [{ label: 'qashtalani-haramaini.com', url: 'https://qashtalani-haramaini.com' }],
     summary: 'Power systems and energy professional with a career at PLN spanning key-account marketing, engineering, energy transactions and unit management, preceded by operations experience at ENGIE (GDF SUEZ). Doctorate and master\'s in electrical engineering from Universitas Indonesia, with waste-to-energy study at Griffith University under Australia Awards. Published researcher in smart metering, solar PV and load forecasting, and founder of Electra Academy.',
     experience: [
-      { role: 'Unit Manager', org: 'PLN', period: '2021 - Present' },
-      { role: 'Energy Transaction Supervisor', org: 'PLN', period: '2020 - 2021' },
-      { role: 'Engineering Supervisor', org: 'PLN', period: '2019 - 2020' },
-      { role: 'Key Account Marketing', org: 'PLN', period: '2018 - 2019' },
+      { role: 'Unit Manager', org: 'PLN', period: '2021 – Present' },
+      { role: 'Energy Transaction Supervisor', org: 'PLN', period: '2020 – 2021' },
+      { role: 'Engineering Supervisor', org: 'PLN', period: '2019 – 2020' },
+      { role: 'Key Account Marketing', org: 'PLN', period: '2018 – 2019' },
       { role: 'Operations', org: 'ENGIE (GDF SUEZ)', period: '2016' },
       { role: 'Founder', org: 'Electra Academy', period: '' }
     ],
     education: [
       { degree: 'Doctorate, Electrical Engineering', inst: 'Universitas Indonesia', period: '' },
-      { degree: 'M.T., Electrical Engineering', inst: 'Universitas Indonesia', period: '2017 - 2019' },
+      { degree: 'M.T., Electrical Engineering', inst: 'Universitas Indonesia', period: '2017 – 2019' },
       { degree: 'Waste to Energy (Australia Awards)', inst: 'Griffith University, Australia', period: '' },
-      { degree: 'S.T., Electrical Engineering', inst: 'Universitas Indonesia', period: '2012 - 2015' }
+      { degree: 'S.T., Electrical Engineering', inst: 'Universitas Indonesia', period: '2012 – 2015' }
     ],
     achievements: [
-      'Best PLN Unit - Cash Recovery (2020)',
-      'Best PLN Unit - Losses Reduction (2019)',
+      'Best PLN Unit — Cash Recovery (2020)',
+      'Best PLN Unit — Losses Reduction (2019)',
       'Green Category Best Inspirator (2019)',
       '8+ publications (IEEE / IOP / Elsevier) on smart metering, solar PV and load forecasting',
       'Speaker at international conferences in Kuala Lumpur, Bali, Istanbul and Nagoya'
@@ -72,11 +72,11 @@ window.EXPERTS = {
     links: [{ label: 'dinoarla.com', url: 'https://dinoarla.com' }],
     summary: 'Electrical engineer with 8+ years building and deploying analytics for Indonesia\'s national power distribution network at PLN, focused on metering, energy-loss recovery and billing. Applied machine learning researcher, patent holder and founder of Arla Industri Teknopatih.',
     experience: [
-      { role: 'Team Leader, Energy Transaction', org: 'PLN Indramayu', period: '2023 - 2025',
+      { role: 'Team Leader, Energy Transaction', org: 'PLN Indramayu', period: '2023 – 2025',
         points: ['Led metering management, energy-loss recovery and billing for the unit'] },
       { role: 'Distribution analytics', org: 'PLN', period: '8+ years',
         points: ['Built and deployed analytics systems for the national power distribution network', 'Developed MAGNETO, a ranking system for electricity-theft detection'] },
-      { role: 'Founder', org: 'Arla Industri Teknopatih', period: '2013 - Present' }
+      { role: 'Founder', org: 'Arla Industri Teknopatih', period: '2013 – Present' }
     ],
     education: [
       { degree: 'Master of Technology Management (Business Analytics)', inst: 'Institut Teknologi Sepuluh Nopember (ITS)', period: '' },
@@ -84,12 +84,12 @@ window.EXPERTS = {
     ],
     certifications: ['Professional Engineer'],
     projects: [
-      {"t": "MAGNETO - Electricity-Theft Detection Ranking", "loc": "PLN distribution network, Indonesia", "y": "PLN", "cat": "Grid, Metering & Analytics", "role": "Developer", "org": "PLN", "client": "PLN (state utility)", "tech": ["Machine learning", "Metering data"], "scope": ["Developed MAGNETO, a ranking system for electricity-theft detection, to prioritise suspected cases for field inspection."]},
-      {"t": "Energy Transaction & Loss Recovery", "loc": "Indramayu, West Java, Indonesia", "y": "2023-2025", "cat": "Grid, Metering & Analytics", "role": "Team Leader, Energy Transaction", "org": "PLN Indramayu", "client": "PLN (state utility)", "tech": ["Metering", "Billing", "Loss recovery"], "scope": ["Led metering management, energy-loss recovery and billing for the unit."]},
-      {"t": "AQORTA - Solar-Powered IoT Telemetry (Patented)", "loc": "Indonesia", "y": "Patent", "cat": "Grid, Metering & Analytics", "role": "Inventor", "org": "Arla Industri Teknopatih", "tech": ["IoT", "Solar power", "Environmental sensing"], "scope": ["Invented AQORTA, a patented solar-powered IoT telemetry system for air-quality and noise monitoring."]}
+      {"t": "MAGNETO — Electricity-Theft Detection Ranking", "loc": "PLN distribution network, Indonesia", "y": "PLN", "cat": "Grid, Metering & Analytics", "role": "Developer", "org": "PLN", "client": "PLN (state utility)", "tech": ["Machine learning", "Metering data"], "scope": ["Developed MAGNETO, a ranking system for electricity-theft detection, to prioritise suspected cases for field inspection."]},
+      {"t": "Energy Transaction & Loss Recovery", "loc": "Indramayu, West Java, Indonesia", "y": "2023–2025", "cat": "Grid, Metering & Analytics", "role": "Team Leader, Energy Transaction", "org": "PLN Indramayu", "client": "PLN (state utility)", "tech": ["Metering", "Billing", "Loss recovery"], "scope": ["Led metering management, energy-loss recovery and billing for the unit."]},
+      {"t": "AQORTA — Solar-Powered IoT Telemetry (Patented)", "loc": "Indonesia", "y": "Patent", "cat": "Grid, Metering & Analytics", "role": "Inventor", "org": "Arla Industri Teknopatih", "tech": ["IoT", "Solar power", "Environmental sensing"], "scope": ["Invented AQORTA, a patented solar-powered IoT telemetry system for air-quality and noise monitoring."]}
     ],
     achievements: [
-      'Patent: AQORTA - solar-powered IoT air-quality and noise telemetry system',
+      'Patent: AQORTA — solar-powered IoT air-quality and noise telemetry system',
       '7 scientific publications',
       'Best Paper & Best Presenter, ICoDSA 2025'
     ],
@@ -119,7 +119,7 @@ window.EXPERTS = {
     headline: 'Certified General & Electrical OHS Expert · Class D Fire Warden · Co-Founder, Electra Academy',
     summary: 'Occupational health and safety specialist with 9+ years in power distribution at Indonesia\'s national utility, covering distribution-network construction control, energy-transaction metering maintenance and HSE. Actively applies artificial intelligence to improve the reliability and safety of power systems, and co-founded Electra Academy.',
     experience: [
-      { role: 'Power distribution - construction, metering & HSE', org: 'National electricity utility', period: '9+ years',
+      { role: 'Power distribution — construction, metering & HSE', org: 'National electricity utility', period: '9+ years',
         points: ['Control of distribution-network construction', 'Maintenance of energy-transaction metering (APP)', 'Health, safety, security and environment (K3L) programmes', 'Applying AI to power-system reliability and safety'] },
       { role: 'Co-Founder', org: 'Electra Academy', period: '' }
     ],
@@ -127,7 +127,7 @@ window.EXPERTS = {
       { degree: 'D3, Electrical Engineering', inst: 'Universitas Diponegoro', period: '' },
       { degree: 'S1, Accounting', inst: 'Universitas Terbuka', period: '' }
     ],
-    certifications: ['Ahli K3 Umum - Certified General OHS Expert', 'Ahli K3 Listrik - Certified Electrical OHS Expert', 'Petugas Peran Kebakaran Kelas D - Class D Fire Warden'],
+    certifications: ['Ahli K3 Umum — Certified General OHS Expert', 'Ahli K3 Listrik — Certified Electrical OHS Expert', 'Petugas Peran Kebakaran Kelas D — Class D Fire Warden'],
     tags: ['General & Electrical OHS', 'HIRARC & LOTO', 'Distribution Construction', 'Metering & Energy Transactions', 'Fire Protection', 'HSE Audits']
   },
 
@@ -155,15 +155,15 @@ window.EXPERTS = {
     links: [{ label: 'LinkedIn', url: 'https://linkedin.com/in/mrizkymaulanda' }],
     summary: 'Electrical engineer with 9+ years in the power transformer industry, currently After Sales Service Manager at PT Huaming Power Indonesia and formerly a Reinhausen (MR) certified Premium Service Provider for OLTC products. Plans and executes after-sales and service-network strategy for Indonesia, managing utilities (incl. PLN), transformer OEMs and industrial accounts, and combines deep technical product expertise with consultative, customer-facing support across Indonesia, Malaysia, Australia and Taiwan.',
     experience: [
-      { role: 'After Sales Service Manager', org: 'PT Huaming Power Indonesia (Shanghai Huaming Power Equipment Group)', period: '2024 - Present',
+      { role: 'After Sales Service Manager', org: 'PT Huaming Power Indonesia (Shanghai Huaming Power Equipment Group)', period: '2024 – Present',
         points: ['Plans and executes the after-sales service and support strategy for Huaming tap-changer products across Indonesia', 'Maintains direct contact with utilities (incl. PLN), transformer OEMs and industrial end users; monitors customer satisfaction, industry trends and competing products', 'Develops the local representative and service-partner network through selection, training and supervision', 'Represents Huaming at industry trade shows, seminars and technical conferences; delivers technical presentations and product training'] },
-      { role: 'Field Service Engineer', org: 'PT Reinhausen Indonesia (Maschinenfabrik Reinhausen Group)', period: '2019 - 2024',
+      { role: 'Field Service Engineer', org: 'PT Reinhausen Indonesia (Maschinenfabrik Reinhausen Group)', period: '2019 – 2024',
         points: ['Primary technical contact for customers across Indonesia, Malaysia, Australia and Taiwan; certified Premium Service Provider for MR OLTC products', 'Inspection, maintenance, troubleshooting, retrofit and modification of MR on-load tap changers; product training for local and international customers', 'Supported order processing and after-sales quotations in SAP, with extensive travel across a multi-country territory'] },
-      { role: 'Quality Control / Testing Engineer - Power Transformers', org: 'PT Sintra Sinarindo Elektrik (Sintra Power)', period: '2017 - 2019',
+      { role: 'Quality Control / Testing Engineer — Power Transformers', org: 'PT Sintra Sinarindo Elektrik (Sintra Power)', period: '2017 – 2019',
         points: ['High-voltage testing and QC of power transformers from Factory Acceptance Test (FAT) to Site Acceptance Test (SAT), working directly with customer witnesses', 'Full test suites incl. IVPD, impulse, temperature rise (ONAN/ONAF), LTAC, oil breakdown and SFRA'] }
     ],
     education: [
-      { degree: 'Bachelor of Electrical Engineering', inst: 'Syiah Kuala University', period: '2012 - 2017' }
+      { degree: 'Bachelor of Electrical Engineering', inst: 'Syiah Kuala University', period: '2012 – 2017' }
     ],
     certifications: [
       'Certified Premium Service Provider, Maschinenfabrik Reinhausen: OILTAP M, V, R; VACUTAP VV, VM, VR; AVR TAPCON BU/ISM/230, ETOS; motor drives MA7, MA7/8, MA9, TAPMOTION ED',
@@ -179,9 +179,9 @@ window.EXPERTS = {
     ],
     languages: ['Bahasa Indonesia (native)', 'English (professional)'],
     projects: [
-      {"t": "Huaming On-Load Tap Changer After-Sales Programme", "loc": "Indonesia", "y": "2024-Now", "cat": "Transformer & OLTC", "role": "After Sales Service Manager", "org": "PT Huaming Power Indonesia", "client": "Utilities (incl. PLN), transformer OEMs & industrial users", "tech": ["On-load tap changers", "Power transformers"], "scope": ["Plan and execute the after-sales service and support strategy for Huaming tap-changer products across Indonesia.", "Maintain direct contact with customer accounts - utilities (incl. PLN), transformer OEMs and industrial end users - monitoring customer satisfaction, industry trends and competitive offerings.", "Develop the local representative and service-partner network through selection, training and supervision of technical partners.", "Represent Huaming products at industry trade shows, seminars and technical conferences; deliver technical presentations and product training."]},
-      {"t": "MR OLTC Field Service - Multi-Country Territory", "loc": "Indonesia, Malaysia, Australia & Taiwan", "y": "2019-2024", "cat": "Transformer & OLTC", "role": "Field Service Engineer · Certified Premium Service Provider", "org": "PT Reinhausen Indonesia (Maschinenfabrik Reinhausen Group)", "client": "Utilities, transformer OEMs & industrial users", "tech": ["On-load tap changers", "Voltage regulators", "Motor drives"], "scope": ["Primary technical contact for customer accounts across Indonesia, Malaysia, Australia and Taiwan.", "Inspection, maintenance, troubleshooting, retrofit and modification of MR on-load tap changers (OILTAP, VACUTAP; TAPCON, ETOS; MA7/MA9, TAPMOTION ED).", "Delivered product training to local and international customers.", "Supported order processing and after-sales quotations with SAP."]},
-      {"t": "Power Transformer FAT & SAT Testing", "loc": "Indonesia", "y": "2017-2019", "cat": "Transformer & OLTC", "role": "Quality Control / Testing Engineer", "org": "PT Sintra Sinarindo Elektrik (Sintra Power)", "client": "Transformer buyers (customer witnesses)", "tech": ["Power transformers", "High-voltage testing"], "scope": ["High-voltage testing and QC of power transformers from Factory Acceptance Test (FAT) to Site Acceptance Test (SAT), interfacing directly with customer witnesses.", "Full test suites including IVPD, impulse, temperature rise (ONAN/ONAF), LTAC, oil breakdown and SFRA."]}
+      {"t": "Huaming On-Load Tap Changer After-Sales Programme", "loc": "Indonesia", "y": "2024–Now", "cat": "Transformer & OLTC", "role": "After Sales Service Manager", "org": "PT Huaming Power Indonesia", "client": "Utilities (incl. PLN), transformer OEMs & industrial users", "tech": ["On-load tap changers", "Power transformers"], "scope": ["Plan and execute the after-sales service and support strategy for Huaming tap-changer products across Indonesia.", "Maintain direct contact with customer accounts — utilities (incl. PLN), transformer OEMs and industrial end users — monitoring customer satisfaction, industry trends and competitive offerings.", "Develop the local representative and service-partner network through selection, training and supervision of technical partners.", "Represent Huaming products at industry trade shows, seminars and technical conferences; deliver technical presentations and product training."]},
+      {"t": "MR OLTC Field Service — Multi-Country Territory", "loc": "Indonesia, Malaysia, Australia & Taiwan", "y": "2019–2024", "cat": "Transformer & OLTC", "role": "Field Service Engineer · Certified Premium Service Provider", "org": "PT Reinhausen Indonesia (Maschinenfabrik Reinhausen Group)", "client": "Utilities, transformer OEMs & industrial users", "tech": ["On-load tap changers", "Voltage regulators", "Motor drives"], "scope": ["Primary technical contact for customer accounts across Indonesia, Malaysia, Australia and Taiwan.", "Inspection, maintenance, troubleshooting, retrofit and modification of MR on-load tap changers (OILTAP, VACUTAP; TAPCON, ETOS; MA7/MA9, TAPMOTION ED).", "Delivered product training to local and international customers.", "Supported order processing and after-sales quotations with SAP."]},
+      {"t": "Power Transformer FAT & SAT Testing", "loc": "Indonesia", "y": "2017–2019", "cat": "Transformer & OLTC", "role": "Quality Control / Testing Engineer", "org": "PT Sintra Sinarindo Elektrik (Sintra Power)", "client": "Transformer buyers (customer witnesses)", "tech": ["Power transformers", "High-voltage testing"], "scope": ["High-voltage testing and QC of power transformers from Factory Acceptance Test (FAT) to Site Acceptance Test (SAT), interfacing directly with customer witnesses.", "Full test suites including IVPD, impulse, temperature rise (ONAN/ONAF), LTAC, oil breakdown and SFRA."]}
     ],
     tags: ['Power Transformers', 'On-Load Tap Changers', 'Transformer Testing (FAT/SAT)', 'SFRA & HV Testing', 'Retrofit & Maintenance', 'After-Sales Service']
   },
@@ -198,30 +198,30 @@ window.EXPERTS = {
       { k: 'S.T.', v: 'Electrical (Power) Engineering · Universitas Indonesia · GPA 3.72' },
       { k: '10 Years', v: 'Solar, wind, hydro, BESS & hybrid in Indonesia' },
       { k: '37 Projects', v: '100 kWp rooftop to 425 MWp floating PV' },
-      { k: 'BESS up to 350 MWh', v: 'Hybrid PV-BESS-genset systems' },
+      { k: 'BESS up to 350 MWh', v: 'Hybrid PV–BESS–genset systems' },
       { k: '6 Publications', v: 'International conference papers on PV' }
     ],
     specializations: [
       { t: 'Solar PV & Floating PV Design', d: 'Plant sizing, layout design and energy-yield simulation for ground-mounted, rooftop and floating PV, from 100 kWp rooftops to 425 MWp floating plants.', s: ['PVsyst', 'PVDesign', 'Helioscope', 'Energy yield', 'Floating PV'] },
-      { t: 'BESS & Hybrid Systems', d: 'Hybrid PV-BESS-genset modelling and sizing (BESS up to 350 MWh), cluster-based village electrification and a 1 GW wind-solar-BESS-gas pre-feasibility.', s: ['HOMER', 'BESS sizing', 'Hybrid modelling', 'Microgrids'] },
+      { t: 'BESS & Hybrid Systems', d: 'Hybrid PV–BESS–genset modelling and sizing (BESS up to 350 MWh), cluster-based village electrification and a 1 GW wind–solar–BESS–gas pre-feasibility.', s: ['HOMER', 'BESS sizing', 'Hybrid modelling', 'Microgrids'] },
       { t: 'Grid Interconnection & Impact Studies', d: 'Grid assessments, interconnection and impact studies with PLN for solar, wind and hydro, plus BESS integration on 20 kV distribution networks.', s: ['DIgSILENT', 'ETAP', 'Grid impact study', '20 kV distribution'] },
       { t: 'Tender, EPC & Feasibility Support', d: 'Technical bidding documents and EPC/OEM selection under PLN RFP/PPA and lender requirements, FEED, resource assessment and feasibility studies.', s: ['Technical specifications', 'EPC selection', 'Lender requirements', 'PPA support'] }
     ],
     summary: 'Renewable energy technical specialist with 10 years of experience in Indonesia across solar PV, floating PV, wind, hydro, BESS and hybrid systems. Skilled in grid interconnection and impact studies, power plant design, energy-yield simulation, and technical support for EPC and OEM tenders under PLN, C&I and lender requirements.',
     experience: [
-      { role: 'Renewable Energy Technical Specialist', org: 'Independent', period: 'Oct 2023 - Present',
+      { role: 'Renewable Energy Technical Specialist', org: 'Independent', period: 'Oct 2023 – Present',
         points: ['Engineering support and deliverables for renewable energy development: hybrid system modelling, power system design and studies, energy-yield analysis, plant design and feasibility studies'] },
-      { role: 'Renewable Energy Technical Specialist', org: 'Akuo Energy Indonesia', period: 'Oct 2022 - Present',
+      { role: 'Renewable Energy Technical Specialist', org: 'Akuo Energy Indonesia', period: 'Oct 2022 – Present',
         points: ['Collects and analyses data for FEED, resource assessment, performance evaluation and feasibility studies', 'Defines technical specifications, scopes of work and requirements for technical bidding documents in line with PLN RFP/PPA and lender requirements', 'Coordinates technical consultants, OEMs and EPC contractors to optimise technology performance and competitiveness', 'Leads technical and ESG preparation, selection and execution of EPC contracts', 'Supports subsidiaries and project companies (SPCs); screens and recommends consultants, EPC contractors and OEMs'] },
-      { role: 'Electrical Engineer', org: 'Akuo Energy Indonesia', period: 'Sep 2016 - Oct 2022',
+      { role: 'Electrical Engineer', org: 'Akuo Energy Indonesia', period: 'Sep 2016 – Oct 2022',
         points: ['Grid assessments, grid impact studies, energy-yield assessments, power plant design and electrical engineering for solar, wind, hydro and biomass projects'] },
-      { role: 'Research Assistant', org: 'Tropical Renewable Energy Center (TREC), Universitas Indonesia', period: 'Nov 2015 - Aug 2016',
+      { role: 'Research Assistant', org: 'Tropical Renewable Energy Center (TREC), Universitas Indonesia', period: 'Nov 2015 – Aug 2016',
         points: ['Research on off-grid and on-grid PV implementation in Indonesia; six papers published at international conferences'] },
-      { role: 'Electrical Energy Conversion Laboratory Assistant', org: 'Department of Electrical Engineering, Universitas Indonesia', period: 'Aug 2014 - Aug 2016',
+      { role: 'Electrical Energy Conversion Laboratory Assistant', org: 'Department of Electrical Engineering, Universitas Indonesia', period: 'Aug 2014 – Aug 2016',
         points: ['Assisted power engineering and power electronics experiments; designed experiment modules and maintained equipment'] }
     ],
     education: [
-      { degree: 'Bachelor of Engineering, Electrical (Power) Engineering - GPA 3.72/4.00', inst: 'Universitas Indonesia · Thesis: minimum line-loss calculation for optimum PV penetration capacity and location on radial distribution systems', period: '2016' }
+      { degree: 'Bachelor of Engineering, Electrical (Power) Engineering — GPA 3.72/4.00', inst: 'Universitas Indonesia · Thesis: minimum line-loss calculation for optimum PV penetration capacity and location on radial distribution systems', period: '2016' }
     ],
     achievements: [
       'Six research papers published at international conferences',
@@ -238,7 +238,7 @@ window.EXPERTS = {
       {"t": "Floating PV 425 MWp", "loc": "Lampung, Indonesia", "y": "2026", "role": "Renewable Energy Technical Specialist", "org": "Akuo Energy Indonesia", "tech": ["Floating PV"], "scope": ["Developed power plant sizing, design, and yield simulation."], "pv": 425, "d": "Developed power plant sizing, design, and yield simulation."},
       {"t": "Hybrid PV 77 MWp + BESS 13 MWh (PLN)", "loc": "Central Java, Indonesia", "y": "2026", "role": "Renewable Energy Technical Specialist", "org": "Akuo Energy Indonesia", "client": "PLN (state utility)", "tech": ["Solar PV", "BESS", "Hybrid system"], "scope": ["Developed power plant sizing, design, yield simulation, and grid interconnection study.", "Provided engineering support for the competitive bidding tender, including EPC tender selection."], "pv": 77, "bess": 13, "d": "Developed power plant sizing, design, yield simulation, and grid interconnection study. Provided engineering support for the competitive bidding tender, including EPC tender selection."},
       {"t": "BESS Initial Integration Study Consultation", "loc": "Jakarta, Indonesia", "y": "2026", "role": "Renewable Energy Technical Specialist", "org": "Independent", "tech": ["BESS"], "scope": ["Provided technical sizing and initial grid analysis for BESS integration in a 20 kV PLN distribution system."], "d": "Provided technical sizing and initial grid analysis for BESS integration in a 20 kV PLN distribution system."},
-      {"t": "3 Wind Farm Sites - 750 MW", "loc": "Java, Indonesia", "y": "2025", "role": "Renewable Energy Technical Specialist", "org": "Akuo Energy Indonesia", "tech": ["Wind"], "scope": ["Developed the grid assessment report for three potential sites."], "mw": 750, "d": "Developed the grid assessment report for three potential sites."},
+      {"t": "3 Wind Farm Sites – 750 MW", "loc": "Java, Indonesia", "y": "2025", "role": "Renewable Energy Technical Specialist", "org": "Akuo Energy Indonesia", "tech": ["Wind"], "scope": ["Developed the grid assessment report for three potential sites."], "mw": 750, "d": "Developed the grid assessment report for three potential sites."},
       {"t": "Floating PV 348 MWp", "loc": "Banten, Indonesia", "y": "2025", "role": "Renewable Energy Technical Specialist", "org": "Akuo Energy Indonesia", "tech": ["Floating PV"], "scope": ["Developed power plant sizing, design, and yield simulation."], "pv": 348, "d": "Developed power plant sizing, design, and yield simulation."},
       {"t": "Floating PV 114 MWp", "loc": "East Kalimantan, Indonesia", "y": "2025", "role": "Renewable Energy Technical Specialist", "org": "Akuo Energy Indonesia", "tech": ["Floating PV"], "scope": ["Developed power plant sizing, design, and yield simulation."], "pv": 114, "d": "Developed power plant sizing, design, and yield simulation."},
       {"t": "Wind Farm 60 MW + BESS 13 MWh (PLN)", "loc": "West Sulawesi, Indonesia", "y": "2025", "role": "Renewable Energy Technical Specialist", "org": "Akuo Energy Indonesia", "client": "PLN (state utility)", "tech": ["Wind", "BESS"], "scope": ["Performed the grid interconnection study in collaboration with PLN.", "Developed the electrical design and optimization, including the BESS.", "Provided engineering support for the competitive bidding tender, including EPC tender selection."], "bess": 13, "mw": 60, "d": "Performed the grid interconnection study in collaboration with PLN. Developed the electrical design and optimization, including the BESS. Provided engineering support for the competitive bidding tender, including EPC tender selection."},
@@ -287,65 +287,65 @@ window.EXPERTS = {
       { k: 'LL.M.', v: 'International Law · The Australian National University · GPA 5.375/7' },
       { k: 'S.H.', v: 'Law & Government · Universitas Gadjah Mada · GPA 3.91' },
       { k: 'LPDP Scholar', v: 'Indonesia Endowment Fund for Education, Ministry of Finance' },
-      { k: 'Legislative Advisor', v: 'Expert Staff, DPR RI (2024 - present)' },
+      { k: 'Legislative Advisor', v: 'Expert Staff, DPR RI (2024 – present)' },
       { k: 'Best Research Paper', v: 'IV OIC Youth Scientific Congress, Kazan (2026)' }
     ],
     specializations: [
       { t: 'Energy & Climate Policy and Regulation', d: 'Policy, regulatory and incentive frameworks for low-emission growth in the energy and infrastructure sectors, supporting the Government of Indonesia through Tetra Tech.', s: ['Low-emission growth', 'Regulatory frameworks', 'Fiscal incentives', 'Energy infrastructure'] },
       { t: 'Legislative Drafting & Review', d: 'Providing expertise, analysis and support to members of the House of Representatives in crafting, reviewing and refining proposed bills.', s: ['Bill drafting', 'Legal analysis', 'Policy review', 'Parliamentary support'] },
       { t: 'Climate Finance & Green Investment', d: 'Legal and regulatory analysis of financial frameworks for a sustainable endowment fund (WRI Indonesia), investment-policy research (Jakarta Investment Center) and climate-funding research (Rumah Energi).', s: ['Climate finance', 'Endowment fund design', 'Investment policy', 'Public & private investment'] },
-      { t: 'International & Regional Climate Diplomacy', d: 'International-law training and extensive ASEAN, Asia-Europe and UN engagement on climate change, human rights and sustainable development.', s: ['International law', 'ASEAN', 'Climate negotiations', 'Public diplomacy'] }
+      { t: 'International & Regional Climate Diplomacy', d: 'International-law training and extensive ASEAN, Asia–Europe and UN engagement on climate change, human rights and sustainable development.', s: ['International law', 'ASEAN', 'Climate negotiations', 'Public diplomacy'] }
     ],
     summary: 'Lawyer and policy specialist focused on energy, climate and investment regulation. Holds an LL.M. in International Law from The Australian National University (LPDP scholarship) and a law degree from Universitas Gadjah Mada. Currently Expert Staff to the Indonesian House of Representatives, supporting the drafting and review of bills; previously a government consultant to the Ministry of Finance through Tetra Tech on policy, regulatory and incentive frameworks for low-emission growth in the energy and infrastructure sectors, and a legal analyst at WRI Indonesia on sustainable financing. Began in energy research at the Center for Energy Studies, Universitas Gadjah Mada.',
     experience: [
-      { role: 'Expert Staff', org: 'House of Representatives of the Republic of Indonesia (DPR RI)', period: 'Nov 2024 - Present',
+      { role: 'Expert Staff', org: 'House of Representatives of the Republic of Indonesia (DPR RI)', period: 'Nov 2024 – Present',
         points: ['Provides expertise, analysis and support to members of the legislature in crafting, reviewing and refining proposed bills'] },
-      { role: 'Founder & Academy Director', org: 'Yakhero Academy', period: 'Apr 2026 - Present',
+      { role: 'Founder & Academy Director', org: 'Yakhero Academy', period: 'Apr 2026 – Present',
         points: ['Develops curricula in academic writing, research methodology and English; builds cross-sector partnerships and operational frameworks'] },
-      { role: 'Korea-ASEAN Online Supporter', org: 'Mission of the Republic of Korea to ASEAN', period: 'Jun 2026 - Present',
-        points: ['Promotes ASEAN-ROK relations through digital content and coverage of diplomatic events and regional initiatives'] },
-      { role: 'Government Consultant for the Ministry of Finance', org: 'Tetra Tech', period: 'Jan 2024 - Aug 2024',
+      { role: 'Korea–ASEAN Online Supporter', org: 'Mission of the Republic of Korea to ASEAN', period: 'Jun 2026 – Present',
+        points: ['Promotes ASEAN–ROK relations through digital content and coverage of diplomatic events and regional initiatives'] },
+      { role: 'Government Consultant for the Ministry of Finance', org: 'Tetra Tech', period: 'Jan 2024 – Aug 2024',
         points: ['Assisted the Government of Indonesia in establishing an effective policy, regulatory and incentive environment for low-emission growth in the energy and infrastructure sectors', 'Supported efforts to attract public and private investment into those sectors'] },
-      { role: 'Expert Staff, Information Materials & Investment Policy', org: 'Jakarta Investment Center', period: 'Oct 2023 - Mar 2024',
+      { role: 'Expert Staff, Information Materials & Investment Policy', org: 'Jakarta Investment Center', period: 'Oct 2023 – Mar 2024',
         points: ['Researched investment policies worldwide and developed economics articles', 'Ensured the accuracy of the institution\'s press releases and media promotions'] },
       { role: 'Climate Policy Researcher', org: 'Rumah Energi', period: '2023',
         points: ['Synthesised insights on climate change, climate funding and cooperatives in Indonesia'] },
       { role: 'Fellow, ASEAN Youth Climate Leaders Programme', org: 'ASEAN Foundation', period: '2022',
         points: ['Co-created community-based climate adaptation and mitigation strategies tailored to Southeast Asian contexts'] },
-      { role: 'Consultant - Legal Analyst', org: 'World Resources Institute (WRI) Indonesia', period: 'Jul 2021 - Dec 2021',
+      { role: 'Consultant — Legal Analyst', org: 'World Resources Institute (WRI) Indonesia', period: 'Jul 2021 – Dec 2021',
         points: ['Legal and regulatory analysis of financial frameworks to design a sustainable endowment fund model supporting ecological development in Papua'] },
       { role: 'Researcher', org: 'Forbil Institute', period: '2017',
         points: ['Research on the relationship between government as policy maker and business as main actor in improving Indonesia\'s competitiveness'] },
-      { role: 'Research Assistant', org: 'Center for Energy Studies, Universitas Gadjah Mada', period: '2015 - 2016',
+      { role: 'Research Assistant', org: 'Center for Energy Studies, Universitas Gadjah Mada', period: '2015 – 2016',
         points: ['Assisted the centre\'s energy research projects'] }
     ],
     education: [
-      { degree: 'Master of Laws (LL.M.), International Law Specialisation - GPA 5.375', inst: 'The Australian National University · LPDP Overseas Master Degree Program (Batch 144); ANU College of Law International Excellence', period: '' },
-      { degree: 'Bachelor of Law (S.H.), Law & Government Concentration - GPA 3.91', inst: 'Universitas Gadjah Mada · Pembangunan Jaya and PPA scholarships', period: '' }
+      { degree: 'Master of Laws (LL.M.), International Law Specialisation — GPA 5.375', inst: 'The Australian National University · LPDP Overseas Master Degree Program (Batch 144); ANU College of Law International Excellence', period: '' },
+      { degree: 'Bachelor of Law (S.H.), Law & Government Concentration — GPA 3.91', inst: 'Universitas Gadjah Mada · Pembangunan Jaya and PPA scholarships', period: '' }
     ],
     achievements: [
       'Best Research Paper Award, IV OIC Youth Scientific Congress, Kazan, Russia (2026)',
-      'Selected participant and presenter, ASEFInnoLab6, Shanghai - Asia-Europe Foundation (2025)',
+      'Selected participant and presenter, ASEFInnoLab6, Shanghai — Asia-Europe Foundation (2025)',
       'Most Outstanding Delegate, 5th Model ASEAN Inter-Parliamentary Assembly (2025)',
-      'Selected participant, Asia-Pacific Youth Climathon - UN ESCAP (2024)',
+      'Selected participant, Asia-Pacific Youth Climathon — UN ESCAP (2024)',
       'Delegate, 21st ASEM Seminar on Human Rights: "Human Rights and Climate Change", Luxembourg (2022)',
-      'Delegate, 3rd Asia Pacific Environmental Human Rights Defenders Forum - OHCHR & UNEP (2023)',
-      'Finalist, Falling Walls Lab Indonesia - DAAD (2021)',
+      'Delegate, 3rd Asia Pacific Environmental Human Rights Defenders Forum — OHCHR & UNEP (2023)',
+      'Finalist, Falling Walls Lab Indonesia — DAAD (2021)',
       'Gold Medal, National Undergraduate Student Scientific Week (PIMNAS XXIX), research field (2016)'
     ],
     training: [
-      'Workshop & Policy Forum: Indonesia\'s Oil and Gas Methane Management Landscape - Energy Academy Indonesia (2026)',
-      'Nature-based Solutions Capacity Building Series - EU & ASEAN Centre for Biodiversity (2026)',
-      'Global Youth Climate Training Programme - University of Oxford & Global Youth Coalition (2025)',
-      '[RE]POWER Energy Policy Bootcamp - New Energy Nexus Indonesia (2024)',
-      'Collaborative Governance Bootcamp - Pijar Foundation (2024)',
-      '9th ASEF Public Diplomacy Training: Climate Change Negotiations - Asia-Europe Foundation (2021)',
-      'Freedom and Climate Change Workshop - Friedrich-Naumann-Stiftung (2021)'
+      'Workshop & Policy Forum: Indonesia\'s Oil and Gas Methane Management Landscape — Energy Academy Indonesia (2026)',
+      'Nature-based Solutions Capacity Building Series — EU & ASEAN Centre for Biodiversity (2026)',
+      'Global Youth Climate Training Programme — University of Oxford & Global Youth Coalition (2025)',
+      '[RE]POWER Energy Policy Bootcamp — New Energy Nexus Indonesia (2024)',
+      'Collaborative Governance Bootcamp — Pijar Foundation (2024)',
+      '9th ASEF Public Diplomacy Training: Climate Change Negotiations — Asia-Europe Foundation (2021)',
+      'Freedom and Climate Change Workshop — Friedrich-Naumann-Stiftung (2021)'
     ],
     projects: [
-      {"t":"Low-Emission Growth Policy & Incentives - Ministry of Finance","loc":"Jakarta, Indonesia","y":"2024","cat":"Policy, Regulation & ESG","role":"Government Consultant","org":"Tetra Tech","client":"Ministry of Finance of Indonesia","tech":["Energy policy","Infrastructure","Fiscal incentives"],"scope":["Assisted the Government of Indonesia in establishing an effective policy, regulatory and incentive environment for low-emission growth in the energy and infrastructure sectors.","Supported efforts to attract public and private sector investment in those sectors."]},
-      {"t":"Sustainable Endowment Fund for Ecological Development in Papua","loc":"Papua, Indonesia","y":"2021","cat":"Policy, Regulation & ESG","role":"Consultant - Legal Analyst","org":"WRI Indonesia","tech":["Climate finance","Legal & regulatory analysis"],"scope":["Conducted legal and regulatory analysis of financial frameworks to design a sustainable endowment fund model that supports ecological development in Papua."]},
-      {"t":"Legislative Support - Drafting & Review of Bills","loc":"Jakarta, Indonesia","y":"2024-Now","cat":"Policy, Regulation & ESG","role":"Expert Staff","org":"House of Representatives (DPR RI)","client":"Members of the legislature","tech":["Legislation","Policy analysis"],"scope":["Providing expertise, analysis and support to members of the legislature in crafting, reviewing and refining proposed bills."]},
+      {"t":"Low-Emission Growth Policy & Incentives — Ministry of Finance","loc":"Jakarta, Indonesia","y":"2024","cat":"Policy, Regulation & ESG","role":"Government Consultant","org":"Tetra Tech","client":"Ministry of Finance of Indonesia","tech":["Energy policy","Infrastructure","Fiscal incentives"],"scope":["Assisted the Government of Indonesia in establishing an effective policy, regulatory and incentive environment for low-emission growth in the energy and infrastructure sectors.","Supported efforts to attract public and private sector investment in those sectors."]},
+      {"t":"Sustainable Endowment Fund for Ecological Development in Papua","loc":"Papua, Indonesia","y":"2021","cat":"Policy, Regulation & ESG","role":"Consultant — Legal Analyst","org":"WRI Indonesia","tech":["Climate finance","Legal & regulatory analysis"],"scope":["Conducted legal and regulatory analysis of financial frameworks to design a sustainable endowment fund model that supports ecological development in Papua."]},
+      {"t":"Legislative Support — Drafting & Review of Bills","loc":"Jakarta, Indonesia","y":"2024–Now","cat":"Policy, Regulation & ESG","role":"Expert Staff","org":"House of Representatives (DPR RI)","client":"Members of the legislature","tech":["Legislation","Policy analysis"],"scope":["Providing expertise, analysis and support to members of the legislature in crafting, reviewing and refining proposed bills."]},
       {"t":"Climate Funding & Cooperatives Research","loc":"Indonesia","y":"2023","cat":"Policy, Regulation & ESG","role":"Climate Policy Researcher","org":"Rumah Energi","tech":["Climate finance","Community energy"],"scope":["Synthesized insights on climate change, climate funding, and cooperatives in Indonesia."]}
     ],
     languages: ['Bahasa Indonesia (native)', 'English (professional)', 'Arabic'],
@@ -355,7 +355,7 @@ window.EXPERTS = {
   am: {
     name: 'Ario Maulana, B.Sc.', short: 'Ario Maulana',
     role: 'Energy Economics & ESG Specialist', card: 'ESG & Energy Economics Specialist',
-    brief: 'Geothermal and oil-and-gas economics, Scope 1-3 GHG accounting and ESG reporting.',
+    brief: 'Geothermal and oil-and-gas economics, Scope 1–3 GHG accounting and ESG reporting.',
     img: 'avatar-ario.webp',
     deg: 'B.Sc. Petroleum Eng. (Summa Cum Laude) · PhD Candidate, KFUPM',
     specialist: 'Geothermal & Oil-and-Gas Energy Economics, ESG and GHG Accounting',
@@ -365,7 +365,7 @@ window.EXPERTS = {
       { k: 'B.Sc. Petroleum Engineering', v: 'Summa Cum Laude, GPA 3.96 · Valedictorian · Minor in Management' },
       { k: 'PhD Candidate', v: 'Oil & Gas Business (Operations & Supply Chain) · KFUPM, Saudi Arabia' },
       { k: 'IPTC 2025', v: '1st World Winner, Best Project Presentation, Kuala Lumpur' },
-      { k: 'Exchange GPA 4.00', v: 'UT Austin & ITB - Petroleum and Geosciences Engineering' },
+      { k: 'Exchange GPA 4.00', v: 'UT Austin & ITB — Petroleum and Geosciences Engineering' },
       { k: '2 Peer-Reviewed Papers', v: 'Blue hydrogen & supply-chain optimisation' }
     ],
     specializations: [
@@ -376,49 +376,49 @@ window.EXPERTS = {
     ],
     summary: 'Energy engineer and ESG consultant with a petroleum engineering background (B.Sc., Summa Cum Laude, valedictorian) and a PhD candidacy in Oil & Gas Business at King Fahd University of Petroleum & Minerals. Professional exposure spans upstream drilling support at Chevron (Houston), sustainability strategy and business portfolio at Pertamina, geothermal investment and partnership analysis at the Ministry of Energy and Mineral Resources, ESG and GHG analytics at DARA (Switzerland), and regional clean-energy programme work with UNDP and FAO. Published researcher in energy-transition economics and supply-chain optimisation, and winner of the IPTC 2025 Best Project Presentation.',
     experience: [
-      { role: 'ESG & Sustainability Associate (Management Trainee)', org: 'DARA - Digital Asset Rating Agency GmbH (Aurion Group), Zug, Switzerland', period: 'Dec 2025 - Present',
+      { role: 'ESG & Sustainability Associate (Management Trainee)', org: 'DARA – Digital Asset Rating Agency GmbH (Aurion Group), Zug, Switzerland', period: 'Dec 2025 – Present',
         points: ['ESG and sustainability research for international energy clients including upstream O&G and petrochemical companies', 'Built analytical dashboards for GHG emissions data and total-cost-of-ownership analyses for energy-transition investment decisions', 'Supply-chain and operational-efficiency analysis of client energy asset portfolios across European, Asian and Middle Eastern markets'] },
-      { role: 'Drilling Engineer Support', org: 'Chevron Corporation, Houston, Texas', period: 'Oct 2025 - Dec 2025',
+      { role: 'Drilling Engineer Support', org: 'Chevron Corporation, Houston, Texas', period: 'Oct 2025 – Dec 2025',
         points: ['Supported an active Permian Basin drilling engagement, building a consolidated operational dashboard that cut report preparation from 3 days to 1', 'Applied total-cost-of-ownership analysis to drilling service provider selection and analysed workflows for non-productive-time reduction', 'Coordinated equipment and service schedules across four external drilling contractors and tracked milestones against AFE budgets'] },
-      { role: 'Program & Coordination, Secretariat Office', org: 'Ministry of Investment and Downstream Industry / BKPM', period: 'Jul 2025 - Aug 2025',
+      { role: 'Program & Coordination, Secretariat Office', org: 'Ministry of Investment and Downstream Industry / BKPM', period: 'Jul 2025 – Aug 2025',
         points: ['Coordinated an industrial investment programme involving 40+ government and private-sector partners in the energy sector', 'Market research and analysis on Indonesia\'s industrial investment and energy-sector dynamics'] },
-      { role: 'Sustainability Strategy & Business Portfolio', org: 'PT Pertamina (Persero)', period: 'Feb 2025 - Jun 2025',
+      { role: 'Sustainability Strategy & Business Portfolio', org: 'PT Pertamina (Persero)', period: 'Feb 2025 – Jun 2025',
         points: ['Analysed clean energy and business portfolio programmes including hydrogen, CCS/CCUS, gas-to-power and geothermal', 'Built sustainability KPI dashboards across six business units and total-cost-of-ownership analyses for clean energy investments'] },
-      { role: 'Geothermal Investment & Partnership Analyst (Intern)', org: 'Ministry of Energy and Mineral Resources (ESDM)', period: 'Sep 2024 - Dec 2024',
+      { role: 'Geothermal Investment & Partnership Analyst (Intern)', org: 'Ministry of Energy and Mineral Resources (ESDM)', period: 'Sep 2024 – Dec 2024',
         points: ['Pre-FS and FS feasibility analyses for geothermal working areas (WKP)', 'Partnership studies evaluating BOT, JV and Joint Operation schemes with multi-criteria decision frameworks', 'Analysed geothermal investment supply chains: equipment procurement, service-provider selection and operating cost structures'] },
-      { role: 'Geothermal Development Specialist (MSIB Intern)', org: 'PT Anugerah Indonesia Lima (AILIMA)', period: 'Sep 2024 - Dec 2024',
+      { role: 'Geothermal Development Specialist (MSIB Intern)', org: 'PT Anugerah Indonesia Lima (AILIMA)', period: 'Sep 2024 – Dec 2024',
         points: ['Applied machine learning to geothermal well performance data (JIWA system) to build predictive models for field capacity estimation and production optimisation, within a 7-member technical team'] },
-      { role: 'Project Management Consultant, Climate Community Directory', org: 'UNDP Asia & the Pacific (with Microsoft)', period: 'Apr 2026 - May 2026',
+      { role: 'Project Management Consultant, Climate Community Directory', org: 'UNDP Asia & the Pacific (with Microsoft)', period: 'Apr 2026 – May 2026',
         points: ['Regional clean-energy programme delivery and market research on clean energy supply chains and green finance across Asia-Pacific partners'] },
-      { role: 'Asia-Pacific Lead Research Assistant, Integrated Policy Review', org: 'Food and Agriculture Organization (FAO)', period: 'Jan 2023 - Mar 2026',
+      { role: 'Asia-Pacific Lead Research Assistant, Integrated Policy Review', org: 'Food and Agriculture Organization (FAO)', period: 'Jan 2023 – Mar 2026',
         points: ['Led research for a UN-funded Integrated Policy Review on food systems, energy and rural development in Indonesia'] },
-      { role: 'Founder & Director', org: 'Climate Chapter Indonesia', period: 'Dec 2020 - Present',
+      { role: 'Founder & Director', org: 'Climate Chapter Indonesia', period: 'Dec 2020 – Present',
         points: ['Leads a 3,600+ member climate organisation across 15 regions, delivering 29+ programmes with 40+ government, corporate and international partners including UNDP and Microsoft'] }
     ],
     education: [
       { degree: 'PhD Candidate, Oil and Gas Business (Operations & Supply Chain Management)', inst: 'King Fahd University of Petroleum & Minerals, Saudi Arabia', period: 'Present' },
-      { degree: 'B.Sc. Petroleum Engineering (Minor: Management) - Summa Cum Laude, GPA 3.96', inst: 'Balikpapan College of Oil and Gas Technology · Final project: economic analysis of the government drilling model to enhance geothermal development in WKP X, Maluku', period: '' },
-      { degree: 'Fall Exchange, Petroleum and Geosciences Engineering - GPA 4.00', inst: 'University of Texas at Austin', period: 'Aug 2025 - Dec 2025' },
-      { degree: 'Summer Exchange, FTTM - GPA 4.00', inst: 'Bandung Institute of Technology (ITB)', period: 'Feb 2024 - Jun 2024' },
-      { degree: 'Leadership Program on Natural Resources Management and Policy (YSEALI)', inst: 'University of Hawai\'i at Mānoa', period: 'Apr 2025 - May 2025' }
+      { degree: 'B.Sc. Petroleum Engineering (Minor: Management) — Summa Cum Laude, GPA 3.96', inst: 'Balikpapan College of Oil and Gas Technology · Final project: economic analysis of the government drilling model to enhance geothermal development in WKP X, Maluku', period: '' },
+      { degree: 'Fall Exchange, Petroleum and Geosciences Engineering — GPA 4.00', inst: 'University of Texas at Austin', period: 'Aug 2025 – Dec 2025' },
+      { degree: 'Summer Exchange, FTTM — GPA 4.00', inst: 'Bandung Institute of Technology (ITB)', period: 'Feb 2024 – Jun 2024' },
+      { degree: 'Leadership Program on Natural Resources Management and Policy (YSEALI)', inst: 'University of Hawai\'i at Mānoa', period: 'Apr 2025 – May 2025' }
     ],
     achievements: [
-      '1st World Winner, Best Project Presentation - 17th International Petroleum Technology Conference (IPTC) 2025, Kuala Lumpur',
+      '1st World Winner, Best Project Presentation — 17th International Petroleum Technology Conference (IPTC) 2025, Kuala Lumpur',
       'Student paper invitation, Stanford University Geothermal Workshop (2026)',
-      'Climate Catalyst Fellow - UNDP & Microsoft, Asia-Pacific (2026); beVisioneers Fellow - Mercedes-Benz (2026)',
-      'YSEALI Academic Fellow - U.S. Department of State, selected from 10,000+ applicants (2025)',
+      'Climate Catalyst Fellow — UNDP & Microsoft, Asia-Pacific (2026); beVisioneers Fellow — Mercedes-Benz (2026)',
+      'YSEALI Academic Fellow — U.S. Department of State, selected from 10,000+ applicants (2025)',
       'Most Outstanding Student, LLDIKTI Region XI; 1st place, East Kalimantan National Outstanding Student Competition (2025)',
-      'Publication: "The Role of Blue Hydrogen in Supporting Indonesia\'s Net Zero Emissions Target and Electric Vehicle Development Policy" - ISEJOU (2025)',
-      'Publication: "Total Cost of Ownership and Value Stream Mapping for Cost Optimization in Sunflower Supply Chains" - Countable (2025)',
+      'Publication: "The Role of Blue Hydrogen in Supporting Indonesia\'s Net Zero Emissions Target and Electric Vehicle Development Policy" — ISEJOU (2025)',
+      'Publication: "Total Cost of Ownership and Value Stream Mapping for Cost Optimization in Sunflower Supply Chains" — Countable (2025)',
       'UNFCCC observer and Indonesian youth delegate at COP28, COP29 and COP30; SPE Scholarship recipient'
     ],
     projects: [
       {"t":"Geothermal Working Area Investment & Partnership Study","loc":"Indonesia","y":"2024","cat":"Geothermal & O&G","role":"Geothermal Investment & Partnership Analyst (Intern)","org":"Ministry of Energy and Mineral Resources (ESDM)","client":"Government of Indonesia","tech":["Geothermal","Investment appraisal"],"scope":["Conducted Pre-FS and FS feasibility analyses for geothermal working areas (WKP) using quantitative investment appraisal.","Developed partnership studies evaluating BOT, JV and Joint Operation schemes with multi-criteria decision frameworks.","Analysed geothermal investment supply chains, including equipment procurement, service provider selection and operating cost structures."]},
-      {"t":"Geothermal Well Performance - Machine-Learning Optimisation","loc":"Indonesia","y":"2024","cat":"Geothermal & O&G","role":"Geothermal Development Specialist (Intern)","org":"PT Anugerah Indonesia Lima","tech":["Geothermal","Machine learning"],"scope":["Applied machine-learning algorithms to geothermal well performance data from the JIWA data management system.","Developed predictive models for field capacity estimation and production optimisation with a 7-member technical team."]},
-      {"t":"Permian Basin Drilling Campaign - Operations & Supply Chain Support","loc":"Texas, United States","y":"2025","cat":"Geothermal & O&G","role":"Drilling Engineer Support","org":"Chevron Corporation","client":"Chevron (upstream drilling)","tech":["Upstream oil & gas","Drilling operations"],"scope":["Built a consolidated operational dashboard that cut report preparation from 3 days to 1.","Applied total-cost-of-ownership analysis to drilling service provider selection and mapped workflows to identify NPT reduction.","Coordinated equipment and service schedules across four external drilling contractors, tracked against AFE budgets."]},
+      {"t":"Geothermal Well Performance — Machine-Learning Optimisation","loc":"Indonesia","y":"2024","cat":"Geothermal & O&G","role":"Geothermal Development Specialist (Intern)","org":"PT Anugerah Indonesia Lima","tech":["Geothermal","Machine learning"],"scope":["Applied machine-learning algorithms to geothermal well performance data from the JIWA data management system.","Developed predictive models for field capacity estimation and production optimisation with a 7-member technical team."]},
+      {"t":"Permian Basin Drilling Campaign — Operations & Supply Chain Support","loc":"Texas, United States","y":"2025","cat":"Geothermal & O&G","role":"Drilling Engineer Support","org":"Chevron Corporation","client":"Chevron (upstream drilling)","tech":["Upstream oil & gas","Drilling operations"],"scope":["Built a consolidated operational dashboard that cut report preparation from 3 days to 1.","Applied total-cost-of-ownership analysis to drilling service provider selection and mapped workflows to identify NPT reduction.","Coordinated equipment and service schedules across four external drilling contractors, tracked against AFE budgets."]},
       {"t":"Clean Energy & Sustainability Portfolio Analysis","loc":"Jakarta, Indonesia","y":"2025","cat":"Policy, Regulation & ESG","role":"Sustainability Strategy & Business Portfolio","org":"PT Pertamina (Persero)","client":"Pertamina business units","tech":["Hydrogen","CCS/CCUS","Gas to power","Geothermal"],"scope":["Analysed clean energy and business portfolio programmes covering hydrogen, CCS/CCUS, gas-to-power and geothermal.","Built sustainability KPI dashboards across six business units and total-cost-of-ownership analyses for clean energy investment decisions."]},
-      {"t":"ESG & GHG Analytics for International Energy Clients","loc":"Zug, Switzerland (remote)","y":"2025-Now","cat":"Policy, Regulation & ESG","role":"ESG & Sustainability Associate","org":"DARA (Aurion Group)","client":"Upstream O&G and petrochemical companies","tech":["ESG","GHG accounting"],"scope":["ESG and sustainability research for international energy-sector clients across Europe, Asia and the Middle East.","Developed analytical dashboards for GHG emissions data and TCO analyses for energy-transition investment decisions."]},
-      {"t":"Integrated Policy Review - Food Systems, Energy & Rural Development","loc":"Indonesia","y":"2023-2026","cat":"Policy, Regulation & ESG","role":"Asia-Pacific Lead Research Assistant","org":"Food and Agriculture Organization (FAO)","client":"United Nations","tech":["Policy research","Energy & food systems"],"scope":["Led research for a UN-funded Integrated Policy Review on food systems, energy and rural development in Indonesia across five research domains."]}
+      {"t":"ESG & GHG Analytics for International Energy Clients","loc":"Zug, Switzerland (remote)","y":"2025–Now","cat":"Policy, Regulation & ESG","role":"ESG & Sustainability Associate","org":"DARA (Aurion Group)","client":"Upstream O&G and petrochemical companies","tech":["ESG","GHG accounting"],"scope":["ESG and sustainability research for international energy-sector clients across Europe, Asia and the Middle East.","Developed analytical dashboards for GHG emissions data and TCO analyses for energy-transition investment decisions."]},
+      {"t":"Integrated Policy Review — Food Systems, Energy & Rural Development","loc":"Indonesia","y":"2023–2026","cat":"Policy, Regulation & ESG","role":"Asia-Pacific Lead Research Assistant","org":"Food and Agriculture Organization (FAO)","client":"United Nations","tech":["Policy research","Energy & food systems"],"scope":["Led research for a UN-funded Integrated Policy Review on food systems, energy and rural development in Indonesia across five research domains."]}
     ],
     skills: [
       'Analysis: techno-economic feasibility, total cost of ownership (TCO), value stream mapping, multi-criteria decision-making, econometrics',
@@ -435,75 +435,75 @@ window.EXPERTS = {
     img: 'avatar-daryl.webp',
     deg: 'M.P.E. (Curtin, Distinction) · S.T. (ITB, Cum Laude)',
     specialist: 'Power System & Generation Expansion Planning, Renewable Integration and Microgrid Optimisation',
-    headline: 'System Planning Engineer, PT PLN (Persero) Head Office · RUPTL 2025-2034 Drafting Committee (Eastern Indonesia) · IEEE author · Elsevier peer reviewer',
+    headline: 'System Planning Engineer, PT PLN (Persero) Head Office · RUPTL 2025–2034 Drafting Committee (Eastern Indonesia) · IEEE author · Elsevier peer reviewer',
     credentials: [
-      { k: 'M.P.E. - Distinction', v: 'Emerging Power Systems · Curtin University · WAM 87.73/100' },
-      { k: 'S.T. - Cum Laude', v: 'Electrical Engineering · Institut Teknologi Bandung · GPA 3.83' },
-      { k: 'RUPTL 2025-2034', v: 'Drafting Committee Member, Eastern Indonesia' },
+      { k: 'M.P.E. — Distinction', v: 'Emerging Power Systems · Curtin University · WAM 87.73/100' },
+      { k: 'S.T. — Cum Laude', v: 'Electrical Engineering · Institut Teknologi Bandung · GPA 3.83' },
+      { k: 'RUPTL 2025–2034', v: 'Drafting Committee Member, Eastern Indonesia' },
       { k: '2 IEEE Papers', v: 'Pumped hydro storage & hybrid microgrid optimisation' },
-      { k: 'Peer Reviewer', v: 'Elsevier - Computers & Electrical Engineering' },
-      { k: '15 Feasibility Evaluations', v: 'KKO & KKF reviews of 30-1,400 MW power plants in Sulawesi' }
+      { k: 'Peer Reviewer', v: 'Elsevier — Computers & Electrical Engineering' },
+      { k: '15 Feasibility Evaluations', v: 'KKO & KKF reviews of 30–1,400 MW power plants in Sulawesi' }
     ],
     specializations: [
-      { t: 'Generation & Transmission Expansion Planning', d: 'Long-term generation expansion plans using demand forecasting and scenario-based simulation at PLN Head Office, including drafting the national electricity supply plan (RUPTL 2025-2034) for Eastern Indonesia.', s: ['RUPTL', 'Demand forecasting', 'Scenario simulation', 'PLEXOS'] },
+      { t: 'Generation & Transmission Expansion Planning', d: 'Long-term generation expansion plans using demand forecasting and scenario-based simulation at PLN Head Office, including drafting the national electricity supply plan (RUPTL 2025–2034) for Eastern Indonesia.', s: ['RUPTL', 'Demand forecasting', 'Scenario simulation', 'PLEXOS'] },
       { t: 'Renewable Integration & Grid Studies', d: 'Renewable integration strategies and grid modernisation, and evaluation of smelter loads and variable renewable generation on system stability and quality, including compensator and BESS modelling.', s: ['DIgSILENT PowerFactory', 'ETAP', 'Load flow & stability', 'Smelter & BESS modelling'] },
       { t: 'Hybrid Microgrid & Island System Optimisation', d: 'Optimisation of islanded hybrid microgrids for emission reduction and cost minimisation using evolutionary computation, with techno-economic and multi-scenario studies (Nusa Penida, Semau Island).', s: ['Evolutionary computation', 'Techno-economics', 'Emission reduction', 'Islanded systems'] },
       { t: 'Distribution Efficiency, Metering & Reliability', d: 'Loss-reduction and efficiency studies on medium- and low-voltage networks in Bali, electronic meter testing and early AMI work, and reliability assessment methods.', s: ['Loss reduction', 'AMI & metering', 'LOLP / LOLE', 'Monte Carlo'] }
     ],
-    summary: 'Power system planning engineer at PT PLN (Persero) Head Office with nearly a decade at the national utility, spanning metering, distribution efficiency, asset management, performance control and system planning. Develops long-term generation expansion plans, renewable integration strategies and feasibility studies, and served on the drafting committee of RUPTL 2025-2034 for Eastern Indonesia. Holds a Master of Professional Engineering in Emerging Power Systems from Curtin University (Distinction, PLN scholarship), with research on AI-based optimisation of island power systems, and a cum laude electrical engineering degree from ITB.',
+    summary: 'Power system planning engineer at PT PLN (Persero) Head Office with nearly a decade at the national utility, spanning metering, distribution efficiency, asset management, performance control and system planning. Develops long-term generation expansion plans, renewable integration strategies and feasibility studies, and served on the drafting committee of RUPTL 2025–2034 for Eastern Indonesia. Holds a Master of Professional Engineering in Emerging Power Systems from Curtin University (Distinction, PLN scholarship), with research on AI-based optimisation of island power systems, and a cum laude electrical engineering degree from ITB.',
     experience: [
-      { role: 'System Planning Engineer', org: 'PT PLN (Persero) Head Office, Jakarta', period: 'Jul 2024 - Present',
-        points: ['Develops and supports renewable integration strategies and grid modernisation efforts', 'Develops long-term generation expansion plans using demand forecasting and scenario-based simulations', 'Conducts technical and financial feasibility studies for future power system projects', 'Evaluated Project Feasibility Studies (KKP) - operational (KKO) and financial (KKF) - for 15 generation projects in Sulawesi: hydro (400-1,400 MW), geothermal, gas engine, solar, wind and biomass'] },
-      { role: 'Performance Control Engineer', org: 'PT PLN (Persero) Head Office, Jakarta', period: 'Jul 2021 - Jul 2022',
+      { role: 'System Planning Engineer', org: 'PT PLN (Persero) Head Office, Jakarta', period: 'Jul 2024 – Present',
+        points: ['Develops and supports renewable integration strategies and grid modernisation efforts', 'Develops long-term generation expansion plans using demand forecasting and scenario-based simulations', 'Conducts technical and financial feasibility studies for future power system projects', 'Evaluated Project Feasibility Studies (KKP) — operational (KKO) and financial (KKF) — for 15 generation projects in Sulawesi: hydro (400–1,400 MW), geothermal, gas engine, solar, wind and biomass'] },
+      { role: 'Performance Control Engineer', org: 'PT PLN (Persero) Head Office, Jakarta', period: 'Jul 2021 – Jul 2022',
         points: ['Designed and implemented performance improvement frameworks for grid operations', 'Performed analytical assessments and troubleshooting for operational issues'] },
-      { role: 'Asset Management Engineer', org: 'PT PLN (Persero) Head Office, Jakarta', period: 'Jul 2020 - Jul 2021',
+      { role: 'Asset Management Engineer', org: 'PT PLN (Persero) Head Office, Jakarta', period: 'Jul 2020 – Jul 2021',
         points: ['Ensured quality and accuracy of asset databases, data warehouses and materials management', 'Maintained standardisation and reliability improvement of asset records'] },
-      { role: 'Distribution Grid Efficiency Engineer', org: 'PT PLN (Persero) Distribution Unit of Bali, Denpasar', period: 'Jun 2017 - Jul 2020',
+      { role: 'Distribution Grid Efficiency Engineer', org: 'PT PLN (Persero) Distribution Unit of Bali, Denpasar', period: 'Jun 2017 – Jul 2020',
         points: ['Conducted loss-reduction studies and grid efficiency optimisation in medium- and low-voltage networks', 'Analysed distribution system issues and developed corrective action strategies'] },
-      { role: 'Electronic Meter Engineer', org: 'PT PLN (Persero) Distribution Unit of Bali, Denpasar', period: 'Jan 2017 - Jun 2017',
+      { role: 'Electronic Meter Engineer', org: 'PT PLN (Persero) Distribution Unit of Bali, Denpasar', period: 'Jan 2017 – Jun 2017',
         points: ['Tested, evaluated and verified electronic energy meters', 'Supported early smart metering and Advanced Metering Infrastructure (AMI) activities'] },
-      { role: 'Research - Master\'s Design Project', org: 'Curtin University, Australia', period: '2023 - 2024',
+      { role: 'Research — Master\'s Design Project', org: 'Curtin University, Australia', period: '2023 – 2024',
         points: ['Developed optimisation models for hybrid microgrids using evolutionary computation', 'Conducted techno-economic and emission-reduction studies and multi-scenario simulations for islanded power systems'] }
     ],
     education: [
-      { degree: 'Master of Professional Engineering, Emerging Power Systems - Distinction (WAM 87.73/100)', inst: 'Curtin University, Australia · PLN full scholarship · Project: optimisation of the Nusa Penida island power system for emission reduction and cost minimisation using evolutionary-computation AI', period: '2022 - 2024' },
-      { degree: 'Bachelor of Science (S.T.), Electrical Engineering - Cum Laude (GPA 3.83/4.00)', inst: 'Institut Teknologi Bandung · Thesis: Google Glass-based digital assistant system for hospitals', period: '2012 - 2016' }
+      { degree: 'Master of Professional Engineering, Emerging Power Systems — Distinction (WAM 87.73/100)', inst: 'Curtin University, Australia · PLN full scholarship · Project: optimisation of the Nusa Penida island power system for emission reduction and cost minimisation using evolutionary-computation AI', period: '2022 – 2024' },
+      { degree: 'Bachelor of Science (S.T.), Electrical Engineering — Cum Laude (GPA 3.83/4.00)', inst: 'Institut Teknologi Bandung · Thesis: Google Glass-based digital assistant system for hospitals', period: '2012 – 2016' }
     ],
     achievements: [
-      'Publication: "Pumped Hydro Energy Storage for Load Shifting in the Sulawesi Power System" - IEEE ICT-PEP 2025',
-      'Publication: "Multi-objective Optimization of Hybrid Microgrid System of Semau Island in Indonesia: Minimising Energy Cost and Carbon Emission Using Evolutionary Computation" - IEEE PREE 2024',
-      'Presenter: Nusa Penida island power system optimisation - 9th COIA-2024, Istanbul',
-      'Peer Reviewer, Elsevier - Computers & Electrical Engineering (2026)',
-      'Winner, Energy Communication Hackathon - Australian Institute of Energy, Perth (2022)',
+      'Publication: "Pumped Hydro Energy Storage for Load Shifting in the Sulawesi Power System" — IEEE ICT-PEP 2025',
+      'Publication: "Multi-objective Optimization of Hybrid Microgrid System of Semau Island in Indonesia: Minimising Energy Cost and Carbon Emission Using Evolutionary Computation" — IEEE PREE 2024',
+      'Presenter: Nusa Penida island power system optimisation — 9th COIA-2024, Istanbul',
+      'Peer Reviewer, Elsevier — Computers & Electrical Engineering (2026)',
+      'Winner, Energy Communication Hackathon — Australian Institute of Energy, Perth (2022)',
       'PT PLN (Persero) full Master\'s scholarship (2022)'
     ],
     training: [
-      'PLEXOS Intermediate Training - Energy Exemplar, Adelaide (2026)',
-      'Smelter Load, Compensators and BESS Modelling using DIgSILENT PowerFactory - ITB (2026)',
-      'Energy Management, Strategic Planning & Integration for Renewable Energy - PT PLN (2025)'
+      'PLEXOS Intermediate Training — Energy Exemplar, Adelaide (2026)',
+      'Smelter Load, Compensators and BESS Modelling using DIgSILENT PowerFactory — ITB (2026)',
+      'Energy Management, Strategic Planning & Integration for Renewable Energy — PT PLN (2025)'
     ],
     projects: [
-      {"t": "Sulbagsel Hydropower Plant (PLTA) 500 MW - Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024-2026", "cat": "Hydro", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Hydropower", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 500 MW hydropower power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."], "mw": 500},
-      {"t": "Sulbagsel Hydropower Plant (PLTA) 1,400 MW - Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024-2026", "cat": "Hydro", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Hydropower", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 1400 MW hydropower power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."], "mw": 1400},
-      {"t": "Sulbagsel Hydropower Plant (PLTA) 400 MW - Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024-2026", "cat": "Hydro", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Hydropower", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 400 MW hydropower power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."], "mw": 400},
-      {"t": "Sulbagsel Hydropower Plant (PLTA) 600 MW - Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024-2026", "cat": "Hydro", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Hydropower", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 600 MW hydropower power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."], "mw": 600},
-      {"t": "Kotamobagu Geothermal Power Plant (PLTP) 80 MW - Feasibility Study Evaluation", "loc": "Kotamobagu, North Sulawesi, Indonesia", "y": "2024-2026", "cat": "Geothermal & O&G", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Geothermal", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 80 MW geothermal power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
-      {"t": "Sulbagut Geothermal Power Plant (PLTP) 30 MW - Feasibility Study Evaluation", "loc": "North Sulawesi system (Sulbagut), Indonesia", "y": "2024-2026", "cat": "Geothermal & O&G", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Geothermal", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 30 MW geothermal power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
-      {"t": "Sulbagut Geothermal Power Plant (PLTP) 40 MW - Feasibility Study Evaluation", "loc": "North Sulawesi system (Sulbagut), Indonesia", "y": "2024-2026", "cat": "Geothermal & O&G", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Geothermal", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 40 MW geothermal power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
-      {"t": "Baubau 2 Gas Engine Power Plant (PLTMG) 30 MW - Feasibility Study Evaluation", "loc": "Baubau, Southeast Sulawesi, Indonesia", "y": "2024-2026", "cat": "Geothermal & O&G", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Gas engine", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 30 MW gas engine power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
-      {"t": "Sulbagsel Solar Power Plant (PLTS) 50 MW - Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024-2026", "cat": "Solar PV", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Solar PV", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 50 MW solar pv power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
-      {"t": "Sulbagsel Solar Power Plant (PLTS) 73 MW - Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024-2026", "cat": "Solar PV", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Solar PV", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 73 MW solar pv power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
-      {"t": "Sulbagut Solar Power Plant (PLTS) 32 MW - Feasibility Study Evaluation", "loc": "North Sulawesi system (Sulbagut), Indonesia", "y": "2024-2026", "cat": "Solar PV", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Solar PV", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 32 MW solar pv power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
-      {"t": "Sulbagsel Solar Power Plant (PLTS) 168 MW - Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024-2026", "cat": "Solar PV", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Solar PV", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 168 MW solar pv power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
-      {"t": "Sulbagut Wind Power Plant (PLTB) 60 MW - Feasibility Study Evaluation", "loc": "North Sulawesi system (Sulbagut), Indonesia", "y": "2024-2026", "cat": "Wind", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Wind", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 60 MW wind power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."], "mw": 60},
-      {"t": "Sulbagsel Wind Power Plant (PLTB) 100 MW - Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024-2026", "cat": "Wind", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Wind", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 100 MW wind power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."], "mw": 100},
-      {"t": "Sulbagut Biomass Power Plant (PLTBm) 50 MW - Feasibility Study Evaluation", "loc": "North Sulawesi system (Sulbagut), Indonesia", "y": "2024-2026", "cat": "Bioenergy", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Biomass", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 50 MW biomass power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
-      {"t":"RUPTL 2025-2034 - National Electricity Supply Business Plan","loc":"Eastern Indonesia","y":"2025","cat":"Grid, Metering & Analytics","role":"Drafting Committee Member, Eastern Region","org":"PT PLN (Persero)","client":"Ministry of Energy and Mineral Resources / PLN","tech":["Generation expansion planning","Transmission planning"],"scope":["Drafting committee member for the Eastern Indonesia region of the national electricity supply business plan (RUPTL 2025-2034), issued by the Ministry of Energy and Mineral Resources and drafted by PT PLN (Persero)."]},
+      {"t": "Sulbagsel Hydropower Plant (PLTA) 500 MW — Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024–2026", "cat": "Hydro", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Hydropower", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 500 MW hydropower power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."], "mw": 500},
+      {"t": "Sulbagsel Hydropower Plant (PLTA) 1,400 MW — Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024–2026", "cat": "Hydro", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Hydropower", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 1400 MW hydropower power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."], "mw": 1400},
+      {"t": "Sulbagsel Hydropower Plant (PLTA) 400 MW — Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024–2026", "cat": "Hydro", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Hydropower", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 400 MW hydropower power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."], "mw": 400},
+      {"t": "Sulbagsel Hydropower Plant (PLTA) 600 MW — Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024–2026", "cat": "Hydro", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Hydropower", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 600 MW hydropower power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."], "mw": 600},
+      {"t": "Kotamobagu Geothermal Power Plant (PLTP) 80 MW — Feasibility Study Evaluation", "loc": "Kotamobagu, North Sulawesi, Indonesia", "y": "2024–2026", "cat": "Geothermal & O&G", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Geothermal", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 80 MW geothermal power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
+      {"t": "Sulbagut Geothermal Power Plant (PLTP) 30 MW — Feasibility Study Evaluation", "loc": "North Sulawesi system (Sulbagut), Indonesia", "y": "2024–2026", "cat": "Geothermal & O&G", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Geothermal", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 30 MW geothermal power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
+      {"t": "Sulbagut Geothermal Power Plant (PLTP) 40 MW — Feasibility Study Evaluation", "loc": "North Sulawesi system (Sulbagut), Indonesia", "y": "2024–2026", "cat": "Geothermal & O&G", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Geothermal", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 40 MW geothermal power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
+      {"t": "Baubau 2 Gas Engine Power Plant (PLTMG) 30 MW — Feasibility Study Evaluation", "loc": "Baubau, Southeast Sulawesi, Indonesia", "y": "2024–2026", "cat": "Geothermal & O&G", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Gas engine", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 30 MW gas engine power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
+      {"t": "Sulbagsel Solar Power Plant (PLTS) 50 MW — Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024–2026", "cat": "Solar PV", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Solar PV", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 50 MW solar pv power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
+      {"t": "Sulbagsel Solar Power Plant (PLTS) 73 MW — Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024–2026", "cat": "Solar PV", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Solar PV", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 73 MW solar pv power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
+      {"t": "Sulbagut Solar Power Plant (PLTS) 32 MW — Feasibility Study Evaluation", "loc": "North Sulawesi system (Sulbagut), Indonesia", "y": "2024–2026", "cat": "Solar PV", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Solar PV", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 32 MW solar pv power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
+      {"t": "Sulbagsel Solar Power Plant (PLTS) 168 MW — Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024–2026", "cat": "Solar PV", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Solar PV", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 168 MW solar pv power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
+      {"t": "Sulbagut Wind Power Plant (PLTB) 60 MW — Feasibility Study Evaluation", "loc": "North Sulawesi system (Sulbagut), Indonesia", "y": "2024–2026", "cat": "Wind", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Wind", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 60 MW wind power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."], "mw": 60},
+      {"t": "Sulbagsel Wind Power Plant (PLTB) 100 MW — Feasibility Study Evaluation", "loc": "South Sulawesi system (Sulbagsel), Indonesia", "y": "2024–2026", "cat": "Wind", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Wind", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 100 MW wind power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."], "mw": 100},
+      {"t": "Sulbagut Biomass Power Plant (PLTBm) 50 MW — Feasibility Study Evaluation", "loc": "North Sulawesi system (Sulbagut), Indonesia", "y": "2024–2026", "cat": "Bioenergy", "role": "Project Feasibility Study Evaluator (KKO & KKF)", "org": "PT PLN (Persero)", "client": "PT PLN (Persero)", "tech": ["Biomass", "Operational feasibility (KKO)", "Financial feasibility (KKF)"], "scope": ["Evaluated the Project Feasibility Study (KKP) for a 50 MW biomass power plant in Sulawesi, covering the Operational Feasibility Assessment (KKO) and Financial Feasibility Assessment (KKF).", "Reviewed operational feasibility: power system requirements, generation capacity, energy contribution and integration into the existing network.", "Assessed financial feasibility: investment cost, operating cost and financial viability."]},
+      {"t":"RUPTL 2025–2034 — National Electricity Supply Business Plan","loc":"Eastern Indonesia","y":"2025","cat":"Grid, Metering & Analytics","role":"Drafting Committee Member, Eastern Region","org":"PT PLN (Persero)","client":"Ministry of Energy and Mineral Resources / PLN","tech":["Generation expansion planning","Transmission planning"],"scope":["Drafting committee member for the Eastern Indonesia region of the national electricity supply business plan (RUPTL 2025–2034), issued by the Ministry of Energy and Mineral Resources and drafted by PT PLN (Persero)."]},
       {"t":"Power System Modelling for Nickel Smelter Load in Southern Sulawesi","loc":"South Sulawesi, Indonesia","y":"2025","cat":"Grid, Metering & Analytics","role":"Evaluator and Reviewer","org":"PT PLN (Persero) × Institut Teknologi Bandung","client":"PT PLN (Persero)","tech":["Smelter loads","Variable renewables","Reactive compensation"],"scope":["Evaluated the impact of smelter customers with various processing technologies and VRE intermittency on system stability and quality.","Assessed mitigation for smelter customers and the selection of compensators considering technical and economic aspects."]},
-      {"t":"Master Plan for Eastern Indonesia Power Systems","loc":"Eastern Indonesia","y":"2025-2026","cat":"Grid, Metering & Analytics","role":"Evaluator and Reviewer","org":"PT PLN (Persero) × Universitas Gadjah Mada","client":"PT PLN (Persero)","tech":["Generation expansion planning","Transmission planning"],"scope":["Reviewed power system planning studies and technical recommendations for Eastern Indonesia power system development.","Evaluated generation and transmission expansion scenarios to support long-term electricity demand growth."]},
-      {"t":"Energy Transition Management Master Plan - Sulawesi Generation Expansion","loc":"Sulawesi, Indonesia","y":"2025-2026","cat":"Grid, Metering & Analytics","role":"Member, Generation Expansion Planning Working Group (Sulawesi)","org":"PT PLN (Persero) × JICA","client":"PT PLN (Persero)","tech":["Generation expansion planning","Decarbonisation pathways"],"scope":["Participated in generation expansion planning studies for the Sulawesi power system under Indonesia's energy transition roadmap.","Contributed to technical discussions on decarbonisation pathways and sustainable power system development."]},
-      {"t":"Nusa Penida Island Power System Optimisation","loc":"Bali, Indonesia","y":"2023-2024","cat":"Hybrid & BESS","role":"Researcher","org":"Curtin University","tech":["Hybrid microgrid","Evolutionary computation AI"],"scope":["Developed optimisation models for the hybrid microgrid using evolutionary computation to reduce emissions and cost.","Conducted techno-economic and emission-reduction studies with multi-scenario simulations for the islanded system."]},
-      {"t":"Bali Distribution Grid Loss Reduction","loc":"Bali, Indonesia","y":"2017-2020","cat":"Grid, Metering & Analytics","role":"Distribution Grid Efficiency Engineer","org":"PT PLN (Persero) Distribution Unit of Bali","client":"PT PLN (Persero)","tech":["Distribution networks","Loss reduction"],"scope":["Conducted loss-reduction studies and grid efficiency optimisation in medium- and low-voltage networks.","Analysed distribution system issues and developed corrective action strategies."]}
+      {"t":"Master Plan for Eastern Indonesia Power Systems","loc":"Eastern Indonesia","y":"2025–2026","cat":"Grid, Metering & Analytics","role":"Evaluator and Reviewer","org":"PT PLN (Persero) × Universitas Gadjah Mada","client":"PT PLN (Persero)","tech":["Generation expansion planning","Transmission planning"],"scope":["Reviewed power system planning studies and technical recommendations for Eastern Indonesia power system development.","Evaluated generation and transmission expansion scenarios to support long-term electricity demand growth."]},
+      {"t":"Energy Transition Management Master Plan — Sulawesi Generation Expansion","loc":"Sulawesi, Indonesia","y":"2025–2026","cat":"Grid, Metering & Analytics","role":"Member, Generation Expansion Planning Working Group (Sulawesi)","org":"PT PLN (Persero) × JICA","client":"PT PLN (Persero)","tech":["Generation expansion planning","Decarbonisation pathways"],"scope":["Participated in generation expansion planning studies for the Sulawesi power system under Indonesia's energy transition roadmap.","Contributed to technical discussions on decarbonisation pathways and sustainable power system development."]},
+      {"t":"Nusa Penida Island Power System Optimisation","loc":"Bali, Indonesia","y":"2023–2024","cat":"Hybrid & BESS","role":"Researcher","org":"Curtin University","tech":["Hybrid microgrid","Evolutionary computation AI"],"scope":["Developed optimisation models for the hybrid microgrid using evolutionary computation to reduce emissions and cost.","Conducted techno-economic and emission-reduction studies with multi-scenario simulations for the islanded system."]},
+      {"t":"Bali Distribution Grid Loss Reduction","loc":"Bali, Indonesia","y":"2017–2020","cat":"Grid, Metering & Analytics","role":"Distribution Grid Efficiency Engineer","org":"PT PLN (Persero) Distribution Unit of Bali","client":"PT PLN (Persero)","tech":["Distribution networks","Loss reduction"],"scope":["Conducted loss-reduction studies and grid efficiency optimisation in medium- and low-voltage networks.","Analysed distribution system issues and developed corrective action strategies."]}
     ],
     skills: [
       'Power system analysis & modelling: MATLAB/Simulink, ETAP, DIgSILENT PowerFactory; load flow, short circuit and stability analysis',
@@ -522,57 +522,57 @@ window.EXPERTS = {
     img: 'avatar-yohan.webp',
     deg: 'S.T. (Electrical, Universitas Indonesia) · Professional Engineer Programme (UGM)',
     specialist: 'Downstream Energy Strategy, Portfolio Optimisation and Corporate Transformation',
-    headline: 'Sr. Analyst, Business & Portfolio Optimization - Directorate of Transformation, PT Pertamina (Persero) · PMO for the ±USD 18 bn downstream restructuring · 9+ years at Pertamina',
+    headline: 'Sr. Analyst, Business & Portfolio Optimization — Directorate of Transformation, PT Pertamina (Persero) · PMO for the ±USD 18 bn downstream restructuring · 9+ years at Pertamina',
     credentials: [
-      { k: '±USD 18 bn Restructuring', v: 'PMO member - integration of Patra Niaga, KPI and PIS' },
+      { k: '±USD 18 bn Restructuring', v: 'PMO member — integration of Patra Niaga, KPI and PIS' },
       { k: '9+ Years at Pertamina', v: 'From fuel-terminal operations to Board-level strategy' },
-      { k: 'S.T. - Electrical Engineering', v: 'Universitas Indonesia · PPA, Unggulan & Tanoto Foundation scholar' },
-      { k: 'Professional Engineer Programme', v: 'Electrical Engineering · Universitas Gadjah Mada (2025 - 2026)' },
-      { k: '7 CIP Awards', v: 'Pertamina Continuous Improvement Program - Gold & Silver' }
+      { k: 'S.T. — Electrical Engineering', v: 'Universitas Indonesia · PPA, Unggulan & Tanoto Foundation scholar' },
+      { k: 'Professional Engineer Programme', v: 'Electrical Engineering · Universitas Gadjah Mada (2025 – 2026)' },
+      { k: '7 CIP Awards', v: 'Pertamina Continuous Improvement Program — Gold & Silver' }
     ],
     specializations: [
-      { t: 'Corporate Transformation & PMO', d: 'Project Management Office for the restructuring of Pertamina\'s downstream business (±USD 18 bn), integrating PT Pertamina Patra Niaga, PT Kilang Pertamina Internasional and PT Pertamina International Shipping - mapping synergies and value-creation initiatives and monitoring their realisation.', s: ['PMO', 'Synergy mapping', 'Value creation', 'Monitoring & evaluation'] },
+      { t: 'Corporate Transformation & PMO', d: 'Project Management Office for the restructuring of Pertamina\'s downstream business (±USD 18 bn), integrating PT Pertamina Patra Niaga, PT Kilang Pertamina Internasional and PT Pertamina International Shipping — mapping synergies and value-creation initiatives and monitoring their realisation.', s: ['PMO', 'Synergy mapping', 'Value creation', 'Monitoring & evaluation'] },
       { t: 'Portfolio & Strategic Initiative Management', d: 'Managed the strategic-initiative portfolio of Subholding Commercial & Trading from RKAP planning and initiative design through execution monitoring, with recommendations on priority programmes such as Non-Fuel Retail and MyPertamina.', s: ['Strategic initiatives', 'RKAP', 'Portfolio review', 'Non-Fuel Retail'] },
       { t: 'Corporate Planning & Downstream Value Chain', d: 'Reviewed long-term (RJPP) and annual (RKAP) corporate plans for the Board, prepared executive briefs and policy recommendations, evaluated fuel pricing across economics, competitiveness and subsidy policy, and contributed to the Downstream Business Value Chain study.', s: ['RJPP & RKAP', 'Executive briefs', 'Pricing policy', 'Value-chain optimisation'] },
       { t: 'Fuel Terminal Operations, Contracts & Partnerships', d: 'Hands-on fuel-terminal experience in receiving, storage and stock accounting, maintenance planning and customer services, plus end-to-end management of strategic procurement contracts and partner-led project development.', s: ['Receiving & storage', 'Maintenance planning', 'Contract management', 'Partnership development'] }
     ],
-    summary: 'Strategy and transformation professional in the energy industry with more than nine years at PT Pertamina (Persero), spanning fuel-terminal operations, strategic contract management, business development and corporate initiative portfolios. Now in Business & Portfolio Optimization under the Directorate of Transformation, serving on the PMO for the ±USD 18 billion restructuring of Pertamina\'s downstream business. Previously managed the strategic-initiative portfolio of Subholding Commercial & Trading and supported the Director of Business Planning & Development on RJPP, RKAP and pricing policy - bringing an end-to-end view of the energy value chain from terminal operations to Board-level strategy.',
+    summary: 'Strategy and transformation professional in the energy industry with more than nine years at PT Pertamina (Persero), spanning fuel-terminal operations, strategic contract management, business development and corporate initiative portfolios. Now in Business & Portfolio Optimization under the Directorate of Transformation, serving on the PMO for the ±USD 18 billion restructuring of Pertamina\'s downstream business. Previously managed the strategic-initiative portfolio of Subholding Commercial & Trading and supported the Director of Business Planning & Development on RJPP, RKAP and pricing policy — bringing an end-to-end view of the energy value chain from terminal operations to Board-level strategy.',
     experience: [
-      { role: 'Sr. Analyst I - Business & Portfolio Optimization, Directorate of Transformation', org: 'PT Pertamina (Persero)', period: 'Mar 2026 - Present',
+      { role: 'Sr. Analyst I — Business & Portfolio Optimization, Directorate of Transformation', org: 'PT Pertamina (Persero)', period: 'Mar 2026 – Present',
         points: ['PMO member for the restructuring of Pertamina\'s downstream business across PT Pertamina Patra Niaga, PT Kilang Pertamina Internasional and PT Pertamina International Shipping (transaction value ±USD 18 bn)', 'Maps initiatives and value synergies in the restructured entities and monitors and evaluates their realisation'] },
-      { role: 'Analyst II - Portfolio Management II, Directorate SPPU', org: 'PT Pertamina (Persero)', period: 'Jul 2024 - Feb 2026',
-        points: ['Managed the strategic-initiative portfolio of Subholding Commercial & Trading from RKAP planning and initiative design to execution monitoring', 'Provided analysis and improvement recommendations on priority initiatives, including Non-Fuel Retail and the MyPertamina app', 'Member of the Pertamina Downstream Business Value Chain study team - integration of the downstream value chain and market-position optimisation'] },
-      { role: 'Officer I - Partnership & Project Development', org: 'PT Pertamina Patra Niaga', period: 'May 2024 - Jun 2024',
+      { role: 'Analyst II — Portfolio Management II, Directorate SPPU', org: 'PT Pertamina (Persero)', period: 'Jul 2024 – Feb 2026',
+        points: ['Managed the strategic-initiative portfolio of Subholding Commercial & Trading from RKAP planning and initiative design to execution monitoring', 'Provided analysis and improvement recommendations on priority initiatives, including Non-Fuel Retail and the MyPertamina app', 'Member of the Pertamina Downstream Business Value Chain study team — integration of the downstream value chain and market-position optimisation'] },
+      { role: 'Officer I — Partnership & Project Development', org: 'PT Pertamina Patra Niaga', period: 'May 2024 – Jun 2024',
         points: ['Supported strategic partner exploration and new project development, including feasibility analysis and partnership structuring'] },
-      { role: 'Assistant to the Director of Business Planning & Development', org: 'PT Pertamina Patra Niaga', period: 'Oct 2023 - Apr 2024',
+      { role: 'Assistant to the Director of Business Planning & Development', org: 'PT Pertamina Patra Niaga', period: 'Oct 2023 – Apr 2024',
         points: ['Supported the Director in reviewing RJPP, RKAP and strategic programmes of the holding and subholdings', 'Prepared executive briefs, strategic studies and business-development policy recommendations', 'Contributed to pricing-policy evaluation integrating economics, competitiveness and subsidy policy', 'Coordinated cross-functional teams to accelerate the Board\'s priority programmes'] },
-      { role: 'Officer I - Contract Manager', org: 'PT Pertamina Patra Niaga', period: 'Feb 2023 - Oct 2023',
+      { role: 'Officer I — Contract Manager', org: 'PT Pertamina Patra Niaga', period: 'Feb 2023 – Oct 2023',
         points: ['Managed strategic procurement contracts end to end, including negotiation, vendor evaluation and implementation effectiveness'] },
-      { role: 'Supervisor, Sales Service & General Affairs / Sr. Supervisor, Maintenance Planning & Services', org: 'Pertamina Patra Niaga - Integrated Terminal Makassar', period: 'Jan 2021 - Jun 2023',
+      { role: 'Supervisor, Sales Service & General Affairs / Sr. Supervisor, Maintenance Planning & Services', org: 'Pertamina Patra Niaga — Integrated Terminal Makassar', period: 'Jan 2021 – Jun 2023',
         points: ['Managed customer-service operations and general facility needs of the terminal'] },
-      { role: 'Sr. Supervisor, Maintenance Planning & Services', org: 'Pertamina - Fuel Terminal Baubau', period: 'Mar 2020 - May 2021',
+      { role: 'Sr. Supervisor, Maintenance Planning & Services', org: 'Pertamina — Fuel Terminal Baubau', period: 'Mar 2020 – May 2021',
         points: ['Planned and executed maintenance of fuel-terminal facilities and utilities'] },
-      { role: 'Supervisor, Receiving & Storage - Loading/Discharge Master', org: 'Pertamina - Fuel Terminal Bitung', period: 'Nov 2017 - Feb 2020',
+      { role: 'Supervisor, Receiving & Storage — Loading/Discharge Master', org: 'Pertamina — Fuel Terminal Bitung', period: 'Nov 2017 – Feb 2020',
         points: ['Handled receipt, storage and accurate, efficient stock accounting of fuels'] }
     ],
     education: [
-      { degree: 'Professional Engineer Programme (Program Studi Program Profesi Insinyur), Electrical Engineering', inst: 'Universitas Gadjah Mada', period: '2025 - 2026' },
-      { degree: 'Bachelor of Engineering (S.T.), Electrical Engineering', inst: 'Universitas Indonesia · Scholarships: PPA, Beasiswa Unggulan Teknologi Kreatif, Tanoto Foundation', period: '2012 - 2016' }
+      { degree: 'Professional Engineer Programme (Program Studi Program Profesi Insinyur), Electrical Engineering', inst: 'Universitas Gadjah Mada', period: '2025 – 2026' },
+      { degree: 'Bachelor of Engineering (S.T.), Electrical Engineering', inst: 'Universitas Indonesia · Scholarships: PPA, Beasiswa Unggulan Teknologi Kreatif, Tanoto Foundation', period: '2012 – 2016' }
     ],
     achievements: [
-      'Pertamina Continuous Improvement Program - Gold: Pertamax BOS (2019), FT Mesran (2019), Pump Line Modification (2020), SIKMP (2020), Oil Boom (2020), Kinclong APQ (2023)',
-      'Pertamina Continuous Improvement Program - Silver: Bentena Wolio, Contract Management',
-      'National Chief Agent of Change, PT Pertamina Patra Niaga (2022 - 2024)'
+      'Pertamina Continuous Improvement Program — Gold: Pertamax BOS (2019), FT Mesran (2019), Pump Line Modification (2020), SIKMP (2020), Oil Boom (2020), Kinclong APQ (2023)',
+      'Pertamina Continuous Improvement Program — Silver: Bentena Wolio, Contract Management',
+      'National Chief Agent of Change, PT Pertamina Patra Niaga (2022 – 2024)'
     ],
     training: [
       'Valuation', 'Corporate Strategy', 'Negotiation Fundamentals', 'Business Presentation', 'Value-Based Development Program', 'Supply Loss Mitigation', 'Mind Mapping'
     ],
     projects: [
-      {"t":"Pertamina Downstream Business Restructuring - PMO (±USD 18 bn)","loc":"Indonesia","y":"2026","cat":"Strategy & Transformation","role":"PMO Member - Business & Portfolio Optimization","org":"PT Pertamina (Persero)","client":"PT Pertamina (Persero)","tech":["Corporate restructuring","Synergy & value creation"],"scope":["Project Management Office for the integration of PT Pertamina Patra Niaga, PT Kilang Pertamina Internasional and PT Pertamina International Shipping (transaction value ±USD 18 bn).","Mapped initiatives and value synergies in the restructured entities and monitored and evaluated their realisation."]},
-      {"t":"Downstream Business Value Chain Study","loc":"Indonesia","y":"2024-2025","cat":"Strategy & Transformation","role":"Study Team Member","org":"PT Pertamina (Persero)","client":"PT Pertamina (Persero)","tech":["Value-chain integration","Market positioning"],"scope":["Comprehensive analysis of downstream value-chain integration and market-position optimisation for Pertamina's downstream business."]},
-      {"t":"Subholding Commercial & Trading Strategic Initiative Portfolio","loc":"Indonesia","y":"2024-2026","cat":"Strategy & Transformation","role":"Portfolio Analyst","org":"PT Pertamina (Persero)","client":"Subholding Commercial & Trading","tech":["RKAP","Strategic initiatives","Non-Fuel Retail","MyPertamina"],"scope":["Managed the strategic-initiative portfolio from RKAP planning and initiative design to execution monitoring.","Analysed priority initiatives such as Non-Fuel Retail development and the MyPertamina app and recommended improvements."]},
-      {"t":"Corporate Planning & Fuel Pricing Policy Review","loc":"Indonesia","y":"2023-2024","cat":"Strategy & Transformation","role":"Assistant to the Director of Business Planning & Development","org":"PT Pertamina Patra Niaga","client":"PT Pertamina Patra Niaga","tech":["RJPP & RKAP","Pricing policy","Subsidy policy"],"scope":["Reviewed long-term and annual corporate plans and strategic programmes of the holding and subholdings.","Evaluated pricing policy integrating economics, competitiveness and subsidy policy; prepared executive briefs and policy recommendations."]},
-      {"t":"Fuel Terminal Operations - Bitung, Baubau & Makassar","loc":"North Sulawesi, Southeast Sulawesi & South Sulawesi, Indonesia","y":"2017-2023","cat":"Geothermal & O&G","role":"Supervisor - Receiving & Storage; Maintenance Planning; Sales Service","org":"Pertamina Patra Niaga","client":"Pertamina Patra Niaga","tech":["Fuel receiving & storage","Maintenance planning","Terminal services"],"scope":["Receiving, storage and stock accounting of fuels as Loading/Discharge Master at FT Bitung.","Maintenance planning of terminal facilities and utilities at FT Baubau and IT Makassar, and customer-service and general-affairs operations at IT Makassar."]}
+      {"t":"Pertamina Downstream Business Restructuring — PMO (±USD 18 bn)","loc":"Indonesia","y":"2026","cat":"Strategy & Transformation","role":"PMO Member — Business & Portfolio Optimization","org":"PT Pertamina (Persero)","client":"PT Pertamina (Persero)","tech":["Corporate restructuring","Synergy & value creation"],"scope":["Project Management Office for the integration of PT Pertamina Patra Niaga, PT Kilang Pertamina Internasional and PT Pertamina International Shipping (transaction value ±USD 18 bn).","Mapped initiatives and value synergies in the restructured entities and monitored and evaluated their realisation."]},
+      {"t":"Downstream Business Value Chain Study","loc":"Indonesia","y":"2024–2025","cat":"Strategy & Transformation","role":"Study Team Member","org":"PT Pertamina (Persero)","client":"PT Pertamina (Persero)","tech":["Value-chain integration","Market positioning"],"scope":["Comprehensive analysis of downstream value-chain integration and market-position optimisation for Pertamina's downstream business."]},
+      {"t":"Subholding Commercial & Trading Strategic Initiative Portfolio","loc":"Indonesia","y":"2024–2026","cat":"Strategy & Transformation","role":"Portfolio Analyst","org":"PT Pertamina (Persero)","client":"Subholding Commercial & Trading","tech":["RKAP","Strategic initiatives","Non-Fuel Retail","MyPertamina"],"scope":["Managed the strategic-initiative portfolio from RKAP planning and initiative design to execution monitoring.","Analysed priority initiatives such as Non-Fuel Retail development and the MyPertamina app and recommended improvements."]},
+      {"t":"Corporate Planning & Fuel Pricing Policy Review","loc":"Indonesia","y":"2023–2024","cat":"Strategy & Transformation","role":"Assistant to the Director of Business Planning & Development","org":"PT Pertamina Patra Niaga","client":"PT Pertamina Patra Niaga","tech":["RJPP & RKAP","Pricing policy","Subsidy policy"],"scope":["Reviewed long-term and annual corporate plans and strategic programmes of the holding and subholdings.","Evaluated pricing policy integrating economics, competitiveness and subsidy policy; prepared executive briefs and policy recommendations."]},
+      {"t":"Fuel Terminal Operations — Bitung, Baubau & Makassar","loc":"North Sulawesi, Southeast Sulawesi & South Sulawesi, Indonesia","y":"2017–2023","cat":"Geothermal & O&G","role":"Supervisor — Receiving & Storage; Maintenance Planning; Sales Service","org":"Pertamina Patra Niaga","client":"Pertamina Patra Niaga","tech":["Fuel receiving & storage","Maintenance planning","Terminal services"],"scope":["Receiving, storage and stock accounting of fuels as Loading/Discharge Master at FT Bitung.","Maintenance planning of terminal facilities and utilities at FT Baubau and IT Makassar, and customer-service and general-affairs operations at IT Makassar."]}
     ],
     skills: [
       'Corporate strategy, transformation and PMO for large restructurings',
@@ -594,8 +594,8 @@ window.EXPERTS = {
     headline: 'Energy Consultant, Green Move Consulting (Cambodia) · Certified Energy Manager · Projects with UNIDO, CAPRED, ADB, GIZ, EU and WWF',
     links: [{ label: 'LinkedIn', url: 'https://www.linkedin.com/in/pet-panhavisal' }],
     credentials: [
-      { k: 'Certified Energy Manager', v: 'CEM · Institute of Technology of Cambodia (2025 - 2030)' },
-      { k: 'Master - Power Engineering', v: 'Management of Power Engineering & Electrotechnics · Czech Technical University in Prague' },
+      { k: 'Certified Energy Manager', v: 'CEM · Institute of Technology of Cambodia (2025 – 2030)' },
+      { k: 'Master — Power Engineering', v: 'Management of Power Engineering & Electrotechnics · Czech Technical University in Prague' },
       { k: '35+ Factories Assessed', v: 'Energy, water and resource audits across Cambodian industry' },
       { k: 'Development Partners', v: 'UNIDO · CAPRED · ADB · GIZ · EU · WWF' },
       { k: 'Trainer & Mentor', v: 'Energy-efficiency module, Women in Clean Energy (CAPRED / Sevea)' }
@@ -608,40 +608,40 @@ window.EXPERTS = {
     ],
     summary: 'Cambodian energy professional and Certified Energy Manager with experience in energy efficiency, energy auditing, energy management, resource efficiency and renewable energy across Cambodia\'s garment, manufacturing and agro-processing sectors. Conducts factory-level assessments, identifies energy- and resource-saving opportunities, develops practical sustainability solutions and delivers technical training, on projects with UNIDO, CAPRED, ADB, GIZ, the EU and WWF. Holds a Master\'s in Management of Power Engineering and Electrotechnics from the Czech Technical University in Prague and a Bachelor of Electrical and Electronic Engineering from the Institute of Technology of Cambodia.',
     experience: [
-      { role: 'Energy Consultant', org: 'Green Move Consulting, Phnom Penh', period: 'Oct 2024 - Oct 2026',
+      { role: 'Energy Consultant', org: 'Green Move Consulting, Phnom Penh', period: 'Oct 2024 – Oct 2026',
         points: ['Collects and analyses energy consumption, utility and operational data for energy performance assessments', 'Conducts on-site energy audits to identify savings, operational improvements and efficiency measures', 'Applies energy modelling tools to evaluate performance and improvement scenarios', 'Writes technical reports with recommended measures, implementation considerations and cost-benefit analyses'] },
-      { role: 'Energy Efficiency Specialist - SWITCH Garment Project', org: 'Geres Cambodia, Phnom Penh', period: 'Feb 2022 - Aug 2022',
+      { role: 'Energy Efficiency Specialist — SWITCH Garment Project', org: 'Geres Cambodia, Phnom Penh', period: 'Feb 2022 – Aug 2022',
         points: ['Prepared 20 garment factories for international energy audits', 'Analysed audit findings and benchmarked energy-efficient technologies for utilities and production systems', 'Mentored factory teams on implementation planning and capacity building'] },
-      { role: 'Electrical Design Engineer', org: 'GGear Group, Phnom Penh', period: 'Jun 2021 - Jan 2022',
+      { role: 'Electrical Design Engineer', org: 'GGear Group, Phnom Penh', period: 'Jun 2021 – Jan 2022',
         points: ['Developed electrical layouts, schematics, load calculations, cable sizing and protection design for building and infrastructure projects', 'Coordinated with architectural, structural and mechanical teams to integrate electrical systems'] },
-      { role: 'Co-Founder & Capacity and Leadership Development Lead', org: 'Cambodia Energy Transition Youth Network (CETYN)', period: 'Feb 2026 - Present',
+      { role: 'Co-Founder & Capacity and Leadership Development Lead', org: 'Cambodia Energy Transition Youth Network (CETYN)', period: 'Feb 2026 – Present',
         points: ['Led the first Clean Energy Youth Ambassador Program (16 ambassadors) and co-organised the National Clean Energy Youth Forum 2026'] }
     ],
     education: [
-      { degree: 'Master of Economics', inst: 'National University of Management, Phnom Penh', period: '2026 - 2028' },
-      { degree: 'InteRussia Fellowship Program for Energy Specialists from ASEAN', inst: 'St Petersburg State University of Economics', period: 'Nov - Dec 2026' },
-      { degree: 'Master of Management of Power Engineering and Electrotechnics', inst: 'Czech Technical University in Prague', period: '2022 - 2024' },
+      { degree: 'Master of Economics', inst: 'National University of Management, Phnom Penh', period: '2026 – 2028' },
+      { degree: 'InteRussia Fellowship Program for Energy Specialists from ASEAN', inst: 'St Petersburg State University of Economics', period: 'Nov – Dec 2026' },
+      { degree: 'Master of Management of Power Engineering and Electrotechnics', inst: 'Czech Technical University in Prague', period: '2022 – 2024' },
       { degree: 'Professional Training in Renewable Energy Technologies', inst: 'Yunnan Normal University, China', period: '2025' },
-      { degree: 'Bachelor of Engineering, Electrical and Electronic Engineering', inst: 'Institute of Technology of Cambodia', period: '2016 - 2021' }
+      { degree: 'Bachelor of Engineering, Electrical and Electronic Engineering', inst: 'Institute of Technology of Cambodia', period: '2016 – 2021' }
     ],
-    certifications: ['Certified Energy Manager (CEM) - Institute of Technology of Cambodia (2025 - 2030)'],
+    certifications: ['Certified Energy Manager (CEM) — Institute of Technology of Cambodia (2025 – 2030)'],
     training: [
-      'German Training Week - Solar Project Development, GIZ (2025)',
+      'German Training Week — Solar Project Development, GIZ (2025)',
       'Climate-Economics Modelling: NDC 3.0 Energy Sector Scenario Analysis, ADB (2025)',
       'Asia Low Carbon Building Transition (ALCBT), ITC & GGGI (2025)',
       'Green Productivity, Asian Productivity Organization (2024)'
     ],
     achievements: [
-      'Energy Efficiency Trainer & Mentor - Women in Clean Energy Internship Program, CAPRED / Sevea (2026 - 2027)',
-      'Cambodian delegate - Southeast Asia Youth Energy Forum (SAYEF) 2026, HELIX Energy Council Track, Manila'
+      'Energy Efficiency Trainer & Mentor — Women in Clean Energy Internship Program, CAPRED / Sevea (2026 – 2027)',
+      'Cambodian delegate — Southeast Asia Youth Energy Forum (SAYEF) 2026, HELIX Energy Council Track, Manila'
     ],
     projects: [
-      {"t":"Energy Audit and ESCO Capacity Building","loc":"Cambodia","y":"2026-2027","cat":"Energy Efficiency & Audit","role":"Energy Consultant","org":"CAPRED","client":"CAPRED","tech":["Level 2 energy audits","ESCO coaching","GHG reduction"],"scope":["Level 2 energy audits for up to five agro-processing, ice-making and hotel facilities with on-the-job coaching of CAPRED's ESCO partners.","Energy baselines, on-site measurements, savings, investment, payback and GHG estimates, and investment-ready audit reports."]},
+      {"t":"Energy Audit and ESCO Capacity Building","loc":"Cambodia","y":"2026–2027","cat":"Energy Efficiency & Audit","role":"Energy Consultant","org":"CAPRED","client":"CAPRED","tech":["Level 2 energy audits","ESCO coaching","GHG reduction"],"scope":["Level 2 energy audits for up to five agro-processing, ice-making and hotel facilities with on-the-job coaching of CAPRED's ESCO partners.","Energy baselines, on-site measurements, savings, investment, payback and GHG estimates, and investment-ready audit reports."]},
       {"t":"Circular Economy in the Garment Value Chain","loc":"Cambodia","y":"2026","cat":"Energy Efficiency & Audit","role":"Energy Consultant","org":"UNIDO (PAGE Initiative)","client":"UNIDO","tech":["Resource efficiency","Circular economy"],"scope":["Resource-efficiency assessments in 10 garment factories covering energy, materials, water and waste.","Stakeholder consultations, factory action plans, capacity building and circular-economy workshops."]},
-      {"t":"Water Audits of Garment Factories","loc":"Cambodia","y":"2025-2026","cat":"Energy Efficiency & Audit","role":"Water Audit Consultant","org":"WWF Cambodia","client":"WWF Cambodia","tech":["Water audits","Wastewater treatment"],"scope":["Water audits across 5 garment factories, benchmarking specific water consumption and wastewater treatment performance.","Identified water-efficiency and recycling opportunities."]},
-      {"t":"Investment Grade Audits of Agro-Processors","loc":"Cambodia","y":"2024-2025","cat":"Energy Efficiency & Audit","role":"Energy Consultant","org":"CAPRED","client":"CAPRED","tech":["Investment-grade audits","Energy modelling"],"scope":["Energy, production and equipment data analysis, on-site measurements and baseline modelling to evaluate efficiency opportunities.","Technical and financial analysis, audit reports, client presentations and quality control."]},
-      {"t":"Sustainable Biomass for the Garment Industry","loc":"Cambodia","y":"2024-2025","cat":"Energy Efficiency & Audit","role":"Team Leader Assistant","org":"GIZ","client":"GIZ","tech":["Biomass boilers","Supply-chain assessment"],"scope":["Assessed plantation-wood supply chains, supplier capacity, sourcing gaps and boiler compatibility for responsible biomass sourcing.","Traceability documentation, feasibility and cost-benefit analysis, KPI development and stakeholder engagement."]},
-      {"t":"SWITCH Garment - Factory Energy Audit Preparation","loc":"Cambodia","y":"2022","cat":"Energy Efficiency & Audit","role":"Energy Efficiency Specialist","org":"Geres Cambodia","client":"EU SWITCH-Asia","tech":["Energy audits","Benchmarking"],"scope":["Prepared 20 garment factories for international energy audits and benchmarked energy-efficient technologies.","Supported implementation planning and follow-up of recommended measures."]}
+      {"t":"Water Audits of Garment Factories","loc":"Cambodia","y":"2025–2026","cat":"Energy Efficiency & Audit","role":"Water Audit Consultant","org":"WWF Cambodia","client":"WWF Cambodia","tech":["Water audits","Wastewater treatment"],"scope":["Water audits across 5 garment factories, benchmarking specific water consumption and wastewater treatment performance.","Identified water-efficiency and recycling opportunities."]},
+      {"t":"Investment Grade Audits of Agro-Processors","loc":"Cambodia","y":"2024–2025","cat":"Energy Efficiency & Audit","role":"Energy Consultant","org":"CAPRED","client":"CAPRED","tech":["Investment-grade audits","Energy modelling"],"scope":["Energy, production and equipment data analysis, on-site measurements and baseline modelling to evaluate efficiency opportunities.","Technical and financial analysis, audit reports, client presentations and quality control."]},
+      {"t":"Sustainable Biomass for the Garment Industry","loc":"Cambodia","y":"2024–2025","cat":"Energy Efficiency & Audit","role":"Team Leader Assistant","org":"GIZ","client":"GIZ","tech":["Biomass boilers","Supply-chain assessment"],"scope":["Assessed plantation-wood supply chains, supplier capacity, sourcing gaps and boiler compatibility for responsible biomass sourcing.","Traceability documentation, feasibility and cost-benefit analysis, KPI development and stakeholder engagement."]},
+      {"t":"SWITCH Garment — Factory Energy Audit Preparation","loc":"Cambodia","y":"2022","cat":"Energy Efficiency & Audit","role":"Energy Efficiency Specialist","org":"Geres Cambodia","client":"EU SWITCH-Asia","tech":["Energy audits","Benchmarking"],"scope":["Prepared 20 garment factories for international energy audits and benchmarked energy-efficient technologies.","Supported implementation planning and follow-up of recommended measures."]}
     ],
     skills: [
       'Energy auditing (Level 2 and investment-grade), baselines, energy modelling and M&V',
@@ -670,15 +670,15 @@ window.EXPERTS = {
     specializations: [
       { t: 'Nuclear Security & Incident Management', d: 'Nuclear security programmes, insider-threat mitigation, cybersecurity at nuclear facilities and security-incident management, with certifications from the World Institute for Nuclear Security (WINS) Academy.', s: ['Security culture', 'Insider threat', 'Nuclear cybersecurity', 'Incident management'] },
       { t: 'Safeguards & Non-Proliferation', d: 'Nuclear safeguards and non-proliferation (ESARDA course), physical protection under IAEA INFCIRC/225 Rev. 5, and radiation detection and response at borders.', s: ['Safeguards', 'INFCIRC/225 Rev. 5', 'Radiation detection', 'CBRN'] },
-      { t: 'Nuclear Forensics Capability', d: 'Research on national nuclear forensics capability in Malaysia and Southeast Asia - maturity-based assessment, self-evaluation tools and data-collection tools.', s: ['Nuclear forensics', 'Capability assessment', 'Bibliometrics', 'Southeast Asia'] },
+      { t: 'Nuclear Forensics Capability', d: 'Research on national nuclear forensics capability in Malaysia and Southeast Asia — maturity-based assessment, self-evaluation tools and data-collection tools.', s: ['Nuclear forensics', 'Capability assessment', 'Bibliometrics', 'Southeast Asia'] },
       { t: 'Occupational Safety & Health Training', d: 'Associate consultant and coordinator for the National Institute of Occupational Safety and Health (NIOSH) Malaysia; certified trainer and psychological first aider.', s: ['OSH training', 'NIOSH-TNB Safety Passport', 'Train-the-Trainer'] }
     ],
     summary: 'Malaysian PhD researcher in nuclear security at Universiti Malaya with academic and professional experience in nuclear security, safeguards, nuclear forensics and nuclear security incident management. Active contributor to international nuclear security initiatives through WINS, CRDF Global and IYNC, and editorial board member of the International Journal of Nuclear Security. Experienced in research, technical training, STEM engagement and capacity building, and an associate consultant to NIOSH Malaysia.',
     experience: [
-      { role: 'Associate Consultant', org: 'National Institute of Occupational Safety and Health (NIOSH) Malaysia', period: 'Jul 2026 - Present', points: ['Occupational safety and health consulting and training'] },
-      { role: 'Associate Coordinator', org: 'National Institute of Occupational Safety and Health (NIOSH) Malaysia', period: 'Nov 2021 - Nov 2024', points: ['Coordinated occupational safety and health programmes and training'] },
-      { role: 'International Contributions', org: 'IJNS · WINS Academy · WINS-SIPRI', period: '',
-        points: ['Editorial Board Member, International Journal of Nuclear Security (University of Tennessee, Knoxville)', 'Focus Group Member, Nuclear Security Certification Module Review - WINS Academy', 'External Reference Group, Human Resource Sustainability in Nuclear Security - WINS-SIPRI'] }
+      { role: 'Associate Consultant', org: 'National Institute of Occupational Safety and Health (NIOSH) Malaysia', period: 'Jul 2026 – Present', points: ['Occupational safety and health consulting and training'] },
+      { role: 'Associate Coordinator', org: 'National Institute of Occupational Safety and Health (NIOSH) Malaysia', period: 'Nov 2021 – Nov 2024', points: ['Coordinated occupational safety and health programmes and training'] },
+      { role: 'International Contributions', org: 'IJNS · WINS Academy · WINS–SIPRI', period: '',
+        points: ['Editorial Board Member, International Journal of Nuclear Security (University of Tennessee, Knoxville)', 'Focus Group Member, Nuclear Security Certification Module Review — WINS Academy', 'External Reference Group, Human Resource Sustainability in Nuclear Security — WINS–SIPRI'] }
     ],
     education: [
       { degree: 'PhD (ongoing), Nuclear Security', inst: 'Universiti Malaya, Kuala Lumpur', period: '' },
@@ -686,12 +686,12 @@ window.EXPERTS = {
       { degree: 'B.Sc. (Hons) Nuclear Science', inst: 'Universiti Kebangsaan Malaysia, Bangi', period: '' }
     ],
     certifications: [
-      'Certified Trainer - HRDCorp Malaysia',
-      'OSH Train-the-Trainer - NIOSH Malaysia',
-      'Occupational Psychological First Aider - NIOSH Malaysia',
-      'NIOSH-TNB Safety Passport - NIOSH Malaysia',
-      'Nuclear Security Incident Management - WINS Academy',
-      'Nuclear Security for Scientists, Technicians and Engineers - WINS Academy'
+      'Certified Trainer — HRDCorp Malaysia',
+      'OSH Train-the-Trainer — NIOSH Malaysia',
+      'Occupational Psychological First Aider — NIOSH Malaysia',
+      'NIOSH-TNB Safety Passport — NIOSH Malaysia',
+      'Nuclear Security Incident Management — WINS Academy',
+      'Nuclear Security for Scientists, Technicians and Engineers — WINS Academy'
     ],
     training: [
       'Joint ICTP-IAEA International School on Nuclear Security',
@@ -700,15 +700,15 @@ window.EXPERTS = {
       'ESARDA Course on Nuclear Safeguards and Non-Proliferation',
       'IAEA Regional Workshop (INFCIRC/225/Revision 5)',
       'MTV Nuclear Engineering Summer School',
-      'AES-2006 VVER technology - operating principles and technological aspects',
+      'AES-2006 VVER technology — operating principles and technological aspects',
       'Basic Reactor Engineering follow-up course (TINT-JAEA)'
     ],
     achievements: [
       'Robin Copeland Memorial Fellow (RCMF), CRDF Global',
       'Ambassador and Scholar, WINS Academy · Scholar, EU CBRN CoE · Leaders4Nuclear, IYNC',
-      'Presenter, WiN Global Conference 2025 - "Empowering the Next Generation: Fostering Innovation and Inclusion in Nuclear Education"',
-      'Publication: Assessing Nuclear Forensic Capability in Malaysia - a National Maturity-Based Assessment and Development Priorities',
-      'Publication: Global Research Trends in Nuclear Forensics - a Bibliometric Review',
+      'Presenter, WiN Global Conference 2025 — "Empowering the Next Generation: Fostering Innovation and Inclusion in Nuclear Education"',
+      'Publication: Assessing Nuclear Forensic Capability in Malaysia — a National Maturity-Based Assessment and Development Priorities',
+      'Publication: Global Research Trends in Nuclear Forensics — a Bibliometric Review',
       'Publication: A Self-Evaluation Tool for the Assessment of National Nuclear Forensics Capability'
     ],
     skills: [
@@ -730,10 +730,10 @@ window.EXPERTS = {
     headline: 'Supervising Research Specialist, Philippine Institute for Development Studies · Former Supervising Economist, National Electrification Administration · Former Department of Energy (Power Market Development)',
     credentials: [
       { k: 'M.Sc. Energy Policy & Engineering', v: 'KEPCO International Nuclear Graduate School, South Korea' },
-      { k: 'Department of Energy (PH)', v: 'Power Market Development Division, 2019 - 2025' },
+      { k: 'Department of Energy (PH)', v: 'Power Market Development Division, 2019 – 2025' },
       { k: 'ASEAN Power Grid', v: 'DOE representative to the APG Consultative Committee Secretariat' },
       { k: '5 Publications', v: 'Electricity markets, oil price shock, carbon policy' },
-      { k: 'B.S. Industrial Engineering', v: 'University of the Philippines - Diliman' }
+      { k: 'B.S. Industrial Engineering', v: 'University of the Philippines — Diliman' }
     ],
     specializations: [
       { t: 'Electricity Market Design & Policy', d: 'Policy studies on spot, capacity and derivatives markets, the causer-pays mechanism for ancillary-services pricing, retail competition and open access, and EPIRA implementation at the Philippine Department of Energy.', s: ['WESM', 'Ancillary services', 'Retail competition (RCOA)', 'EPIRA'] },
@@ -743,18 +743,18 @@ window.EXPERTS = {
     ],
     summary: 'Filipino research engineer and economist specialising in energy policy and electricity markets. Supervising Research Specialist in the Macroeconomics Unit of the Philippine Institute for Development Studies; previously Supervising Economist at the National Electrification Administration overseeing electric cooperatives\' supply contracting and rate-setting, and six years at the Department of Energy\'s Power Market Development Division working on electricity market design, EPIRA implementation and ASEAN Power Grid coordination. Holds an M.Sc. in Energy Policy and Engineering from KEPCO International Nuclear Graduate School, with a thesis on integrating small modular reactors into the Philippine power system.',
     experience: [
-      { role: 'Supervising Research Specialist - Macroeconomics Unit', org: 'Philippine Institute for Development Studies (PIDS)', period: 'Mar 2026 - Present',
+      { role: 'Supervising Research Specialist — Macroeconomics Unit', org: 'Philippine Institute for Development Studies (PIDS)', period: 'Mar 2026 – Present',
         points: ['Administers the research programme and supervises staff and fieldwork', 'Participates in project conceptualisation and planning', 'Co-authors research papers and presents results to clients'] },
-      { role: 'Supervising Economist - Corporate Planning / Regulatory Affairs', org: 'National Electrification Administration (NEA)', period: 'Jan 2025 - Mar 2026',
+      { role: 'Supervising Economist — Corporate Planning / Regulatory Affairs', org: 'National Electrification Administration (NEA)', period: 'Jan 2025 – Mar 2026',
         points: ['Supervised and evaluated electric cooperatives on power supply contracting, WESM participation, retail supply and retail competition and open access', 'Supervised electric cooperatives\' rate-setting and evaluated cost-of-service rate studies'] },
-      { role: 'Science Research Specialist I-II - Power Market Development Division', org: 'Department of Energy, Philippines', period: 'Feb 2019 - Jan 2025',
+      { role: 'Science Research Specialist I–II — Power Market Development Division', org: 'Department of Energy, Philippines', period: 'Feb 2019 – Jan 2025',
         points: ['Led research and policy recommendations for EPIRA implementation and the retail electricity market', 'Lead staff on the causer-pays mechanism for the ancillary-services market price methodology', 'Policy studies on electricity market design: spot, capacity market and market derivatives', 'Represented DOE to the ASEAN Power Grid Consultative Committee Secretariat and the Electricity Market Audit Committee', 'Technical recommendations on bills from the Senate and House of Representatives'] },
-      { role: 'Project Assistant III', org: 'National Institutes of Health, University of the Philippines - Manila', period: 'Sep 2018 - Jan 2019',
+      { role: 'Project Assistant III', org: 'National Institutes of Health, University of the Philippines — Manila', period: 'Sep 2018 – Jan 2019',
         points: ['Research and scenario simulation for a DOST-funded disaster-risk simulation laboratory'] }
     ],
     education: [
-      { degree: 'M.Sc. Energy Policy and Engineering', inst: 'KEPCO International Nuclear Graduate School (KINGS), Ulsan, South Korea · Thesis: integration of small modular reactors into the Philippines\' future power system', period: '2022 - 2024' },
-      { degree: 'B.S. Industrial Engineering', inst: 'University of the Philippines - Diliman', period: '2014 - 2018' }
+      { degree: 'M.Sc. Energy Policy and Engineering', inst: 'KEPCO International Nuclear Graduate School (KINGS), Ulsan, South Korea · Thesis: integration of small modular reactors into the Philippines\' future power system', period: '2022 – 2024' },
+      { degree: 'B.S. Industrial Engineering', inst: 'University of the Philippines — Diliman', period: '2014 – 2018' }
     ],
     training: [
       'InteRussia Fellowship Program in Energy (ASEAN), Moscow (2026)',
@@ -765,18 +765,18 @@ window.EXPERTS = {
       'Philippines-Japan Renewable Energy & Energy Resiliency Workshop, IEEJ (2021)'
     ],
     achievements: [
-      'Publication: Navigating the 2026 Oil Price Shock - Toward a Resilient and Countercyclical Fiscal Response in the Philippines (PIDS Policy Note, 2026)',
+      'Publication: Navigating the 2026 Oil Price Shock — Toward a Resilient and Countercyclical Fiscal Response in the Philippines (PIDS Policy Note, 2026)',
       'Publication: A Comparative Analysis on the Captive and Retail Electricity Market of the Philippines (KIEE, 2022)',
       'Publication: An Overview of the Off-grid Solar PV Electrification Program in the Philippines (KIEE, 2022)',
-      'Publication: Carbon Consumption, Climate Change Policies and Life Satisfaction - Hierarchical Panel Data Analysis (2024)',
-      'Certificate of Recognition for contributions to science, arts and culture - Embassy of the Philippines to the Republic of Korea (2024)',
+      'Publication: Carbon Consumption, Climate Change Policies and Life Satisfaction — Hierarchical Panel Data Analysis (2024)',
+      'Certificate of Recognition for contributions to science, arts and culture — Embassy of the Philippines to the Republic of Korea (2024)',
       'KINGS Global Scholarship'
     ],
     projects: [
-      {"t":"Causer-Pays Mechanism for Ancillary Services Pricing","loc":"Philippines","y":"2019-2025","cat":"Policy, Regulation & ESG","role":"Lead Staff","org":"Department of Energy, Philippines","client":"Department of Energy","tech":["Ancillary services","Market price methodology"],"scope":["Led the design of the causer-pays mechanism for the ancillary-services market price methodology."]},
-      {"t":"Electricity Market Design & EPIRA Implementation Studies","loc":"Philippines","y":"2019-2025","cat":"Policy, Regulation & ESG","role":"Science Research Specialist","org":"Department of Energy, Philippines","client":"Department of Energy","tech":["Spot market","Capacity market","Retail competition"],"scope":["Policy studies on spot, capacity and derivatives markets and the retail electricity market.","Reviewed policies and proposed bills in support of EPIRA implementation."]},
-      {"t":"Electric Cooperative Supply Contracting & Rate Oversight","loc":"Philippines","y":"2025-2026","cat":"Policy, Regulation & ESG","role":"Supervising Economist","org":"National Electrification Administration","client":"NEA","tech":["Power supply contracts","Cost-of-service rates"],"scope":["Supervised electric cooperatives on supply contracting, WESM participation and retail competition.","Evaluated cost-of-service rate studies and rate-setting."]},
-      {"t":"Small Modular Reactor Integration into the Philippine Power System","loc":"Philippines","y":"2022-2024","cat":"Grid, Metering & Analytics","role":"Researcher (M.Sc. thesis)","org":"KEPCO International Nuclear Graduate School","tech":["SMR","Generation expansion","Financial feasibility"],"scope":["Simulated the financial and operational feasibility of SMRs within the Philippine grid expansion."]}
+      {"t":"Causer-Pays Mechanism for Ancillary Services Pricing","loc":"Philippines","y":"2019–2025","cat":"Policy, Regulation & ESG","role":"Lead Staff","org":"Department of Energy, Philippines","client":"Department of Energy","tech":["Ancillary services","Market price methodology"],"scope":["Led the design of the causer-pays mechanism for the ancillary-services market price methodology."]},
+      {"t":"Electricity Market Design & EPIRA Implementation Studies","loc":"Philippines","y":"2019–2025","cat":"Policy, Regulation & ESG","role":"Science Research Specialist","org":"Department of Energy, Philippines","client":"Department of Energy","tech":["Spot market","Capacity market","Retail competition"],"scope":["Policy studies on spot, capacity and derivatives markets and the retail electricity market.","Reviewed policies and proposed bills in support of EPIRA implementation."]},
+      {"t":"Electric Cooperative Supply Contracting & Rate Oversight","loc":"Philippines","y":"2025–2026","cat":"Policy, Regulation & ESG","role":"Supervising Economist","org":"National Electrification Administration","client":"NEA","tech":["Power supply contracts","Cost-of-service rates"],"scope":["Supervised electric cooperatives on supply contracting, WESM participation and retail competition.","Evaluated cost-of-service rate studies and rate-setting."]},
+      {"t":"Small Modular Reactor Integration into the Philippine Power System","loc":"Philippines","y":"2022–2024","cat":"Grid, Metering & Analytics","role":"Researcher (M.Sc. thesis)","org":"KEPCO International Nuclear Graduate School","tech":["SMR","Generation expansion","Financial feasibility"],"scope":["Simulated the financial and operational feasibility of SMRs within the Philippine grid expansion."]}
     ],
     skills: [
       'Electricity market design, utility regulation and rate-setting',

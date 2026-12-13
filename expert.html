@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Expert CV - Envisor Advisor</title>
+<title>Expert CV — Envisor Advisor</title>
 <meta name="description" content="Curriculum vitae of an Envisor certified energy expert.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -164,8 +164,6 @@ footer{position:relative;z-index:1;text-align:center;font-size:11px;color:#8A8F9
 .cp-dl svg{width:14px;height:14px}
 @media(max-width:760px){.hdr-r .cp-dl{display:none}}
 </style>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/theme.css">
 </head>
 <body>
 <header>
@@ -189,7 +187,7 @@ footer{position:relative;z-index:1;text-align:center;font-size:11px;color:#8A8F9
   var app=document.getElementById('app');
   if(!e){app.innerHTML='<div class="notfound"><h1>Expert not found</h1><p><a href="advisor.html">Back to all experts</a></p></div>';return}
 
-  document.title=e.short+' - CV · Envisor Advisor';
+  document.title=e.short+' — CV · Envisor Advisor';
   var book='https://wa.me/6285121532407?text='+encodeURIComponent('Hello Envisor, I would like to book a session with '+e.short+'.');
   document.getElementById('hdrBook').href=book;
 
@@ -220,7 +218,7 @@ footer{position:relative;z-index:1;text-align:center;font-size:11px;color:#8A8F9
       return '<div class="job"><div class="job-top"><div class="job-role">'+esc(j.role)+'</div>'+(j.period?'<div class="job-period">'+esc(j.period)+'</div>':'')+'</div>'
         +(j.org?'<div class="job-org">'+esc(j.org)+'</div>':'')+(j.points?list(j.points):'')+'</div>'}).join('')+'</div>');
   if(e.projects)main+=sec('Project Experience <small class="cnt">'+e.projects.length+' projects</small>','<div class="pj">'+e.projects.map(function(x){
-      return '<div class="pj-i"><span class="pj-y">'+esc(x.y)+'</span><div><b>'+esc(x.t)+'</b><em>'+esc(x.loc)+(x.client?' &middot; '+esc(x.client):'')+'</em>'+(x.role?'<p class="pj-r">'+esc(x.role)+(x.org?' - '+esc(x.org):'')+'</p>':'')+(x.scope?'<ul class="pj-s">'+x.scope.map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul>':'<p>'+esc(x.d)+'</p>')+'</div></div>'}).join('')+'</div>');
+      return '<div class="pj-i"><span class="pj-y">'+esc(x.y)+'</span><div><b>'+esc(x.t)+'</b><em>'+esc(x.loc)+(x.client?' &middot; '+esc(x.client):'')+'</em>'+(x.role?'<p class="pj-r">'+esc(x.role)+(x.org?' — '+esc(x.org):'')+'</p>':'')+(x.scope?'<ul class="pj-s">'+x.scope.map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul>':'<p>'+esc(x.d)+'</p>')+'</div></div>'}).join('')+'</div>');
   if(e.education)main+=sec('Education','<div class="edu">'+e.education.map(function(d){
       return '<div class="edu-i"><div><b>'+esc(d.degree)+'</b>'+(d.inst?'<div>'+esc(d.inst)+'</div>':'')+'</div>'+(d.period?'<span>'+esc(d.period)+'</span>':'')+'</div>'}).join('')+'</div>');
   if(e.certifications)main+=sec('Certifications',list(e.certifications));
