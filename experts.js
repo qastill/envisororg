@@ -588,7 +588,7 @@ window.EXPERTS = {
     name: 'Pet Panhavisal, CEM', short: 'Pet Panhavisal', country: 'KH',
     role: 'Energy Efficiency & Energy Audit Specialist', card: 'Energy Efficiency & Audit Specialist',
     brief: 'Industrial energy audits, resource efficiency and GHG reduction for garment, manufacturing and agro-processing plants.',
-    ini: 'PP',
+    img: 'avatar-panhavisal.webp',
     deg: 'Certified Energy Manager (CEM) · M. Power Engineering Mgmt (CTU Prague) · B.Eng. Electrical (ITC)',
     specialist: 'Industrial Energy Efficiency, Energy & Water Auditing, Resource Efficiency and GHG Reduction',
     headline: 'Energy Consultant, Green Move Consulting (Cambodia) · Certified Energy Manager · Projects with UNIDO, CAPRED, ADB, GIZ, EU and WWF',
