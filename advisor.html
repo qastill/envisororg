@@ -255,6 +255,15 @@ h1 em{font-style:italic;font-weight:600;color:var(--gold-ink)}
 .cp-dl:hover{background:rgba(197,161,90,.14)}
 .cp-dl svg{width:14px;height:14px}
 @media(max-width:1100px){.nav .cp-dl{display:none}}
+
+/* Larger, uniform square portraits (same studio background for every expert) */
+.row .av{width:clamp(92px,min(8vw,15.5vh),136px)!important;border-radius:18px!important;padding:3px!important}
+.row .av img,.row .av .ini{border-radius:15px!important;border-width:2px!important}
+.row .av .ini{font-size:30px!important}
+.row .av::after{right:-4px!important;bottom:-4px!important}
+.row .ex{gap:16px!important}
+.row .ex-pos{white-space:normal!important;line-height:1.35!important;max-width:100%}
+@media(max-height:760px) and (min-width:1101px){.row .av{width:min(12.4vh,92px)!important}.row .ex-brief{-webkit-line-clamp:1!important}}
 </style>
 </head>
 <body>
