@@ -785,6 +785,78 @@ window.EXPERTS = {
       'Research management, policy writing and public speaking'
     ],
     tags: ['Electricity Markets', 'Energy Policy', 'Utility Regulation', 'Rate Setting', 'Energy Economics', 'ASEAN Power Grid', 'SMRs']
+  },
+
+  ea: {
+    name: 'Muhammad Elyan Andaswara, S.T., M.P.E.', short: 'M. Elyan Andaswara', country: 'ID',
+    role: 'Transmission Planning & HVDC Interconnection Expert', card: 'Transmission & HVDC Planning Expert',
+    brief: 'Transmission expansion, HVDC and cross-border interconnection, and renewable integration studies for national grids.',
+    ini: 'MA',
+    deg: 'M.P.E. (Curtin, Distinction) · S.T. (ITB)',
+    specialist: 'Transmission Expansion Planning, HVDC & Cross-Border Interconnection, and Renewable Integration',
+    headline: 'Power System Planning Engineer, PT PLN (Persero) Head Office · Sumatra-Java HVDC and 100 GW solar roadmap task teams · Former DER Engineer, Western Power (Australia)',
+    credentials: [
+      { k: 'M.P.E. - Distinction', v: 'Emerging Power Systems · Curtin University · CWA 85.07%' },
+      { k: 'S.T. - Electrical Engineering', v: 'Institut Teknologi Bandung · Control Systems & Robotics' },
+      { k: 'Sumatra-Java HVDC', v: 'Directorate-level task team, PLN Transmission & System Planning' },
+      { k: 'Western Power (Australia)', v: 'DER orchestration for a Virtual Power Plant, Project Encore' },
+      { k: 'Gold Flag Award', v: 'Zero Accident, Ministry of Manpower (2020)' },
+      { k: 'HAPUA Secretariat', v: 'ASEAN power utilities forum, since 2025' }
+    ],
+    specializations: [
+      { t: 'Transmission & Cross-Border Interconnection', d: 'HVDC interconnection planning for Sumatra-Java (ISJ) and Sumatra-Batam (ISB), the ADB-financed Kalimantan 500 kV backbone, ASEAN Power Grid studies and RUPTL 2025-2034 scenario development with MDBs and international partners.', s: ['HVDC', 'ASEAN Power Grid', 'RUPTL 2025-2034', '500 kV backbone'] },
+      { t: 'Renewable Integration & Techno-Economics', d: 'Grid-expansion planning, demand forecasting and techno-economic reliability studies for the Sumatra and Kalimantan systems, supporting the 100 GW solar (PLTS) roadmap, plus investment materials for Danantara and IFC.', s: ['100 GW solar roadmap', 'Demand forecasting', 'Reliability studies', 'Project financing'] },
+      { t: 'Distributed Energy & Virtual Power Plants', d: 'DER orchestration for Project Encore (Western Power, Synergy and AEMO): solar PV, BESS and appliances coordinated into a VPP, with Dynamic Operating Envelopes published from network-constraint simulations.', s: ['DER orchestration', 'Virtual Power Plant', 'Dynamic Operating Envelopes', 'SQL'] },
+      { t: 'Distribution Operations, Protection & Safety', d: 'Operation of 7 substations, 61 MV lines and 6 hydropower units serving over one million customers, SCADA-based protection, ETAP studies that cut SAIDI/SAIFI by about 30% a year, and ISO-aligned HSE management.', s: ['ETAP', 'SCADA protection', 'SAIDI / SAIFI', 'HSE & ISO 14001'] }
+    ],
+    summary: 'Power system planning engineer at PT PLN (Persero) Head Office with nine years at PLN across protection, operations, HSE and strategic planning, and a Master of Professional Engineering (Emerging Power Systems) with Distinction from Curtin University. Core contributor to PLN\'s transmission and interconnection agenda, including the Sumatra-Java HVDC, the 100 GW solar roadmap and MDB-financed cross-border projects, pairing grid-planning and techno-economic depth with the ability to turn complex studies into board- and government-ready decisions. Previously delivered DER orchestration for a Virtual Power Plant at Western Power in Australia.',
+    experience: [
+      { role: 'Power System Planning Engineer', org: 'PT PLN (Persero) Head Office, Jakarta', period: 'Aug 2024 - Present',
+        points: ['Core member of directorate-level task teams for the Sumatra-Java HVDC interconnection and the 100 GW solar PV (PLTS) integration roadmap', 'Grid-expansion planning, demand forecasting and techno-economic reliability studies for the Sumatra and Kalimantan systems within RUPTL 2025-2034', 'Feasibility and structuring analysis for the ADB-financed Kalimantan 500 kV backbone, including TOR review, technical gap assessment and MDB correspondence', 'Executive financing materials for the Sumatra-Java (ISJ) and Sumatra-Batam (ISB) HVDC interconnections presented to Danantara and IFC', 'HVDC and ASEAN Power Grid interconnection studies and RUPTL scenario development with MDBs and international consultants'] },
+      { role: 'Distributed Energy Resources Engineer', org: 'Western Power, Perth, Australia', period: 'Jan 2024 - Mar 2024',
+        points: ['DER orchestration on Project Encore (Western Power, Synergy and AEMO), building a Virtual Power Plant across the South-West Interconnected System', 'SQL analysis of load and supply data to coordinate solar PV, BESS and major appliances', 'Published binding Dynamic Operating Envelopes from network-constraint simulations, enabling per-customer compliance testing'] },
+      { role: 'Operation Supervisor', org: 'PT PLN (Persero), Central Java', period: 'May 2020 - Jun 2022',
+        points: ['Led the team operating distribution systems serving over one million customers', 'Supervised 7 substations, 61 medium-voltage lines and 6 integrated hydropower units', 'ETAP distribution evaluation, protection analysis and load flow, reducing SAIDI/SAIFI by about 30% a year'] },
+      { role: 'Executive HSE Officer', org: 'PT PLN (Persero), Central Java', period: 'Oct 2019 - Apr 2020',
+        points: ['Managed HSE policy aligned to the corporate Safety Management System and ISO standards for 1,000+ employees', 'Designed "Safety eDoker", a digital safety-checklist tool supporting zero-accident administration'] },
+      { role: 'Assistant Engineer, Protection System', org: 'PT PLN (Persero), Central Java', period: 'Jan 2017 - Sep 2019',
+        points: ['Planned, evaluated and maintained SCADA-based protection across 7 substations and 54 medium-voltage lines', 'Developed SOPs for 100+ protection points (reclosers, sectionalizers) for compliance and reliability'] }
+    ],
+    education: [
+      { degree: 'Master of Professional Engineering (Emerging Power Systems) - With Distinction, CWA 85.07%', inst: 'Curtin University, Perth, Australia · PLN full scholarship · Thesis: multi-objective optimisation of hybrid microgrid systems using evolutionary computation', period: '2022 - 2024' },
+      { degree: 'Bachelor of Science (S.T.), Electrical Engineering - Control Systems & Robotics', inst: 'Institut Teknologi Bandung', period: '2012 - 2016' }
+    ],
+    achievements: [
+      'IEEE paper: Multi-objective optimisation of hybrid microgrid for cost and emission minimisation, PREE 2024, Tohoku University, Japan',
+      'PLN Employee Scholarship for a master\'s degree at a world-class university (2022)',
+      'Gold Flag Award, Zero Accident, Ministry of Manpower of the Republic of Indonesia (2020)',
+      'President, AIPSSA, the body representing Indonesian postgraduate students and scholars in Australia (2022 - 2023)',
+      'Memberships: HAPUA Secretariat, Australian Institute of Energy, Engineers Australia, IEEE, Indonesia Smart Grid Initiative'
+    ],
+    training: [
+      'McKinsey.org Forward Program (2026)',
+      'Distribution Reliability Improvement Program (SAIDI/SAIFI), JEPIC, Tokyo (2021)',
+      'Electric Cars Professional Program, Delft University of Technology (2020)',
+      'SDG 7: Energy, Global Sustainable Development Program, UNDP, Bangkok (2018)'
+    ],
+    projects: [
+      {"t":"Sumatra-Java and Sumatra-Batam HVDC Interconnections","loc":"Sumatra, Java & Batam, Indonesia","y":"2024-2026","cat":"Grid, Metering & Analytics","role":"Task team member, Transmission & System Planning","org":"PT PLN (Persero)","client":"PT PLN (Persero)","tech":["HVDC","Interconnection","Project financing"],"scope":["Core member of the directorate-level task team for the Sumatra-Java (ISJ) HVDC interconnection.","Developed executive financing materials for the ISJ and Sumatra-Batam (ISB) HVDC links presented to Danantara and IFC."]},
+      {"t":"Kalimantan 500 kV Backbone (ADB-financed)","loc":"Kalimantan, Indonesia","y":"2024-2026","cat":"Grid, Metering & Analytics","role":"Power System Planning Engineer","org":"PT PLN (Persero)","client":"PT PLN (Persero) / ADB","tech":["500 kV transmission","Feasibility & structuring"],"scope":["Feasibility and structuring analysis, TOR review and technical gap assessment, with direct correspondence with MDB counterparts."]},
+      {"t":"100 GW Solar PV (PLTS) Integration Roadmap","loc":"Indonesia","y":"2024-2026","cat":"Grid, Metering & Analytics","role":"Task team member","org":"PT PLN (Persero)","client":"PT PLN (Persero)","tech":["Solar PV integration","Grid planning"],"scope":["Supported PLN's 100 GW solar PV integration roadmap as part of a directorate-level task team."]},
+      {"t":"Sumatra and Kalimantan Grid Expansion & Reliability Studies (RUPTL 2025-2034)","loc":"Sumatra & Kalimantan, Indonesia","y":"2024-2026","cat":"Grid, Metering & Analytics","role":"Power System Planning Engineer","org":"PT PLN (Persero)","client":"PT PLN (Persero)","tech":["Demand forecasting","Reliability","Techno-economics"],"scope":["Grid-expansion planning, demand forecasting and techno-economic reliability studies underpinning renewable integration and transmission reinforcement."]},
+      {"t":"ASEAN Power Grid and HVDC Interconnection Studies","loc":"Southeast Asia","y":"2024-2026","cat":"Grid, Metering & Analytics","role":"Contributor","org":"PT PLN (Persero)","client":"PT PLN (Persero)","tech":["ASEAN Power Grid","HVDC","Scenario planning"],"scope":["Contributed to interconnection studies and RUPTL scenario development shaping investment prioritisation with MDBs, strategic partners and international consultants."]},
+      {"t":"Project Encore Virtual Power Plant","loc":"Perth, Western Australia, Australia","y":"2024","cat":"Hybrid & BESS","role":"Distributed Energy Resources Engineer","org":"Western Power","client":"Western Power, Synergy & AEMO","tech":["DER orchestration","Solar PV","BESS","Dynamic Operating Envelopes"],"scope":["Orchestrated solar PV, BESS and major appliances into a Virtual Power Plant across the South-West Interconnected System.","Published binding Dynamic Operating Envelopes by simulating network constraints, enabling per-customer compliance testing."]},
+      {"t":"Hybrid Microgrid Multi-Objective Optimisation","loc":"Semau Island, East Nusa Tenggara, Indonesia","y":"2024","cat":"Hybrid & BESS","role":"Researcher (M.P.E. thesis, IEEE PREE 2024)","org":"Curtin University","tech":["Hybrid microgrid","Evolutionary computation"],"scope":["Multi-objective optimisation of a hybrid microgrid for cost and emission minimisation, presented at IEEE PREE 2024, Tohoku University."]},
+      {"t":"Western Region Central Java Grid Study (ETAP)","loc":"Banyumas, Central Java, Indonesia","y":"2022","cat":"Grid, Metering & Analytics","role":"Project Manager","org":"PT PLN (Persero)","client":"PT PLN (Persero)","tech":["ETAP","Load flow","Protection"],"scope":["Power system analysis of the western Central Java distribution grid."]},
+      {"t":"Outage Management System","loc":"Banyumas, Central Java, Indonesia","y":"2020","cat":"Grid, Metering & Analytics","role":"Project Manager","org":"PT PLN (Persero)","client":"PT PLN (Persero)","tech":["Command centre","Auto dispatch"],"scope":["Command centre, technical support management and auto-dispatch for distribution outages."]}
+    ],
+    skills: [
+      'Transmission & substation planning; HVDC and cross-border interconnection studies',
+      'Demand forecasting, scenario planning, techno-economic and reliability assessment',
+      'Power system modelling: PowerFactory, ETAP, Pandapower, Python; SQL analytics',
+      'International stakeholder coordination with MDBs, ministries and partners'
+    ],
+    tags: ['Transmission Planning', 'HVDC', 'ASEAN Power Grid', 'RUPTL', 'Renewable Integration', 'Virtual Power Plant', 'PowerFactory', 'ETAP']
   }
 };
-window.EXPERT_ORDER = ['qh', 'da', 'fn', 'rm', 'dh', 'ca', 'ma', 'am', 'yg', 'ab', 'nz', 'pp'];
+window.EXPERT_ORDER = ['qh', 'da', 'fn', 'rm', 'dh', 'ca', 'ma', 'am', 'yg', 'ab', 'nz', 'pp', 'ea'];
