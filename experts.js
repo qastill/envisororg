@@ -791,7 +791,7 @@ window.EXPERTS = {
     name: 'Muhammad Elyan Andaswara, S.T., M.P.E.', short: 'M. Elyan Andaswara', country: 'ID',
     role: 'Transmission Planning & HVDC Interconnection Expert', card: 'Transmission & HVDC Planning Expert',
     brief: 'Transmission expansion, HVDC and cross-border interconnection, and renewable integration studies for national grids.',
-    ini: 'MA',
+    img: 'avatar-andaswara.webp',
     deg: 'M.P.E. (Curtin, Distinction) · S.T. (ITB)',
     specialist: 'Transmission Expansion Planning, HVDC & Cross-Border Interconnection, and Renewable Integration',
     headline: 'Power System Planning Engineer, PT PLN (Persero) Head Office · Sumatra-Java HVDC and 100 GW solar roadmap task teams · Former DER Engineer, Western Power (Australia)',
