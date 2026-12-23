@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Konsultasi Carbon &amp; CBAM — Envisor Industries</title>
+<title>Carbon &amp; CBAM Consulting | Envisor Industries</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Data emisi per fasilitas yang siap verifikasi untuk eksportir Indonesia yang terkena CBAM Uni Eropa.">
+<meta name="description" content="Verification-ready emissions data per facility for Indonesian exporters covered by the EU CBAM.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,500..800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -344,19 +344,19 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
 <header>
   <div class="wrap">
     <div class="brand-wrap">
-      <a class="back" href="industries.html" aria-label="Kembali ke Envisor Industries">&larr; ENVISOR INDUSTRIES</a>
+      <a class="back" href="industries.html" aria-label="Back to Envisor Industries">&larr; ENVISOR INDUSTRIES</a>
       <a class="brand" href="#top">TERUKUR <small>CBAM DATA · ID</small></a>
     </div>
     <nav data-side="seller">
-      <a href="#kalkulator">Kalkulator</a>
-      <a href="#masalah">Masalahnya</a>
-      <a href="#cara">Cara kerja</a>
-      <a class="btn" href="#pilot">Ajukan pilot</a>
+      <a href="#kalkulator">Calculator</a>
+      <a href="#masalah">The problem</a>
+      <a href="#cara">How it works</a>
+      <a class="btn" href="#pilot">Apply for a pilot</a>
     </nav>
     <nav data-side="app" hidden>
       <a href="#ca-input">Input</a>
-      <a href="#ca-method">Metodologi</a>
-      <a class="btn" href="#pilot" id="appCta">Minta verifikasi data</a>
+      <a href="#ca-method">Methodology</a>
+      <a class="btn" href="#pilot" id="appCta">Request data verification</a>
     </nav>
     <nav data-side="buyer" hidden>
       <a href="#compare">Compare suppliers</a>
@@ -368,12 +368,12 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
 </header>
 
 <div class="sidebar"><div class="wrap">
-  <div class="switch" role="group" aria-label="Pilih sisi">
-    <button type="button" id="swSeller" aria-pressed="true">Saya penjual · Eksportir RI</button>
+  <div class="switch" role="group" aria-label="Choose a view">
+    <button type="button" id="swSeller" aria-pressed="true">I'm a seller · Indonesian exporter</button>
     <button type="button" id="swBuyer" aria-pressed="false">I'm a buyer · EU importer</button>
-    <button type="button" id="swApp" aria-pressed="false">Kalkulator karbon</button>
+    <button type="button" id="swApp" aria-pressed="false">Carbon calculator</button>
   </div>
-  <span id="swNote">Tampilan untuk pabrik dan eksportir Indonesia.</span>
+  <span id="swNote">View for Indonesian factories and exporters.</span>
 </div></div>
 
 <main id="top">
@@ -381,25 +381,25 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
   <section class="hero">
     <div class="wrap">
       <div class="hero-copy">
-        <span class="eyebrow">Untuk eksportir besi-baja, aluminium, semen &amp; pupuk ke Uni Eropa</span>
-        <h1>Bayar CBAM dari emisi Anda sendiri, bukan dari <em>default value</em>.</h1>
-        <p class="lede">Tanpa data emisi aktual, pembeli di Eropa menghitung produk Anda dengan nilai default yang tinggi untuk Indonesia. Terukur mengukur emisi per fasilitas, termasuk listrik dan bahan baku hulu, lalu mengemasnya siap diverifikasi.</p>
+        <span class="eyebrow">For exporters of iron, steel, aluminium, cement &amp; fertiliser to the EU</span>
+        <h1>Pay CBAM on your own emissions, not on a <em>default value</em>.</h1>
+        <p class="lede">Without actual emissions data, buyers in Europe calculate your product with default values that are high for Indonesia. Terukur measures emissions per facility, including electricity and upstream materials, and packages them ready for verification.</p>
         <div class="cta-row">
-          <a class="btn" href="#kalkulator">Hitung selisih biaya</a>
-          <a class="btn ghost" href="#app" id="heroApp">Coba kalkulator karbon</a>
+          <a class="btn" href="#kalkulator">Calculate the cost gap</a>
+          <a class="btn ghost" href="#app" id="heroApp">Try the carbon calculator</a>
         </div>
       </div>
-      <div class="tag" aria-label="Contoh label data emisi">
-        <div class="tag-top"><span>Embedded emissions statement</span><span>Contoh</span></div>
-        <div class="tag-row"><span>Produk</span><b>Stainless cold-rolled</b></div>
-        <div class="tag-row"><span>Kode CN</span><b>7219</b></div>
-        <div class="tag-row"><span>Periode pelaporan</span><b>2027</b></div>
-        <div class="tag-row"><span>Sumber listrik</span><b>Grid + PLTS on-site</b></div>
+      <div class="tag" aria-label="Example emissions data label">
+        <div class="tag-top"><span>Embedded emissions statement</span><span>Example</span></div>
+        <div class="tag-row"><span>Product</span><b>Stainless cold-rolled</b></div>
+        <div class="tag-row"><span>CN code</span><b>7219</b></div>
+        <div class="tag-row"><span>Reporting period</span><b>2027</b></div>
+        <div class="tag-row"><span>Electricity source</span><b>Grid + on-site solar PV</b></div>
         <div class="tag-cmp">
-          <div class="def"><span>Default value</span><span class="big num">8,69</span><span>tCO₂e / t</span></div>
-          <div class="act"><span>Data aktual</span><span class="big num">6,00</span><span>tCO₂e / t</span></div>
+          <div class="def"><span>Default value</span><span class="big num">8.69</span><span>tCO₂e / t</span></div>
+          <div class="act"><span>Actual data</span><span class="big num">6.00</span><span>tCO₂e / t</span></div>
         </div>
-        <div class="tag-foot">Angka aktual adalah ilustrasi. Default value stainless Indonesia menurut analisis SMM.</div>
+        <div class="tag-foot">The actual figure is illustrative. Default value for Indonesian stainless according to SMM analysis.</div>
       </div>
     </div>
   </section>
@@ -407,11 +407,11 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
     <div class="wrap">
       <div class="flow rv">
         <div class="flow-head">
-          <div style="display:grid;gap:6px"><span class="eyebrow">Alurnya</span><h3>Satu angka menentukan biaya di perbatasan Eropa.</h3><p>Barang Anda membawa angka emisi ke pelabuhan UE. Tanpa data, angka itu default value. Dengan data aktual, angkanya milik Anda.</p></div>
-          <button type="button" class="toggle-btn" id="flowSBtn" aria-pressed="false">Lihat dengan data aktual</button>
+          <div style="display:grid;gap:6px"><span class="eyebrow">The flow</span><h3>One number sets the cost at the EU border.</h3><p>Your goods carry an emissions figure to the EU port. Without data, that figure is the default value. With actual data, the figure is your own.</p></div>
+          <button type="button" class="toggle-btn" id="flowSBtn" aria-pressed="false">Show with actual data</button>
         </div>
         <div class="flow-svg">
-        <svg id="flowS" viewBox="0 0 1000 250" role="img" aria-label="Satu angka menentukan biaya di perbatasan Eropa.">
+        <svg id="flowS" viewBox="-55 0 1110 250" role="img" aria-label="One number sets the cost at the EU border.">
           <!-- sea -->
           <path d="M210 205 H780" class="s-line" stroke-width="2" stroke-dasharray="8 8" fill="none"/>
           <!-- factory -->
@@ -422,21 +422,21 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
           <rect x="40" y="130" width="140" height="75" class="f-ink"/>
           <rect x="58" y="150" width="20" height="16" class="f-surf"/><rect x="92" y="150" width="20" height="16" class="f-surf"/><rect x="126" y="150" width="20" height="16" class="f-surf"/>
           <rect x="94" y="178" width="30" height="27" class="f-bg"/>
-          <text x="110" y="228" text-anchor="middle" font-size="11" class="f-muted">PABRIK · INDONESIA</text>
+          <text x="110" y="228" text-anchor="middle" font-size="11" class="f-muted">FACTORY · INDONESIA</text>
           <!-- inputs into factory -->
           <path d="M8 175 H38" class="s-muted" stroke-width="2" stroke-dasharray="4 4" fill="none" style="stroke-dashoffset:0"/>
-          <text x="6" y="168" font-size="10" class="f-muted">Bahan baku</text>
+          <text x="34" text-anchor="end" y="168" font-size="10" class="f-muted">Raw materials</text>
           <path d="M8 112 C20 112 26 120 38 120" class="s-muted dash-move" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
-          <text x="6" y="104" font-size="10" class="f-muted">Listrik ⚡</text>
+          <text x="34" text-anchor="end" y="104" font-size="10" class="f-muted">Electricity ⚡</text>
           <!-- connector to label -->
           <path d="M185 95 C220 70 230 70 250 70" class="s-ink dash-move" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
           <!-- data label -->
           <g>
             <rect x="250" y="30" width="200" height="86" class="f-surf s-ink" stroke-width="1.5"/>
             <line x1="250" y1="52" x2="450" y2="52" class="s-ink" stroke-width="1"/>
-            <text x="262" y="46" font-size="10" class="f-ink" letter-spacing="1">EMISI TERKANDUNG</text>
-            <g class="st-def"><text x="262" y="98" font-size="34" class="f-warn f-big">8,69</text><text x="350" y="98" font-size="11" class="f-muted">tCO₂e/t</text><text x="350" y="80" font-size="10" class="f-warn">DEFAULT</text></g>
-            <g class="st-act"><text x="262" y="98" font-size="34" class="f-acc f-big">6,00</text><text x="350" y="98" font-size="11" class="f-muted">tCO₂e/t</text><text x="350" y="80" font-size="10" class="f-acc">ACTUAL ✓</text></g>
+            <text x="262" y="46" font-size="10" class="f-ink" letter-spacing="1">EMBEDDED EMISSIONS</text>
+            <g class="st-def"><text x="262" y="98" style="font-size:34px" class="f-warn f-big">8.69</text><text x="350" y="98" font-size="11" class="f-muted">tCO₂e/t</text><text x="350" y="80" font-size="10" class="f-warn">DEFAULT</text></g>
+            <g class="st-act"><text x="262" y="98" style="font-size:34px" class="f-acc f-big">6.00</text><text x="350" y="98" font-size="11" class="f-muted">tCO₂e/t</text><text x="350" y="80" font-size="10" class="f-acc">ACTUAL ✓</text></g>
           </g>
           <!-- ship -->
           <g class="ship">
@@ -447,18 +447,18 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
             <rect x="249" y="162" width="20" height="14" class="f-muted"/><rect x="271" y="162" width="20" height="14" class="f-warn st-def"/><rect x="271" y="162" width="20" height="14" class="f-acc st-act"/>
             <rect x="306" y="166" width="10" height="24" class="f-ink"/>
           </g>
-          <text x="495" y="232" text-anchor="middle" font-size="10" class="f-muted">Kapal ke Rotterdam →</text>
+          <text x="495" y="232" text-anchor="middle" font-size="10" class="f-muted">Ship to Rotterdam →</text>
           <!-- gate -->
           <rect x="790" y="95" width="14" height="115" class="f-ink"/><rect x="866" y="95" width="14" height="115" class="f-ink"/>
           <rect x="780" y="78" width="110" height="22" class="f-acc gate-pulse"/>
-          <text x="835" y="93" text-anchor="middle" font-size="10" fill="#fff" letter-spacing="1">CBAM · BATAS UE</text>
+          <text x="835" y="93" text-anchor="middle" font-size="10" fill="#fff">CBAM · EU BORDER</text>
           <!-- cost -->
-          <g class="st-def"><text x="990" y="160" text-anchor="end" font-size="44" class="f-warn f-big">€652</text></g>
-          <g class="st-act"><text x="990" y="160" text-anchor="end" font-size="44" class="f-acc f-big">€450</text></g>
-          <text x="990" y="182" text-anchor="end" font-size="10" class="f-muted">biaya per ton, 2034</text>
+          <g class="st-def"><text x="1045" y="160" text-anchor="end" style="font-size:44px" class="f-warn f-big">€652</text></g>
+          <g class="st-act"><text x="1045" y="160" text-anchor="end" style="font-size:44px" class="f-acc f-big">€450</text></g>
+          <text x="1045" y="182" text-anchor="end" font-size="10" class="f-muted">cost per tonne, 2034</text>
           <!-- state caption -->
-          <g class="st-def"><text x="500" y="20" text-anchor="middle" font-size="12" class="f-warn">● Tanpa data: default value</text></g>
-          <g class="st-act"><text x="500" y="20" text-anchor="middle" font-size="12" class="f-acc">● Dengan data aktual terukur</text></g>
+          <g class="st-def"><text x="500" y="20" text-anchor="middle" font-size="12" class="f-warn">● Without data: default value</text></g>
+          <g class="st-act"><text x="500" y="20" text-anchor="middle" font-size="12" class="f-acc">● With measured actual data</text></g>
         </svg>
         </div>
       </div>
@@ -468,20 +468,20 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
   <section class="calc-band" id="kalkulator">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Kalkulator</span>
-        <h2>Berapa yang hilang kalau Anda pakai default value?</h2>
-        <p class="lede">Isi dengan angka Anda. Semua perhitungan berjalan di browser dan tidak dikirim ke mana pun.</p>
+        <span class="eyebrow">Calculator</span>
+        <h2>How much do you lose by using the default value?</h2>
+        <p class="lede">Enter your own figures. All calculations run in your browser and nothing is sent anywhere.</p>
       </div>
       <div class="calc">
         <div class="fields">
           <div class="field">
-            <label for="prod">Produk</label>
+            <label for="prod">Product</label>
             <select id="prod">
               <option value="ss">Stainless flat-rolled (CN 7219/7220)</option>
-              <option value="fast">Baut, mur, sekrup baja (CN 7318)</option>
+              <option value="fast">Steel bolts, nuts, screws (CN 7318)</option>
               <option value="al">Aluminium unwrought (CN 7601)</option>
-              <option value="cem">Semen (CN 2523)</option>
-              <option value="fert">Pupuk nitrogen (CN 3102)</option>
+              <option value="cem">Cement (CN 2523)</option>
+              <option value="fert">Nitrogen fertiliser (CN 3102)</option>
             </select>
           </div>
           <div class="pair">
@@ -491,54 +491,54 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
               <span class="hint" id="defHint">tCO₂e/t</span>
             </div>
             <div class="field">
-              <label for="act">Emisi aktual</label>
+              <label for="act">Actual emissions</label>
               <input id="act" type="number" step="0.01" min="0" value="6" inputmode="decimal">
-              <span class="hint">tCO₂e/t, estimasi Anda</span>
+              <span class="hint">tCO₂e/t, your estimate</span>
             </div>
           </div>
           <div class="field">
-            <label for="vol">Volume ekspor ke UE</label>
+            <label for="vol">Export volume to the EU</label>
             <input id="vol" type="number" step="100" min="0" value="10000" inputmode="numeric">
-            <span class="hint">ton per tahun</span>
+            <span class="hint">tonnes per year</span>
           </div>
           <div class="pair">
             <div class="field">
-              <label for="ets">Harga sertifikat</label>
+              <label for="ets">Certificate price</label>
               <input id="ets" type="number" step="1" min="0" value="75" inputmode="decimal">
-              <span class="hint">€/tCO₂e (mengikuti EU ETS)</span>
+              <span class="hint">€/tCO₂e (follows the EU ETS)</span>
             </div>
             <div class="field">
-              <label for="loc">Harga karbon dibayar di RI</label>
+              <label for="loc">Carbon price paid in Indonesia</label>
               <input id="loc" type="number" step="1" min="0" value="0" inputmode="decimal">
-              <span class="hint">€/tCO₂e, saat ini 0</span>
+              <span class="hint">€/tCO₂e, currently 0</span>
             </div>
           </div>
           <div class="pair">
             <div class="field">
-              <label for="yr">Tahun</label>
+              <label for="yr">Year</label>
               <select id="yr"></select>
             </div>
             <div class="field">
-              <label for="fx">Kurs</label>
+              <label for="fx">Exchange rate</label>
               <input id="fx" type="number" step="100" min="0" value="18500" inputmode="numeric">
-              <span class="hint">Rp per €, asumsi</span>
+              <span class="hint">Rp per €, assumption</span>
             </div>
           </div>
         </div>
 
         <div class="results">
-          <div id="needDef" class="alert" hidden>Masukkan default value resmi UE untuk produk ini. Nilainya ada di tabel default value Komisi Eropa per negara asal.</div>
+          <div id="needDef" class="alert" hidden>Enter the official EU default value for this product. You can find it in the European Commission's table of default values by country of origin.</div>
           <div class="kpis">
-            <div class="kpi def"><span class="k">Biaya pakai default</span><span class="v num" id="kDef">–</span><span class="s num" id="kDefT">–</span></div>
-            <div class="kpi act"><span class="k">Biaya pakai data aktual</span><span class="v num" id="kAct">–</span><span class="s num" id="kActT">–</span></div>
-            <div class="kpi save"><span class="k">Selisih per tahun</span><span class="v num" id="kSave">–</span><span class="s num" id="kSaveR">–</span></div>
+            <div class="kpi def"><span class="k">Cost with default value</span><span class="v num" id="kDef">–</span><span class="s num" id="kDefT">–</span></div>
+            <div class="kpi act"><span class="k">Cost with actual data</span><span class="v num" id="kAct">–</span><span class="s num" id="kActT">–</span></div>
+            <div class="kpi save"><span class="k">Difference per year</span><span class="v num" id="kSave">–</span><span class="s num" id="kSaveR">–</span></div>
           </div>
           <div class="chart-box">
-            <h3>Biaya CBAM per tahun, 2026–2034</h3>
-            <div class="legend"><span><i style="background:var(--warn)"></i>Default value</span><span><i style="background:var(--accent)"></i>Data aktual</span><span id="cum" class="num"></span></div>
-            <svg id="chart" viewBox="0 0 640 260" width="100%" style="min-width:520px" role="img" aria-label="Grafik biaya CBAM per tahun"></svg>
+            <h3>CBAM cost per year, 2026–2034</h3>
+            <div class="legend"><span><i style="background:var(--warn)"></i>Default value</span><span><i style="background:var(--accent)"></i>Actual data</span><span id="cum" class="num"></span></div>
+            <svg id="chart" viewBox="0 0 640 260" width="100%" style="min-width:520px" role="img" aria-label="Chart of CBAM cost per year"></svg>
           </div>
-          <p class="note">Rumus sederhana: emisi × (harga sertifikat − harga karbon di RI) × porsi kewajiban tahun itu. Porsi kewajiban mengikuti penghapusan bertahap free allocation EU ETS (2,5% di 2026 sampai 100% di 2034). Perhitungan resmi memakai benchmark per produk dan bisa berbeda. Gunakan angka ini untuk memperkirakan besaran, bukan untuk deklarasi.</p>
+          <p class="note">Simplified formula: emissions × (certificate price − carbon price in Indonesia) × obligation share for that year. The obligation share follows the phase-out of free allocation in the EU ETS (2.5% in 2026 to 100% in 2034). The official calculation uses product benchmarks and can differ. Use this figure to estimate the scale, not for a declaration.</p>
         </div>
       </div>
     </div>
@@ -548,37 +548,37 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
   <section id="anatomi">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="eyebrow">Anatomi emisi</span>
-        <h2>Dari mana angka emisi satu ton produk berasal?</h2>
-        <p class="lede">Pilih sumber listrik dan bahan baku. Lihat bagaimana total emisi bergerak dibanding default value.</p>
+        <span class="eyebrow">Anatomy of emissions</span>
+        <h2>Where does the emissions figure for one tonne of product come from?</h2>
+        <p class="lede">Choose the electricity source and raw material. See how total emissions move against the default value.</p>
       </div>
       <div class="anat">
         <div style="display:grid;gap:20px">
           <fieldset class="opt-group">
-            <legend>Sumber listrik pabrik</legend>
-            <label class="opt"><input type="radio" name="el" value="1.05"><span>PLTU captive<small>≈1,05 tCO₂/MWh</small></span></label>
-            <label class="opt"><input type="radio" name="el" value="0.80" checked><span>Grid PLN<small>≈0,80 tCO₂/MWh</small></span></label>
-            <label class="opt"><input type="radio" name="el" value="0.56"><span>Grid PLN + PLTS 30%<small>≈0,56 tCO₂/MWh</small></span></label>
+            <legend>Factory electricity source</legend>
+            <label class="opt"><input type="radio" name="el" value="1.05"><span>Captive coal power<small>≈1.05 tCO₂/MWh</small></span></label>
+            <label class="opt"><input type="radio" name="el" value="0.80" checked><span>PLN grid<small>≈0.80 tCO₂/MWh</small></span></label>
+            <label class="opt"><input type="radio" name="el" value="0.56"><span>PLN grid + 30% solar PV<small>≈0.56 tCO₂/MWh</small></span></label>
           </fieldset>
           <fieldset class="opt-group">
-            <legend>Bahan baku utama</legend>
-            <label class="opt"><input type="radio" name="pr" value="5.5"><span>NPI dari RKEF berbasis batubara<small>≈5,5 tCO₂e per t produk</small></span></label>
-            <label class="opt"><input type="radio" name="pr" value="3.2" checked><span>Campuran NPI + scrap<small>≈3,2 tCO₂e per t produk</small></span></label>
-            <label class="opt"><input type="radio" name="pr" value="1.8"><span>Dominan scrap stainless<small>≈1,8 tCO₂e per t produk</small></span></label>
+            <legend>Main raw material</legend>
+            <label class="opt"><input type="radio" name="pr" value="5.5"><span>NPI from coal-based RKEF<small>≈5.5 tCO₂e per t of product</small></span></label>
+            <label class="opt"><input type="radio" name="pr" value="3.2" checked><span>NPI + scrap mix<small>≈3.2 tCO₂e per t of product</small></span></label>
+            <label class="opt"><input type="radio" name="pr" value="1.8"><span>Mostly stainless scrap<small>≈1.8 tCO₂e per t of product</small></span></label>
           </fieldset>
         </div>
         <div class="stack-wrap">
-          <div class="anat-total"><span class="big num" id="aTot">–</span><span class="note">tCO₂e per ton produk<br>vs default value 8,69</span></div>
+          <div class="anat-total"><span class="big num" id="aTot">–</span><span class="note">tCO₂e per tonne of product<br>vs default value 8.69</span></div>
           <div>
             <div class="stack" id="aStack">
               <div class="seg p" id="aP"></div><div class="seg d" id="aD"></div><div class="seg e" id="aE"></div>
-              <div class="def-mark" style="left:86.9%"><span>default 8,69</span></div>
+              <div class="def-mark" style="left:86.9%"><span>default 8.69</span></div>
             </div>
             <div class="scale"><span>0</span><span>2</span><span>4</span><span>6</span><span>8</span><span>10</span></div>
           </div>
-          <div class="legend2"><span><i style="background:#5b6b75"></i>Bahan baku hulu</span><span><i style="background:#8a6a3c"></i>Proses &amp; bahan bakar (1,3)</span><span><i style="background:var(--accent)"></i>Listrik (1,5 MWh/t × faktor emisi)</span></div>
+          <div class="legend2"><span><i style="background:#5b6b75"></i>Upstream raw materials</span><span><i style="background:#8a6a3c"></i>Process &amp; fuel (1.3)</span><span><i style="background:var(--accent)"></i>Electricity (1.5 MWh/t × emission factor)</span></div>
           <p class="verdict good" id="aVer"></p>
-          <p class="note">Semua angka di bagian ini ilustrasi untuk menunjukkan cara kerja perhitungan, bukan data pabrik atau faktor emisi resmi. Angka sebenarnya hanya bisa didapat dari pengukuran di fasilitas.</p>
+          <p class="note">All figures in this section are illustrations of how the calculation works, not factory data or official emission factors. Real figures can only come from measurement at the facility.</p>
         </div>
       </div>
     </div>
@@ -586,42 +586,42 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
   <section id="masalah">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Masalahnya</span>
-        <h2>Dari empat variabel biaya CBAM, hanya satu yang bisa Anda ubah.</h2>
+        <span class="eyebrow">The problem</span>
+        <h2>Of the four variables in CBAM cost, you can change only one.</h2>
       </div>
-      <div class="formula">Biaya = <b>Emisi terkandung</b> × (Harga EU ETS − Harga karbon di RI) × Porsi kewajiban</div>
+      <div class="formula">Cost = <b>Embedded emissions</b> × (EU ETS price − Carbon price in Indonesia) × Obligation share</div>
       <div class="vars rv">
-        <div class="var key"><span class="st">Bisa Anda ubah</span><h3>Emisi terkandung</h3><p>Tanpa bukti, UE memakai default value plus markup yang naik dari 10% (2026) ke 30% (2028). Pemasok yang sebenarnya lebih bersih tetap dihitung seperti yang paling kotor.</p></div>
-        <div class="var"><span class="st">Pasar Eropa</span><h3>Harga EU ETS</h3><p>Ditentukan pasar karbon UE, sekitar €75 per ton. Tidak bisa dikontrol eksportir.</p></div>
-        <div class="var"><span class="st">Kebijakan RI</span><h3>Harga karbon di RI</h3><p>Pajak karbon sudah ada di UU HPP tetapi belum dipungut, jadi praktis nol.</p></div>
-        <div class="var"><span class="st">Jadwal UE</span><h3>Porsi kewajiban</h3><p>Naik dari 2,5% pada 2026 ke 100% pada 2034. Biaya kecil sekarang, besar saat kontrak jangka panjang Anda berjalan.</p></div>
+        <div class="var key"><span class="st">You can change this</span><h3>Embedded emissions</h3><p>Without evidence, the EU applies the default value plus a markup that rises from 10% (2026) to 30% (2028). Suppliers that are actually cleaner are still counted like the dirtiest.</p></div>
+        <div class="var"><span class="st">European market</span><h3>EU ETS price</h3><p>Set by the EU carbon market, around €75 per tonne. Exporters cannot control it.</p></div>
+        <div class="var"><span class="st">Indonesian policy</span><h3>Carbon price in Indonesia</h3><p>A carbon tax exists in Indonesia's tax harmonisation law (UU HPP) but is not yet collected, so the price is effectively zero.</p></div>
+        <div class="var"><span class="st">EU schedule</span><h3>Obligation share</h3><p>Rises from 2.5% in 2026 to 100% in 2034. The cost is small now and large while your long-term contracts are running.</p></div>
       </div>
-      <div class="tl" id="tl" aria-label="Porsi kewajiban CBAM per tahun"></div>
-      <p class="note" style="margin-top:16px">Porsi kewajiban CBAM per tahun. Pembeli menyusun daftar pemasok untuk 2028–2030 sekarang, jadi pemasok tanpa data tersingkir sebelum biayanya besar.</p>
+      <div class="tl" id="tl" aria-label="CBAM obligation share per year"></div>
+      <p class="note" style="margin-top:16px">CBAM obligation share per year. Buyers are drawing up supplier lists for 2028–2030 now, so suppliers without data drop out before the cost becomes large.</p>
     </div>
   </section>
 
 
   <section class="calc-band">
     <div class="wrap">
-      <div class="sec-head rv"><span class="eyebrow">Tanggal penting</span><h2>Waktunya lebih pendek dari kelihatannya.</h2></div>
+      <div class="sec-head rv"><span class="eyebrow">Key dates</span><h2>There is less time than it seems.</h2></div>
       <div class="dates rv">
-        <div class="tl-track"><div class="tl-prog"></div><span class="tl-today">Hari ini</span></div>
-        <div class="milestones"><div class="ms" data-d="2026-01-01"><time>1 Jan 2026</time><b>Fase definitif</b><span>CBAM berbayar mulai berlaku. Markup default 10%.</span></div><div class="ms" data-d="2027-09-30"><time>30 Sep 2027</time><b>Deklarasi pertama</b><span>Importir melaporkan impor 2026 beserta data emisi.</span></div><div class="ms" data-d="2028-01-01"><time>2028</time><b>Markup default 30%</b><span>Tanpa data makin mahal setiap tahun.</span></div><div class="ms" data-d="2030-01-01"><time>2030</time><b>Porsi 48,5%</b><span>Hampir separuh emisi terkena biaya.</span></div><div class="ms" data-d="2034-01-01"><time>2034</time><b>Porsi 100%</b><span>Free allocation habis, biaya penuh.</span></div></div>
+        <div class="tl-track"><div class="tl-prog"></div><span class="tl-today">Today</span></div>
+        <div class="milestones"><div class="ms" data-d="2026-01-01"><time>1 Jan 2026</time><b>Definitive phase</b><span>Paid CBAM begins. Default markup of 10%.</span></div><div class="ms" data-d="2027-09-30"><time>30 Sep 2027</time><b>First declaration</b><span>Importers report 2026 imports with emissions data.</span></div><div class="ms" data-d="2028-01-01"><time>2028</time><b>Default markup of 30%</b><span>Having no data costs more every year.</span></div><div class="ms" data-d="2030-01-01"><time>2030</time><b>48.5% share</b><span>Almost half of emissions carry a cost.</span></div><div class="ms" data-d="2034-01-01"><time>2034</time><b>100% share</b><span>Free allocation ends, full cost applies.</span></div></div>
       </div>
     </div>
   </section>
   <section id="cara">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Cara kerja</span>
-        <h2>Dari pabrik Anda ke laporan yang siap diverifikasi.</h2>
+        <span class="eyebrow">How it works</span>
+        <h2>From your factory to a report that is ready for verification.</h2>
       </div>
       <div class="steps rv">
-        <div class="step"><h3>Ukur</h3><p>Kami memetakan batas instalasi dan mengumpulkan data bahan bakar, proses, dan bahan baku. Untuk listrik, kami membaca data meter dan memisahkan sumber: PLN, PLTU captive, atau PLTS on-site.</p></div>
-        <div class="step"><h3>Hitung</h3><p>Emisi langsung, emisi listrik, dan emisi bahan baku hulu dihitung per produk sesuai metodologi CBAM, sehingga muncul angka tCO₂e per ton untuk tiap kode CN.</p></div>
-        <div class="step"><h3>Kemas</h3><p>Data, bukti, dan asumsi disusun menjadi satu berkas yang bisa diaudit, termasuk communication template yang diminta importir Anda.</p></div>
-        <div class="step"><h3>Hubungkan</h3><p>Berkas diserahkan ke verifikator terakreditasi pilihan Anda atau importir. Kami mendampingi sampai verifikasi selesai dan memperbarui data tiap tahun.</p></div>
+        <div class="step"><h3>Measure</h3><p>We map the installation boundary and collect data on fuel, processes and raw materials. For electricity, we read meter data and separate the sources: PLN, captive coal power or on-site solar PV.</p></div>
+        <div class="step"><h3>Calculate</h3><p>Direct emissions, electricity emissions and upstream material emissions are calculated per product using the CBAM methodology, giving a tCO₂e per tonne figure for each CN code.</p></div>
+        <div class="step"><h3>Package</h3><p>Data, evidence and assumptions are compiled into one auditable file, including the communication template your importer asks for.</p></div>
+        <div class="step"><h3>Connect</h3><p>The file goes to the accredited verifier chosen by you or your importer. We support you until verification is complete and update the data every year.</p></div>
       </div>
     </div>
   </section>
@@ -630,23 +630,23 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
     <div class="wrap deliv">
       <div>
         <div class="sec-head">
-          <span class="eyebrow">Yang Anda terima</span>
-          <h2>Satu berkas data per instalasi.</h2>
+          <span class="eyebrow">What you receive</span>
+          <h2>One data file per installation.</h2>
         </div>
         <ul class="checklist">
-          <li><code>DIR</code><div><b>Emisi langsung</b><span>Pembakaran bahan bakar, reduktor, dan emisi proses per instalasi.</span></div></li>
-          <li><code>ELEC</code><div><b>Emisi listrik dengan bukti</b><span>Faktor emisi sesuai sumber listrik aktual, didukung data meter. Untuk klaim sambungan langsung, kami siapkan bukti teknisnya.</span></div></li>
-          <li><code>PREC</code><div><b>Bahan baku hulu</b><span>Emisi NPI, ferronikel, klinker, atau alumina dari pemasok Anda, bukan default.</span></div></li>
-          <li><code>TMPL</code><div><b>Communication template</b><span>Format data yang diminta importir UE untuk deklarasi CBAM mereka.</span></div></li>
-          <li><code>GAP</code><div><b>Peta penurunan emisi</b><span>Langkah yang paling menurunkan angka per ton, misalnya ganti sumber listrik atau perbaiki efisiensi.</span></div></li>
+          <li><code>DIR</code><div><b>Direct emissions</b><span>Fuel combustion, reductants and process emissions per installation.</span></div></li>
+          <li><code>ELEC</code><div><b>Electricity emissions with evidence</b><span>Emission factors that match the actual electricity source, backed by meter data. For direct connection claims, we prepare the technical evidence.</span></div></li>
+          <li><code>PREC</code><div><b>Upstream raw materials</b><span>Emissions of NPI, ferronickel, clinker or alumina from your suppliers, not defaults.</span></div></li>
+          <li><code>TMPL</code><div><b>Communication template</b><span>The data format EU importers request for their CBAM declarations.</span></div></li>
+          <li><code>GAP</code><div><b>Emissions reduction map</b><span>The steps that lower your figure per tonne the most, such as changing electricity source or improving efficiency.</span></div></li>
         </ul>
       </div>
       <div class="not">
-        <span class="eyebrow">Penting</span>
-        <h3>Terukur bukan lembaga verifikasi.</h3>
-        <p>Verifikasi CBAM harus dilakukan verifikator yang terakreditasi di UE. Kapasitas mereka terbatas, sementara pemohonnya ribuan. Kunjungan lapangan bisa memakan €5.000–50.000 per fasilitas.</p>
-        <p>Peran kami menyiapkan data yang rapi dan lengkap, supaya verifikasi lebih cepat, lebih murah, dan tidak gagal karena dokumen kurang.</p>
-        <p>Kalau data aktual Anda ternyata lebih tinggi dari default value, misalnya karena PLTU captive, kami katakan terus terang dan tunjukkan opsi penurunannya.</p>
+        <span class="eyebrow">Important</span>
+        <h3>Terukur is not a verification body.</h3>
+        <p>CBAM verification must be done by a verifier accredited in the EU. Their capacity is limited, while applicants number in the thousands. A site visit can cost €5,000–50,000 per facility.</p>
+        <p>Our role is to prepare clean and complete data, so that verification is faster, cheaper and does not fail over missing documents.</p>
+        <p>If your actual data turns out higher than the default value, for example because of captive coal power, we tell you plainly and show you the options to reduce it.</p>
       </div>
     </div>
   </section>
@@ -654,27 +654,27 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
   <section id="siapa" class="calc-band">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Untuk siapa</span>
-        <h2>Tiga pihak yang butuh angka yang sama.</h2>
+        <span class="eyebrow">Who it is for</span>
+        <h2>Three parties that need the same number.</h2>
       </div>
       <div class="aud rv">
         <div>
-          <span class="who">Eksportir Indonesia</span>
-          <h3>Pertahankan pembeli Eropa</h3>
-          <p>Pabrik yang mengekspor barang terkena CBAM, langsung atau lewat trader.</p>
+          <span class="who">Indonesian exporters</span>
+          <h3>Keep your European buyers</h3>
+          <p>Factories that export CBAM goods, directly or through traders.</p>
           <div class="cn"><span>7219</span><span>7220</span><span>7318</span><span>7601</span><span>2523</span><span>3102</span></div>
         </div>
         <div>
-          <span class="who">Importir &amp; trader UE</span>
-          <h3>Bedakan pemasok yang baik</h3>
-          <p>Profil emisi pemasok Indonesia yang datanya terukur, untuk keputusan sourcing dan deklarasi tahunan.</p>
-          <ul><li>Data per instalasi, bukan rata-rata negara</li><li>Format siap deklarasi</li></ul>
+          <span class="who">EU importers &amp; traders</span>
+          <h3>Tell the good suppliers apart</h3>
+          <p>Emissions profiles of Indonesian suppliers with measured data, for sourcing decisions and annual declarations.</p>
+          <ul><li>Data per installation, not a country average</li><li>Ready for declaration</li></ul>
         </div>
         <div>
-          <span class="who">Bank &amp; investor</span>
-          <h3>Ukur risiko karbon portofolio</h3>
-          <p>Eksposur CBAM per fasilitas untuk kredit ke smelter dan pabrik berorientasi ekspor.</p>
-          <ul><li>Skenario 2026–2034</li><li>Dampak ganti sumber listrik</li></ul>
+          <span class="who">Banks &amp; investors</span>
+          <h3>Measure portfolio carbon risk</h3>
+          <p>CBAM exposure per facility for lending to smelters and export-oriented factories.</p>
+          <ul><li>2026–2034 scenarios</li><li>Impact of changing electricity source</li></ul>
         </div>
       </div>
     </div>
@@ -683,33 +683,33 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
   <section id="pilot">
     <div class="wrap pilot">
       <div class="pilot-copy">
-        <span class="eyebrow">Program pilot</span>
-        <h2>Mulai dari satu produk, satu fasilitas.</h2>
-        <p class="lede">Kami membuka pilot terbatas untuk eksportir yang ingin tahu posisi emisinya sebelum deklarasi pertama jatuh tempo 30 September 2027.</p>
+        <span class="eyebrow">Pilot programme</span>
+        <h2>Start with one product at one facility.</h2>
+        <p class="lede">We are opening a limited pilot for exporters who want to know their emissions position before the first declaration is due on 30 September 2027.</p>
         <ul>
-          <li>Asesmen awal: batas instalasi, data yang sudah ada, dan celahnya</li>
-          <li>Perkiraan emisi aktual dibanding default value</li>
-          <li>Rencana kerja menuju berkas siap verifikasi</li>
+          <li>Initial assessment: installation boundary, existing data and gaps</li>
+          <li>Estimate of actual emissions against the default value</li>
+          <li>Work plan towards a verification-ready file</li>
         </ul>
-        <p class="note">Dijalankan oleh praktisi kelistrikan dengan pengalaman lebih dari 10 tahun di utilitas nasional, mencakup metering, faktor emisi grid, dan pelanggan industri.</p>
+        <p class="note">Run by electrical practitioners with more than 10 years of experience at the national utility, covering metering, grid emission factors and industrial customers.</p>
       </div>
       <form id="pf" novalidate>
-        <div class="field"><label for="fName">Nama</label><input id="fName" type="text" autocomplete="name" required></div>
-        <div class="field"><label for="fCo">Perusahaan</label><input id="fCo" type="text" autocomplete="organization" required></div>
+        <div class="field"><label for="fName">Name</label><input id="fName" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="fCo">Company</label><input id="fCo" type="text" autocomplete="organization" required></div>
         <div class="pair">
-          <div class="field"><label for="fCn">Produk / kode CN</label><input id="fCn" type="text" placeholder="mis. 7318 baut"></div>
-          <div class="field"><label for="fVol">Volume ke UE (t/tahun)</label><input id="fVol" type="number" min="0" inputmode="numeric"></div>
+          <div class="field"><label for="fCn">Product / CN code</label><input id="fCn" type="text" placeholder="e.g. 7318 bolts"></div>
+          <div class="field"><label for="fVol">Volume to the EU (t/year)</label><input id="fVol" type="number" min="0" inputmode="numeric"></div>
         </div>
-        <div class="field"><label for="fPow">Sumber listrik utama</label>
-          <select id="fPow"><option>PLN</option><option>PLTU captive</option><option>Campuran PLN + captive</option><option>PLN + PLTS on-site</option><option>Belum tahu</option></select>
+        <div class="field"><label for="fPow">Main electricity source</label>
+          <select id="fPow"><option>PLN</option><option>Captive coal power</option><option>PLN + captive mix</option><option>PLN + on-site solar PV</option><option>Not sure</option></select>
         </div>
-        <p class="alert" id="fErr" hidden>Isi nama dan perusahaan dulu.</p>
-        <button class="btn" type="submit">Buat pesan pengajuan</button>
+        <p class="alert" id="fErr" hidden>Please enter your name and company first.</p>
+        <button class="btn" type="submit">Create application message</button>
         <div class="out" id="fOut" hidden>
-          <label for="fMsg" class="note">Salin pesan ini dan kirim ke:</label>
-          <span class="contact">qastill@gmail.com</span>
+          <label for="fMsg" class="note">Copy this message and send it to:</label>
+          <span class="contact">qashtalani.haramaini@envisor.org</span>
           <textarea id="fMsg" readonly></textarea>
-          <button class="btn ghost" type="button" id="fCopy">Salin pesan</button>
+          <button class="btn ghost" type="button" id="fCopy">Copy message</button>
         </div>
       </form>
     </div>
@@ -717,12 +717,12 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
 
   <section class="calc-band">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow">Pertanyaan</span><h2>Yang sering ditanyakan</h2></div>
-      <details><summary>Kapan CBAM mulai benar-benar berbayar?</summary><p>Fase definitif berjalan sejak 1 Januari 2026. Importir UE menyerahkan deklarasi pertama untuk tahun 2026 paling lambat 30 September 2027. Porsi kewajiban masih kecil di awal lalu naik sampai 100% pada 2034.</p></details>
-      <details><summary>Saya tidak mengekspor langsung ke Eropa. Apakah terkena?</summary><p>Bisa. Kewajiban ada di importir UE, tetapi mereka akan meminta data emisi dari pemasok, termasuk pemasok di Indonesia yang menjual lewat trader. Tanpa data, mereka memakai default value dan biasanya meneruskan biayanya ke harga beli.</p></details>
-      <details><summary>Pabrik kami pakai PLTU captive. Apakah data aktual tetap menguntungkan?</summary><p>Belum tentu. Kalau emisi aktual di atas default value, memakai default bisa lebih murah dalam jangka pendek, meski markup default naik tiap tahun. Kami hitung keduanya dan tunjukkan langkah yang paling menurunkan angka, misalnya PLTS on-site atau pembelian listrik dari PLN.</p></details>
-      <details><summary>Bagaimana dengan kerahasiaan data produksi?</summary><p>Data hanya dibagikan ke verifikator dan importir yang Anda setujui. Communication template berisi angka emisi per produk, bukan resep proses atau data komersial.</p></details>
-      <details><summary>Apa bedanya dengan platform intelijen CBAM global?</summary><p>Platform global mengestimasi emisi fasilitas dari data publik. Untuk Indonesia data publiknya tipis, terutama di kawasan industri dengan pembangkit captive. Kami mengukur langsung di fasilitas, jadi angkanya bisa dipakai untuk deklarasi dan verifikasi.</p></details>
+      <div class="sec-head"><span class="eyebrow">Questions</span><h2>Frequently asked questions</h2></div>
+      <details><summary>When does CBAM actually start to cost money?</summary><p>The definitive phase has run since 1 January 2026. EU importers submit the first declaration, for 2026, by 30 September 2027. The obligation share is small at first, then rises to 100% in 2034.</p></details>
+      <details><summary>I don't export directly to Europe. Am I affected?</summary><p>You may be. The obligation sits with the EU importer, but they will ask suppliers for emissions data, including Indonesian suppliers that sell through traders. Without data, they use the default value and usually pass the cost into the purchase price.</p></details>
+      <details><summary>Our factory uses captive coal power. Is actual data still worth it?</summary><p>Not necessarily. If actual emissions are above the default value, using the default can be cheaper in the short term, although the default markup rises every year. We calculate both and show the steps that lower the figure most, such as on-site solar PV or buying electricity from PLN.</p></details>
+      <details><summary>How do you keep production data confidential?</summary><p>Data is shared only with verifiers and importers you approve. The communication template contains emissions figures per product, not process recipes or commercial data.</p></details>
+      <details><summary>How is this different from global CBAM intelligence platforms?</summary><p>Global platforms estimate facility emissions from public data. For Indonesia that data is thin, especially in industrial estates with captive power plants. We measure directly at the facility, so the figures can be used for declaration and verification.</p></details>
     </div>
   </section>
 </div>
@@ -731,54 +731,54 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
     <div class="wrap">
       <div class="sec-head" style="margin-bottom:24px">
         <span class="eyebrow">Carbon accounting · GHG Protocol</span>
-        <h2>Hitung jejak karbon fasilitas Anda: Scope 1, 2, dan 3.</h2>
-        <p class="lede">Masukkan data aktivitas setahun. Aplikasi menghitung emisi per scope, intensitas per ton produk, dan perkiraan emisi terkandung untuk CBAM. Contoh pabrik baut baja sudah terisi; ganti dengan angka Anda. Data hanya tersimpan di browser ini.</p>
+        <h2>Calculate your facility's carbon footprint: Scope 1, 2 and 3.</h2>
+        <p class="lede">Enter one year of activity data. The app calculates emissions per scope, intensity per tonne of product and estimated embedded emissions for CBAM. An example steel bolt factory is already filled in; replace it with your own figures. Data is stored only in this browser.</p>
       </div>
 
       <div class="panel">
         <div class="app-top">
-          <div class="field"><label for="caName">Nama fasilitas</label><input id="caName" type="text"></div>
-          <div class="field"><label for="caYear">Tahun pelaporan</label><input id="caYear" type="number" min="2020" max="2035"></div>
-          <div class="field"><label for="caProd">Produksi</label><input id="caProd" type="number" min="0" step="100"><span class="hint">ton produk per tahun</span></div>
-          <div class="field"><label for="caDef">Default value CBAM (opsional)</label><input id="caDef" type="number" min="0" step="0.01"><span class="hint">tCO₂e/t, untuk pembanding</span></div>
+          <div class="field"><label for="caName">Facility name</label><input id="caName" type="text"></div>
+          <div class="field"><label for="caYear">Reporting year</label><input id="caYear" type="number" min="2020" max="2035"></div>
+          <div class="field"><label for="caProd">Production</label><input id="caProd" type="number" min="0" step="100"><span class="hint">tonnes of product per year</span></div>
+          <div class="field"><label for="caDef">CBAM default value (optional)</label><input id="caDef" type="number" min="0" step="0.01"><span class="hint">tCO₂e/t, for comparison</span></div>
         </div>
       </div>
 
       <div class="app-grid">
         <div style="display:grid;gap:20px;min-width:0">
           <div class="panel">
-            <div class="panel-h"><h3>Bahan bakar &amp; proses</h3><span class="scope-tag sc1">Scope 1 · langsung</span></div>
-            <div class="rows"><table><thead><tr><th>Sumber</th><th>Jumlah</th><th>Satuan</th><th>Faktor emisi (tCO₂/satuan)</th><th class="r">tCO₂</th><th></th></tr></thead><tbody id="s1Rows"></tbody></table></div>
-            <button type="button" class="add" id="s1Add">+ Tambah sumber</button>
+            <div class="panel-h"><h3>Fuel &amp; process</h3><span class="scope-tag sc1">Scope 1 · direct</span></div>
+            <div class="rows"><table><thead><tr><th>Source</th><th>Amount</th><th>Unit</th><th>Emission factor (tCO₂/unit)</th><th class="r">tCO₂</th><th></th></tr></thead><tbody id="s1Rows"></tbody></table></div>
+            <button type="button" class="add" id="s1Add">+ Add source</button>
           </div>
 
           <div class="panel">
-            <div class="panel-h"><h3>Listrik</h3><span class="scope-tag sc2">Scope 2 · tidak langsung</span></div>
+            <div class="panel-h"><h3>Electricity</h3><span class="scope-tag sc2">Scope 2 · indirect</span></div>
             <div class="pair3">
-              <div class="field"><label for="s2Kwh">Listrik dari grid PLN</label><input id="s2Kwh" type="number" min="0" step="1000"><span class="hint">kWh per tahun</span></div>
-              <div class="field"><label for="s2Ef">Faktor emisi grid</label><input id="s2Ef" type="number" min="0" step="0.01"><span class="hint">tCO₂/MWh · asumsi, ganti dengan angka ESDM terbaru</span></div>
-              <div class="field"><label for="s2Rec">REC / listrik hijau dibeli</label><input id="s2Rec" type="number" min="0" step="10"><span class="hint">MWh · untuk market-based</span></div>
+              <div class="field"><label for="s2Kwh">Electricity from the PLN grid</label><input id="s2Kwh" type="number" min="0" step="1000"><span class="hint">kWh per year</span></div>
+              <div class="field"><label for="s2Ef">Grid emission factor</label><input id="s2Ef" type="number" min="0" step="0.01"><span class="hint">tCO₂/MWh · assumption, replace with the latest figure from the energy ministry (ESDM)</span></div>
+              <div class="field"><label for="s2Rec">REC / green electricity purchased</label><input id="s2Rec" type="number" min="0" step="10"><span class="hint">MWh · for market-based</span></div>
             </div>
             <div class="pair3">
-              <div class="field"><label for="s2Cap">Listrik PLTU captive</label><input id="s2Cap" type="number" min="0" step="1000"><span class="hint">kWh dibeli dari pembangkit kawasan</span></div>
-              <div class="field"><label for="s2CapEf">Faktor emisi captive</label><input id="s2CapEf" type="number" min="0" step="0.01"><span class="hint">tCO₂/MWh</span></div>
-              <div class="field"><label for="s2Pv">PLTS on-site (dipakai sendiri)</label><input id="s2Pv" type="number" min="0" step="1000"><span class="hint">kWh · emisi nol</span></div>
+              <div class="field"><label for="s2Cap">Captive coal electricity</label><input id="s2Cap" type="number" min="0" step="1000"><span class="hint">kWh bought from the estate's power plant</span></div>
+              <div class="field"><label for="s2CapEf">Captive emission factor</label><input id="s2CapEf" type="number" min="0" step="0.01"><span class="hint">tCO₂/MWh</span></div>
+              <div class="field"><label for="s2Pv">On-site solar PV (own use)</label><input id="s2Pv" type="number" min="0" step="1000"><span class="hint">kWh · zero emissions</span></div>
             </div>
           </div>
 
           <div class="panel">
-            <div class="panel-h"><h3>Rantai pasok</h3><span class="scope-tag sc3">Scope 3 · pilihan</span></div>
-            <p class="note">Bahan baku yang dicentang "precursor" ikut dihitung dalam emisi terkandung CBAM.</p>
-            <div class="rows"><table><thead><tr><th>Bahan baku dibeli</th><th>Jumlah (t)</th><th>EF (tCO₂e/t)</th><th>Precursor</th><th class="r">tCO₂e</th><th></th></tr></thead><tbody id="s3Rows"></tbody></table></div>
-            <button type="button" class="add" id="s3Add">+ Tambah bahan baku</button>
-            <div class="rows"><table><thead><tr><th>Transportasi</th><th>Muatan (t)</th><th>Jarak (km)</th><th>EF (kgCO₂e/t·km)</th><th class="r">tCO₂e</th><th></th></tr></thead><tbody id="s3tRows"></tbody></table></div>
-            <button type="button" class="add" id="s3tAdd">+ Tambah rute</button>
+            <div class="panel-h"><h3>Supply chain</h3><span class="scope-tag sc3">Scope 3 · selected</span></div>
+            <p class="note">Raw materials ticked as "precursor" are included in CBAM embedded emissions.</p>
+            <div class="rows"><table><thead><tr><th>Purchased raw material</th><th>Amount (t)</th><th>EF (tCO₂e/t)</th><th>Precursor</th><th class="r">tCO₂e</th><th></th></tr></thead><tbody id="s3Rows"></tbody></table></div>
+            <button type="button" class="add" id="s3Add">+ Add raw material</button>
+            <div class="rows"><table><thead><tr><th>Transport</th><th>Load (t)</th><th>Distance (km)</th><th>EF (kgCO₂e/t·km)</th><th class="r">tCO₂e</th><th></th></tr></thead><tbody id="s3tRows"></tbody></table></div>
+            <button type="button" class="add" id="s3tAdd">+ Add route</button>
           </div>
         </div>
 
         <aside class="sticky-res">
           <div class="panel">
-            <div class="total"><span class="note">Total emisi (location-based)</span><span class="big num" id="caTot">–</span><span class="note">tCO₂e per tahun</span></div>
+            <div class="total"><span class="note">Total emissions (location-based)</span><span class="big num" id="caTot">–</span><span class="note">tCO₂e per year</span></div>
             <div class="sbar">
               <div class="sbar-row"><span>Scope 1</span><div class="sbar-track"><div class="sbar-fill sc1" id="b1"></div></div><span class="val num" id="v1"></span></div>
               <div class="sbar-row"><span>Scope 2</span><div class="sbar-track"><div class="sbar-fill sc2" id="b2"></div></div><span class="val num" id="v2"></span></div>
@@ -786,18 +786,18 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
             </div>
             <div class="mini-kpis">
               <div><span class="k">Scope 2 market-based</span><span class="v num" id="caMkt">–</span></div>
-              <div><span class="k">Intensitas S1+S2</span><span class="v num" id="caInt">–</span></div>
-              <div><span class="k">Emisi terkandung CBAM*</span><span class="v num" id="caEmb">–</span></div>
+              <div><span class="k">Intensity S1+S2</span><span class="v num" id="caInt">–</span></div>
+              <div><span class="k">CBAM embedded emissions*</span><span class="v num" id="caEmb">–</span></div>
               <div><span class="k">vs default value</span><span class="v num" id="caVs">–</span></div>
             </div>
-            <p class="note">* Perkiraan: (Scope 1 + Scope 2 location-based + precursor) ÷ produksi, dengan asumsi seluruh fasilitas memproduksi satu jenis barang CBAM.</p>
+            <p class="note">* Estimate: (Scope 1 + location-based Scope 2 + precursors) ÷ production, assuming the whole facility makes one type of CBAM good.</p>
           </div>
           <div class="panel">
-            <h3 style="font-size:1rem">Sumber emisi terbesar</h3>
+            <h3 style="font-size:1rem">Largest emission sources</h3>
             <ol class="toplist" id="caTop"></ol>
           </div>
           <div class="panel">
-            <div class="panel-h"><h3 style="font-size:1rem">Ringkasan</h3><div style="display:flex;gap:8px"><button type="button" class="toggle-btn" id="caCopy">Salin CSV</button><button type="button" class="toggle-btn" id="caReset">Isi contoh</button><button type="button" class="toggle-btn" id="caClear">Kosongkan</button></div></div>
+            <div class="panel-h"><h3 style="font-size:1rem">Summary</h3><div style="display:flex;gap:8px"><button type="button" class="toggle-btn" id="caCopy">Copy CSV</button><button type="button" class="toggle-btn" id="caReset">Load example</button><button type="button" class="toggle-btn" id="caClear">Clear</button></div></div>
             <textarea id="caCsv" readonly style="min-height:120px"></textarea>
           </div>
         </aside>
@@ -808,17 +808,17 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
   <section class="calc-band" id="ca-method">
     <div class="wrap deliv">
       <div class="method">
-        <span class="eyebrow">Metodologi</span>
-        <h2 style="color:var(--ink)">Cara aplikasi ini menghitung</h2>
-        <p><code>Emisi = data aktivitas × faktor emisi</code>, mengikuti GHG Protocol Corporate Standard. Faktor bahan bakar memakai default IPCC 2006 (CO₂ saja, tanpa CH₄ dan N₂O).</p>
-        <p><b>Scope 1</b> mencakup pembakaran bahan bakar di fasilitas dan emisi proses seperti kalsinasi batu kapur (0,44 tCO₂/t CaCO₃).</p>
-        <p><b>Scope 2 location-based</b> memakai faktor emisi grid rata-rata. <b>Market-based</b> mengurangi MWh yang ditutup REC, lalu sisanya dikalikan faktor grid sebagai pendekatan residual mix. Listrik PLTU captive yang dibeli dari pihak lain dihitung di Scope 2 dengan faktor emisi pembangkitnya.</p>
-        <p><b>Scope 3</b> di sini hanya bahan baku dibeli (kategori 1) dan transportasi hulu (kategori 4).</p>
+        <span class="eyebrow">Methodology</span>
+        <h2 style="color:var(--ink)">How this app calculates</h2>
+        <p><code>Emissions = activity data × emission factor</code>, following the GHG Protocol Corporate Standard. Fuel factors use IPCC 2006 defaults (CO₂ only, without CH₄ and N₂O).</p>
+        <p><b>Scope 1</b> covers fuel combustion at the facility and process emissions such as limestone calcination (0.44 tCO₂/t CaCO₃).</p>
+        <p><b>Scope 2 location-based</b> uses the average grid emission factor. <b>Market-based</b> subtracts the MWh covered by RECs, then multiplies the rest by the grid factor as an approximation of the residual mix. Captive coal electricity bought from another party is counted in Scope 2 using that plant's emission factor.</p>
+        <p><b>Scope 3</b> here covers only purchased raw materials (category 1) and upstream transport (category 4).</p>
       </div>
       <div class="not">
-        <span class="eyebrow">Faktor emisi bawaan</span>
-        <div class="tbl"><table style="min-width:0"><thead><tr><th>Sumber</th><th class="r">tCO₂/satuan</th></tr></thead><tbody id="efTable"></tbody></table></div>
-        <p class="note">Faktor grid, captive, bahan baku, dan transportasi di contoh adalah asumsi yang bisa diedit. Untuk pelaporan resmi dan CBAM, gunakan faktor emisi spesifik fasilitas dan minta verifikasi pihak ketiga.</p>
+        <span class="eyebrow">Built-in emission factors</span>
+        <div class="tbl"><table style="min-width:0"><thead><tr><th>Source</th><th class="r">tCO₂/unit</th></tr></thead><tbody id="efTable"></tbody></table></div>
+        <p class="note">The grid, captive, raw material and transport factors in the example are assumptions you can edit. For official reporting and CBAM, use facility-specific emission factors and request third-party verification.</p>
       </div>
     </div>
   </section>
@@ -857,7 +857,7 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
           <button type="button" class="toggle-btn" id="flowBBtn" aria-pressed="false">Show with actual data</button>
         </div>
         <div class="flow-svg">
-        <svg id="flowB" viewBox="0 0 1000 250" role="img" aria-label="One number sets the cost at the EU border.">
+        <svg id="flowB" viewBox="-55 0 1110 250" role="img" aria-label="One number sets the cost at the EU border.">
           <!-- sea -->
           <path d="M210 205 H780" class="s-line" stroke-width="2" stroke-dasharray="8 8" fill="none"/>
           <!-- factory -->
@@ -871,9 +871,9 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
           <text x="110" y="228" text-anchor="middle" font-size="11" class="f-muted">PLANT · INDONESIA</text>
           <!-- inputs into factory -->
           <path d="M8 175 H38" class="s-muted" stroke-width="2" stroke-dasharray="4 4" fill="none" style="stroke-dashoffset:0"/>
-          <text x="6" y="168" font-size="10" class="f-muted">Precursors</text>
+          <text x="34" text-anchor="end" y="168" font-size="10" class="f-muted">Precursors</text>
           <path d="M8 112 C20 112 26 120 38 120" class="s-muted dash-move" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
-          <text x="6" y="104" font-size="10" class="f-muted">Electricity ⚡</text>
+          <text x="34" text-anchor="end" y="104" font-size="10" class="f-muted">Electricity ⚡</text>
           <!-- connector to label -->
           <path d="M185 95 C220 70 230 70 250 70" class="s-ink dash-move" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
           <!-- data label -->
@@ -881,8 +881,8 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
             <rect x="250" y="30" width="200" height="86" class="f-surf s-ink" stroke-width="1.5"/>
             <line x1="250" y1="52" x2="450" y2="52" class="s-ink" stroke-width="1"/>
             <text x="262" y="46" font-size="10" class="f-ink" letter-spacing="1">EMBEDDED EMISSIONS</text>
-            <g class="st-def"><text x="262" y="98" font-size="34" class="f-warn f-big">8,69</text><text x="350" y="98" font-size="11" class="f-muted">tCO₂e/t</text><text x="350" y="80" font-size="10" class="f-warn">DEFAULT</text></g>
-            <g class="st-act"><text x="262" y="98" font-size="34" class="f-acc f-big">6,00</text><text x="350" y="98" font-size="11" class="f-muted">tCO₂e/t</text><text x="350" y="80" font-size="10" class="f-acc">ACTUAL ✓</text></g>
+            <g class="st-def"><text x="262" y="98" style="font-size:34px" class="f-warn f-big">8.69</text><text x="350" y="98" font-size="11" class="f-muted">tCO₂e/t</text><text x="350" y="80" font-size="10" class="f-warn">DEFAULT</text></g>
+            <g class="st-act"><text x="262" y="98" style="font-size:34px" class="f-acc f-big">6.00</text><text x="350" y="98" font-size="11" class="f-muted">tCO₂e/t</text><text x="350" y="80" font-size="10" class="f-acc">ACTUAL ✓</text></g>
           </g>
           <!-- ship -->
           <g class="ship">
@@ -897,11 +897,11 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
           <!-- gate -->
           <rect x="790" y="95" width="14" height="115" class="f-ink"/><rect x="866" y="95" width="14" height="115" class="f-ink"/>
           <rect x="780" y="78" width="110" height="22" class="f-acc gate-pulse"/>
-          <text x="835" y="93" text-anchor="middle" font-size="10" fill="#fff" letter-spacing="1">CBAM · EU BORDER</text>
+          <text x="835" y="93" text-anchor="middle" font-size="10" fill="#fff">CBAM · EU BORDER</text>
           <!-- cost -->
-          <g class="st-def"><text x="990" y="160" text-anchor="end" font-size="44" class="f-warn f-big">€652</text></g>
-          <g class="st-act"><text x="990" y="160" text-anchor="end" font-size="44" class="f-acc f-big">€450</text></g>
-          <text x="990" y="182" text-anchor="end" font-size="10" class="f-muted">cost per tonne, 2034</text>
+          <g class="st-def"><text x="1045" y="160" text-anchor="end" style="font-size:44px" class="f-warn f-big">€652</text></g>
+          <g class="st-act"><text x="1045" y="160" text-anchor="end" style="font-size:44px" class="f-acc f-big">€450</text></g>
+          <text x="1045" y="182" text-anchor="end" font-size="10" class="f-muted">cost per tonne, 2034</text>
           <!-- state caption -->
           <g class="st-def"><text x="500" y="20" text-anchor="middle" font-size="12" class="f-warn">● No supplier data: default value</text></g>
           <g class="st-act"><text x="500" y="20" text-anchor="middle" font-size="12" class="f-acc">● With measured supplier data</text></g>
@@ -1019,7 +1019,7 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
         <button class="btn" type="submit">Create request message</button>
         <div class="out" id="bOut" hidden>
           <label for="bMsg" class="note">Copy this message and send it to:</label>
-          <span class="contact">qastill@gmail.com</span>
+          <span class="contact">qashtalani.haramaini@envisor.org</span>
           <textarea id="bMsg" readonly></textarea>
           <button class="btn ghost" type="button" id="bCopy">Copy message</button>
         </div>
@@ -1041,11 +1041,11 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
 
 <footer>
   <div class="wrap">
-    <p>Terukur adalah bagian dari layanan Konsultasi Carbon <a href="industries.html">Envisor Industries</a>, saat ini dalam tahap awal. Angka di halaman ini ilustrasi dan bukan nasihat hukum atau pajak.</p>
+    <p>Terukur is part of the Carbon Consulting service of <a href="industries.html">Envisor Industries</a>, currently at an early stage. Figures on this page are illustrative and are not legal or tax advice.</p>
     <ol>
-      <li>Default value stainless Indonesia 8,69 tCO₂e/t, kapasitas verifikator, dan biaya verifikasi: <a href="https://news.metal.com/en/newscontent/104031152-smm-analysis-cbam-costs-are-taking-effect-verification-capacity-lags-what-stainless-steel-exporters-need-to-know" target="_blank" rel="noopener">SMM Analysis</a></li>
-      <li>Eksposur CBAM Indonesia: <a href="https://cbamguide.com/countries/indonesia/" target="_blank" rel="noopener">CBAM Guide – Indonesia</a></li>
-      <li>Status pajak karbon: <a href="https://news.ddtc.co.id/komunitas/kolaborasi/1823223/ketika-penerapan-pajak-karbon-masih-tertunda" target="_blank" rel="noopener">DDTCNews</a></li>
+      <li>Indonesian stainless default value of 8.69 tCO₂e/t, verifier capacity and verification cost: <a href="https://news.metal.com/en/newscontent/104031152-smm-analysis-cbam-costs-are-taking-effect-verification-capacity-lags-what-stainless-steel-exporters-need-to-know" target="_blank" rel="noopener">SMM Analysis</a></li>
+      <li>Indonesia's CBAM exposure: <a href="https://cbamguide.com/countries/indonesia/" target="_blank" rel="noopener">CBAM Guide – Indonesia</a></li>
+      <li>Carbon tax status: <a href="https://news.ddtc.co.id/komunitas/kolaborasi/1823223/ketika-penerapan-pajak-karbon-masih-tertunda" target="_blank" rel="noopener">DDTCNews</a></li>
     </ol>
   </div>
 </footer>
@@ -1055,11 +1055,11 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
   const PHASE={2026:.025,2027:.05,2028:.10,2029:.225,2030:.485,2031:.61,2032:.735,2033:.86,2034:1};
   const YEARS=Object.keys(PHASE).map(Number);
   const PRESET={
-    ss:{def:8.69,hint:"tCO₂e/t · sumber: SMM"},
-    fast:{def:null,hint:"isi dari tabel default UE"},
-    al:{def:null,hint:"isi dari tabel default UE"},
-    cem:{def:null,hint:"isi dari tabel default UE"},
-    fert:{def:null,hint:"isi dari tabel default UE"}
+    ss:{def:8.69,hint:"tCO₂e/t · source: SMM"},
+    fast:{def:null,hint:"enter from the EU default table"},
+    al:{def:null,hint:"enter from the EU default table"},
+    cem:{def:null,hint:"enter from the EU default table"},
+    fert:{def:null,hint:"enter from the EU default table"}
   };
   const $=id=>document.getElementById(id);
   const RM0=matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1073,12 +1073,12 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
   }
 
   const yr=$("yr");
-  YEARS.forEach(y=>{const o=document.createElement("option");o.value=y;o.textContent=y+" · "+(PHASE[y]*100).toLocaleString("id-ID")+"%";yr.appendChild(o)});
+  YEARS.forEach(y=>{const o=document.createElement("option");o.value=y;o.textContent=y+" · "+(PHASE[y]*100).toLocaleString("en-GB")+"%";yr.appendChild(o)});
   yr.value=2030;
 
-  const eur=v=>"€"+Math.round(v).toLocaleString("id-ID");
-  const big=v=>Math.abs(v)>=1e6?"€"+(v/1e6).toLocaleString("id-ID",{maximumFractionDigits:2})+" jt":eur(v);
-  const rp=v=>{const a=Math.abs(v);return (v<0?"−":"")+"Rp"+(a>=1e12?(a/1e12).toLocaleString("id-ID",{maximumFractionDigits:2})+" T":a>=1e9?(a/1e9).toLocaleString("id-ID",{maximumFractionDigits:1})+" M":(a/1e6).toLocaleString("id-ID",{maximumFractionDigits:0})+" jt")};
+  const eur=v=>"€"+Math.round(v).toLocaleString("en-GB");
+  const big=v=>Math.abs(v)>=1e6?"€"+(v/1e6).toLocaleString("en-GB",{maximumFractionDigits:2})+"m":eur(v);
+  const rp=v=>{const a=Math.abs(v);return (v<0?"−":"")+"Rp"+(a>=1e12?(a/1e12).toLocaleString("en-GB",{maximumFractionDigits:2})+" tn":a>=1e9?(a/1e9).toLocaleString("en-GB",{maximumFractionDigits:1})+" bn":(a/1e6).toLocaleString("en-GB",{maximumFractionDigits:0})+" m")};
   const num=id=>{const v=parseFloat($(id).value);return isFinite(v)?v:NaN};
 
   function applyPreset(){
@@ -1098,15 +1098,15 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
     const cd=per(d)*v, ca=per(a)*v, s=cd-ca;
     tween("kDef",cd,big); $("kDefT").textContent=eur(per(d))+"/t · "+y;
     tween("kAct",ca,big); $("kActT").textContent=eur(per(a))+"/t · "+y;
-    tween("kSave",s,x=>(x<0?"−":"")+big(Math.abs(x))); $("kSaveR").textContent=rp(s*fx)+(s<0?" · data aktual lebih mahal":"");
+    tween("kSave",s,x=>(x<0?"−":"")+big(Math.abs(x))); $("kSaveR").textContent=rp(s*fx)+(s<0?" · actual data costs more":"");
     const series=YEARS.map(yy=>({y:yy,d:d*spread*PHASE[yy]*v,a:a*spread*PHASE[yy]*v}));
     const cum=series.reduce((t,r)=>t+r.d-r.a,0);
-    $("cum").textContent="Selisih kumulatif 2026–2034: "+(cum<0?"−":"")+big(Math.abs(cum))+" ("+rp(cum*fx)+")";
+    $("cum").textContent="Cumulative difference 2026–2034: "+(cum<0?"−":"")+big(Math.abs(cum))+" ("+rp(cum*fx)+")";
     drawChart(series);
   }
 
   function niceMax(m){if(m<=0)return 1;const p=Math.pow(10,Math.floor(Math.log10(m)));const n=m/p;return (n<=1?1:n<=2?2:n<=2.5?2.5:n<=5?5:10)*p}
-  function fmtAxis(v){return v>=1e6?(v/1e6).toLocaleString("id-ID",{maximumFractionDigits:1})+" jt":v>=1e3?(v/1e3).toLocaleString("id-ID",{maximumFractionDigits:0})+" rb":v.toLocaleString("id-ID")}
+  function fmtAxis(v){return v>=1e6?(v/1e6).toLocaleString("en-GB",{maximumFractionDigits:1})+"m":v>=1e3?(v/1e3).toLocaleString("en-GB",{maximumFractionDigits:0})+"k":v.toLocaleString("en-GB")}
 
   let animNext=true;
   function drawChart(series){
@@ -1115,7 +1115,7 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
     svg.innerHTML="";
     const W=640,H=260,L=64,R=12,T=14,B=30,iw=W-L-R,ih=H-T-B;
     const el=(t,at,txt)=>{const e=document.createElementNS(NS,t);for(const k in at)e.setAttribute(k,at[k]);if(txt!=null)e.textContent=txt;svg.appendChild(e);return e};
-    if(!series){el("text",{x:W/2,y:H/2,"text-anchor":"middle",fill:"var(--muted)"},"Lengkapi default value untuk melihat grafik");return}
+    if(!series){el("text",{x:W/2,y:H/2,"text-anchor":"middle",fill:"var(--muted)"},"Enter the default value to see the chart");return}
     const max=niceMax(Math.max(...series.map(r=>Math.max(r.d,r.a))));
     for(let i=0;i<=4;i++){
       const v=max*i/4,yy=T+ih-ih*i/4;
@@ -1127,14 +1127,14 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
       const cx=L+gw*i+gw/2;
       const hd=ih*r.d/max,ha=ih*r.a/max;
       el("rect",{x:cx-bw-1,y:T+ih-hd,width:bw,height:Math.max(0,hd),fill:"var(--warn)",rx:2,class:anim?"bar-g":"",style:"animation-delay:"+(i*40)+"ms"}).appendChild(Object.assign(document.createElementNS(NS,"title"),{textContent:r.y+" default: "+eur(r.d)}));
-      el("rect",{x:cx+1,y:T+ih-ha,width:bw,height:Math.max(0,ha),fill:"var(--accent)",rx:2,class:anim?"bar-g":"",style:"animation-delay:"+(i*40+20)+"ms"}).appendChild(Object.assign(document.createElementNS(NS,"title"),{textContent:r.y+" aktual: "+eur(r.a)}));
+      el("rect",{x:cx+1,y:T+ih-ha,width:bw,height:Math.max(0,ha),fill:"var(--accent)",rx:2,class:anim?"bar-g":"",style:"animation-delay:"+(i*40+20)+"ms"}).appendChild(Object.assign(document.createElementNS(NS,"title"),{textContent:r.y+" actual: "+eur(r.a)}));
       el("text",{x:cx,y:H-10,"text-anchor":"middle",fill:+yr.value===r.y?"var(--ink)":"var(--muted)","font-weight":+yr.value===r.y?"600":"400"},r.y);
     });
   }
 
   // phase-in timeline
   const tl=$("tl");
-  YEARS.forEach(y=>{const d=document.createElement("div");d.innerHTML='<div class="bar"><div class="fill" style="height:'+(PHASE[y]*100)+'%"></div></div><span class="num">'+(PHASE[y]*100).toLocaleString("id-ID")+'%</span><span class="y">'+y+'</span>';tl.appendChild(d)});
+  YEARS.forEach(y=>{const d=document.createElement("div");d.innerHTML='<div class="bar"><div class="fill" style="height:'+(PHASE[y]*100)+'%"></div></div><span class="num">'+(PHASE[y]*100).toLocaleString("en-GB")+'%</span><span class="y">'+y+'</span>';tl.appendChild(d)});
 
   ["def","act","vol","ets","loc","fx"].forEach(id=>$(id).addEventListener("input",calc));
   yr.addEventListener("change",()=>{animNext=true;calc()});
@@ -1147,14 +1147,14 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
     const n=$("fName").value.trim(),c=$("fCo").value.trim();
     $("fErr").hidden=!!(n&&c);
     if(!n||!c)return;
-    const msg="Halo Terukur,\n\nSaya ingin mengajukan pilot data emisi CBAM.\n\nNama: "+n+"\nPerusahaan: "+c+"\nProduk/kode CN: "+($("fCn").value.trim()||"-")+"\nVolume ke UE: "+($("fVol").value||"-")+" t/tahun\nSumber listrik utama: "+$("fPow").value+"\n\nMohon info langkah selanjutnya.\n\nTerima kasih.";
+    const msg="Hello Terukur,\n\nI would like to apply for the CBAM emissions data pilot.\n\nName: "+n+"\nCompany: "+c+"\nProduct/CN code: "+($("fCn").value.trim()||"-")+"\nVolume to the EU: "+($("fVol").value||"-")+" t/year\nMain electricity source: "+$("fPow").value+"\n\nPlease let me know the next steps.\n\nThank you.";
     $("fMsg").value=msg;$("fOut").hidden=false;
   });
   $("fCopy").addEventListener("click",()=>{
     const t=$("fMsg"),b=$("fCopy");
-    const done=()=>{b.textContent="Tersalin";setTimeout(()=>b.textContent="Salin pesan",1600)};
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.value).then(done,()=>{t.select();b.textContent="Tekan Ctrl/Cmd+C"})}
-    else{t.select();b.textContent="Tekan Ctrl/Cmd+C"}
+    const done=()=>{b.textContent="Copied";setTimeout(()=>b.textContent="Copy message",1600)};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.value).then(done,()=>{t.select();b.textContent="Press Ctrl/Cmd+C"})}
+    else{t.select();b.textContent="Press Ctrl/Cmd+C"}
   });
 
   // ---------- buyer side ----------
@@ -1235,13 +1235,13 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
     const ef=+document.querySelector('input[name="el"]:checked').value;
     const pr=+document.querySelector('input[name="pr"]:checked').value;
     const e=ELMWH*ef,tot=pr+DIR+e;
-    const w=(v,id)=>{const el=$(id);el.style.width=(v/MAXS*100)+"%";el.textContent=v>=.9?v.toLocaleString("id-ID",{maximumFractionDigits:2}):""};
+    const w=(v,id)=>{const el=$(id);el.style.width=(v/MAXS*100)+"%";el.textContent=v>=.9?v.toLocaleString("en-GB",{maximumFractionDigits:2}):""};
     w(pr,"aP");w(DIR,"aD");w(e,"aE");
-    tween("aTot",tot,x=>x.toLocaleString("id-ID",{minimumFractionDigits:2,maximumFractionDigits:2}));
+    tween("aTot",tot,x=>x.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2}));
     const v=$("aVer"),diff=DEF-tot;
     v.className="verdict "+(diff>=0?"good":"bad");
-    v.textContent=diff>=0?"Lebih rendah "+diff.toLocaleString("id-ID",{maximumFractionDigits:2})+" tCO₂e/t dari default. Data aktual menguntungkan, dan setiap ton yang dibuktikan mengurangi biaya CBAM."
-      :"Lebih tinggi "+(-diff).toLocaleString("id-ID",{maximumFractionDigits:2})+" tCO₂e/t dari default. Data aktual belum menguntungkan; mulai dari mengganti sumber listrik atau bahan baku.";
+    v.textContent=diff>=0?diff.toLocaleString("en-GB",{maximumFractionDigits:2})+" tCO₂e/t below the default. Actual data works in your favour, and every tonne you can prove lowers your CBAM cost."
+      :(-diff).toLocaleString("en-GB",{maximumFractionDigits:2})+" tCO₂e/t above the default. Actual data does not help yet; start by changing the electricity source or raw material.";
   }
   document.querySelectorAll('input[name="el"],input[name="pr"]').forEach(r=>r.addEventListener("change",anat));
   anat();
@@ -1283,49 +1283,52 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
 
   // ---------- carbon accounting app ----------
   const FUELS={
-    diesel:{n:"Solar / diesel",u:"liter",ef:0.00268},
-    gasoline:{n:"Bensin",u:"liter",ef:0.00227},
-    coal:{n:"Batubara sub-bituminous",u:"ton",ef:1.82},
-    ng:{n:"Gas alam",u:"MMBTU",ef:0.0592},
+    diesel:{n:"Diesel",u:"litre",ef:0.00268},
+    gasoline:{n:"Petrol",u:"litre",ef:0.00227},
+    coal:{n:"Sub-bituminous coal",u:"tonne",ef:1.82},
+    ng:{n:"Natural gas",u:"MMBTU",ef:0.0592},
     lpg:{n:"LPG",u:"kg",ef:0.00298},
-    lime:{n:"Kalsinasi batu kapur (CaCO₃)",u:"ton",ef:0.44},
-    custom:{n:"Lainnya (isi faktor emisi)",u:"unit",ef:0}
+    lime:{n:"Limestone calcination (CaCO₃)",u:"tonne",ef:0.44},
+    custom:{n:"Other (enter emission factor)",u:"unit",ef:0}
   };
-  const SAMPLE={name:"Contoh: pabrik baut baja, Jawa Barat",year:2026,prod:12000,def:"",
+  const SAMPLE={name:"Example: steel bolt factory, West Java",year:2026,prod:12000,def:"",
     s1:[{f:"diesel",q:180000,ef:0.00268},{f:"ng",q:60000,ef:0.0592},{f:"lpg",q:20000,ef:0.00298}],
     kwh:18000000,gef:0.80,rec:0,cap:0,capef:1.05,pv:1200000,
-    s3:[{n:"Wire rod baja",q:12600,ef:2.0,p:true},{n:"Pelumas & bahan kimia",q:150,ef:1.5,p:false}],
-    s3t:[{n:"Truk: pemasok → pabrik",t:12600,km:150,ef:0.107},{n:"Kapal: Tanjung Priok → Rotterdam",t:9000,km:16000,ef:0.016}]};
+    s3:[{n:"Steel wire rod",q:12600,ef:2.0,p:true},{n:"Lubricants & chemicals",q:150,ef:1.5,p:false}],
+    s3t:[{n:"Truck: supplier → factory",t:12600,km:150,ef:0.107},{n:"Ship: Tanjung Priok → Rotterdam",t:9000,km:16000,ef:0.016}]};
   const EMPTY={name:"",year:2026,prod:0,def:"",s1:[{f:"diesel",q:0,ef:0.00268}],kwh:0,gef:0.80,rec:0,cap:0,capef:1.05,pv:0,s3:[],s3t:[]};
   let CA;
   try{CA=JSON.parse(localStorage.getItem("terukur-ca"))}catch(e){}
+  // Browsers that saved the old Indonesian example get its English labels; typed names stay.
+  if(CA){const EN={"Contoh: pabrik baut baja, Jawa Barat":SAMPLE.name,"Wire rod baja":SAMPLE.s3[0].n,"Pelumas & bahan kimia":SAMPLE.s3[1].n,"Truk: pemasok → pabrik":SAMPLE.s3t[0].n,"Kapal: Tanjung Priok → Rotterdam":SAMPLE.s3t[1].n};
+    CA.name=EN[CA.name]||CA.name;(CA.s3||[]).concat(CA.s3t||[]).forEach(r=>{r.n=EN[r.n]||r.n})}
   if(!CA||!CA.s1)CA=JSON.parse(JSON.stringify(SAMPLE));
   const save=()=>{try{localStorage.setItem("terukur-ca",JSON.stringify(CA))}catch(e){}};
-  const f1=v=>v.toLocaleString("id-ID",{maximumFractionDigits:1});
-  const f0=v=>Math.round(v).toLocaleString("id-ID");
+  const f1=v=>v.toLocaleString("en-GB",{maximumFractionDigits:1});
+  const f0=v=>Math.round(v).toLocaleString("en-GB");
   const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
   // EF reference table
-  $("efTable").innerHTML=Object.values(FUELS).filter(x=>x.ef).map(x=>"<tr><td>"+x.n+" <span class='note'>per "+x.u+"</span></td><td class='r num'>"+x.ef.toLocaleString("id-ID",{maximumFractionDigits:5})+"</td></tr>").join("");
+  $("efTable").innerHTML=Object.values(FUELS).filter(x=>x.ef).map(x=>"<tr><td>"+x.n+" <span class='note'>per "+x.u+"</span></td><td class='r num'>"+x.ef.toLocaleString("en-GB",{maximumFractionDigits:5})+"</td></tr>").join("");
 
   function renderRows(){
     $("s1Rows").innerHTML=CA.s1.map((r,i)=>{
       const opts=Object.entries(FUELS).map(([k,x])=>"<option value='"+k+"'"+(k===r.f?" selected":"")+">"+x.n+"</option>").join("");
-      return "<tr><td><select data-g='s1' data-i='"+i+"' data-k='f' aria-label='Sumber'>"+opts+"</select></td>"+
-        "<td><input class='w' type='number' min='0' data-g='s1' data-i='"+i+"' data-k='q' value='"+r.q+"' aria-label='Jumlah'></td>"+
+      return "<tr><td><select data-g='s1' data-i='"+i+"' data-k='f' aria-label='Source'>"+opts+"</select></td>"+
+        "<td><input class='w' type='number' min='0' data-g='s1' data-i='"+i+"' data-k='q' value='"+r.q+"' aria-label='Amount'></td>"+
         "<td class='note'>"+FUELS[r.f].u+"</td>"+
-        "<td><input class='w' type='number' min='0' step='0.00001' data-g='s1' data-i='"+i+"' data-k='ef' value='"+r.ef+"' aria-label='Faktor emisi'></td>"+
-        "<td class='res' id='s1r"+i+"'></td><td><button type='button' class='xbtn' data-del='s1' data-i='"+i+"' aria-label='Hapus'>×</button></td></tr>"}).join("");
-    $("s3Rows").innerHTML=CA.s3.map((r,i)=>"<tr><td><input type='text' data-g='s3' data-i='"+i+"' data-k='n' value='"+esc(r.n)+"' aria-label='Bahan'></td>"+
-        "<td><input class='w' type='number' min='0' data-g='s3' data-i='"+i+"' data-k='q' value='"+r.q+"' aria-label='Jumlah'></td>"+
+        "<td><input class='w' type='number' min='0' step='0.00001' data-g='s1' data-i='"+i+"' data-k='ef' value='"+r.ef+"' aria-label='Emission factor'></td>"+
+        "<td class='res' id='s1r"+i+"'></td><td><button type='button' class='xbtn' data-del='s1' data-i='"+i+"' aria-label='Remove'>×</button></td></tr>"}).join("");
+    $("s3Rows").innerHTML=CA.s3.map((r,i)=>"<tr><td><input type='text' data-g='s3' data-i='"+i+"' data-k='n' value='"+esc(r.n)+"' aria-label='Material'></td>"+
+        "<td><input class='w' type='number' min='0' data-g='s3' data-i='"+i+"' data-k='q' value='"+r.q+"' aria-label='Amount'></td>"+
         "<td><input class='w' type='number' min='0' step='0.01' data-g='s3' data-i='"+i+"' data-k='ef' value='"+r.ef+"' aria-label='EF'></td>"+
-        "<td><label class='chk'><input type='checkbox' data-g='s3' data-i='"+i+"' data-k='p'"+(r.p?" checked":"")+">ya</label></td>"+
-        "<td class='res' id='s3r"+i+"'></td><td><button type='button' class='xbtn' data-del='s3' data-i='"+i+"' aria-label='Hapus'>×</button></td></tr>").join("");
-    $("s3tRows").innerHTML=CA.s3t.map((r,i)=>"<tr><td><input type='text' data-g='s3t' data-i='"+i+"' data-k='n' value='"+esc(r.n)+"' aria-label='Rute'></td>"+
-        "<td><input class='w' type='number' min='0' data-g='s3t' data-i='"+i+"' data-k='t' value='"+r.t+"' aria-label='Muatan'></td>"+
-        "<td><input class='w' type='number' min='0' data-g='s3t' data-i='"+i+"' data-k='km' value='"+r.km+"' aria-label='Jarak'></td>"+
+        "<td><label class='chk'><input type='checkbox' data-g='s3' data-i='"+i+"' data-k='p'"+(r.p?" checked":"")+">yes</label></td>"+
+        "<td class='res' id='s3r"+i+"'></td><td><button type='button' class='xbtn' data-del='s3' data-i='"+i+"' aria-label='Remove'>×</button></td></tr>").join("");
+    $("s3tRows").innerHTML=CA.s3t.map((r,i)=>"<tr><td><input type='text' data-g='s3t' data-i='"+i+"' data-k='n' value='"+esc(r.n)+"' aria-label='Route'></td>"+
+        "<td><input class='w' type='number' min='0' data-g='s3t' data-i='"+i+"' data-k='t' value='"+r.t+"' aria-label='Load'></td>"+
+        "<td><input class='w' type='number' min='0' data-g='s3t' data-i='"+i+"' data-k='km' value='"+r.km+"' aria-label='Distance'></td>"+
         "<td><input class='w' type='number' min='0' step='0.001' data-g='s3t' data-i='"+i+"' data-k='ef' value='"+r.ef+"' aria-label='EF'></td>"+
-        "<td class='res' id='s3tr"+i+"'></td><td><button type='button' class='xbtn' data-del='s3t' data-i='"+i+"' aria-label='Hapus'>×</button></td></tr>").join("");
+        "<td class='res' id='s3tr"+i+"'></td><td><button type='button' class='xbtn' data-del='s3t' data-i='"+i+"' aria-label='Remove'>×</button></td></tr>").join("");
   }
   const TOPF={caName:"name",caYear:"year",caProd:"prod",caDef:"def",s2Kwh:"kwh",s2Ef:"gef",s2Rec:"rec",s2Cap:"cap",s2CapEf:"capef",s2Pv:"pv"};
   function fillTop(){for(const id in TOPF)$(id).value=CA[TOPF[id]]}
@@ -1337,23 +1340,23 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
     const gridMWh=n(CA.kwh)/1000,capMWh=n(CA.cap)/1000;
     const s2grid=gridMWh*n(CA.gef),s2cap=capMWh*n(CA.capef),s2=s2grid+s2cap;
     const s2m=Math.max(0,gridMWh-n(CA.rec))*n(CA.gef)+s2cap;
-    if(s2grid)items.push(["Listrik grid PLN",s2grid]);if(s2cap)items.push(["Listrik PLTU captive",s2cap]);
-    CA.s3.forEach((r,i)=>{const e=n(r.q)*n(r.ef);s3+=e;if(r.p)prec+=e;$("s3r"+i).textContent=f1(e);items.push([(r.n||"Bahan baku")+(r.p?" (precursor)":""),e])});
-    CA.s3t.forEach((r,i)=>{const e=n(r.t)*n(r.km)*n(r.ef)/1000;s3+=e;$("s3tr"+i).textContent=f1(e);items.push([r.n||"Transportasi",e])});
+    if(s2grid)items.push(["PLN grid electricity",s2grid]);if(s2cap)items.push(["Captive coal electricity",s2cap]);
+    CA.s3.forEach((r,i)=>{const e=n(r.q)*n(r.ef);s3+=e;if(r.p)prec+=e;$("s3r"+i).textContent=f1(e);items.push([(r.n||"Raw material")+(r.p?" (precursor)":""),e])});
+    CA.s3t.forEach((r,i)=>{const e=n(r.t)*n(r.km)*n(r.ef)/1000;s3+=e;$("s3tr"+i).textContent=f1(e);items.push([r.n||"Transport",e])});
     const tot=s1+s2+s3,prod=n(CA.prod),mx=Math.max(s1,s2,s3,1);
     tween("caTot",tot,f0);
     [[s1,"1"],[s2,"2"],[s3,"3"]].forEach(([v,k])=>{$("b"+k).style.width=(v/mx*100)+"%";$("v"+k).textContent=f0(v)+" t"});
     $("caMkt").textContent=f0(s2m)+" t";
     const int=prod?(s1+s2)/prod:NaN,emb=prod?(s1+s2+prec)/prod:NaN;
-    $("caInt").textContent=prod?int.toLocaleString("id-ID",{maximumFractionDigits:2})+" t/t":"isi produksi";
-    $("caEmb").textContent=prod?emb.toLocaleString("id-ID",{maximumFractionDigits:2})+" t/t":"isi produksi";
+    $("caInt").textContent=prod?int.toLocaleString("en-GB",{maximumFractionDigits:2})+" t/t":"enter production";
+    $("caEmb").textContent=prod?emb.toLocaleString("en-GB",{maximumFractionDigits:2})+" t/t":"enter production";
     const d=n(CA.def);
     const vs=$("caVs");
-    if(d&&prod){const diff=emb-d;vs.textContent=(diff<=0?"−":"+")+Math.abs(diff).toLocaleString("id-ID",{maximumFractionDigits:2})+" t/t";vs.style.color=diff<=0?"var(--good)":"var(--warn)"}
-    else{vs.textContent="isi default";vs.style.color=""}
+    if(d&&prod){const diff=emb-d;vs.textContent=(diff<=0?"−":"+")+Math.abs(diff).toLocaleString("en-GB",{maximumFractionDigits:2})+" t/t";vs.style.color=diff<=0?"var(--good)":"var(--warn)"}
+    else{vs.textContent="enter default";vs.style.color=""}
     items.sort((a,b)=>b[1]-a[1]);
-    $("caTop").innerHTML=items.filter(x=>x[1]>0).slice(0,5).map(([k,v])=>"<li><span>"+esc(k)+"</span><span>"+f0(v)+" t · "+(tot?Math.round(v/tot*100):0)+"%</span></li>").join("")||"<li><span>Belum ada data</span><span></span></li>";
-    const csv=["fasilitas,tahun,produksi_t,scope1_tco2,scope2_location_tco2,scope2_market_tco2,scope3_tco2e,total_location_tco2e,intensitas_s1s2_t_per_t,emisi_terkandung_cbam_t_per_t",
+    $("caTop").innerHTML=items.filter(x=>x[1]>0).slice(0,5).map(([k,v])=>"<li><span>"+esc(k)+"</span><span>"+f0(v)+" t · "+(tot?Math.round(v/tot*100):0)+"%</span></li>").join("")||"<li><span>No data yet</span><span></span></li>";
+    const csv=["facility,year,production_t,scope1_tco2,scope2_location_tco2,scope2_market_tco2,scope3_tco2e,total_location_tco2e,intensity_s1s2_t_per_t,embedded_emissions_cbam_t_per_t",
       ['"'+String(CA.name).replace(/"/g,"'")+'"',CA.year,prod,s1.toFixed(1),s2.toFixed(1),s2m.toFixed(1),s3.toFixed(1),tot.toFixed(1),prod?int.toFixed(3):"",prod?emb.toFixed(3):""].join(",")];
     items.forEach(([k,v])=>csv.push('"'+k.replace(/"/g,"'")+'",,,,,,,'+v.toFixed(1)+",,"));
     $("caCsv").value=csv.join("\n");
@@ -1374,7 +1377,7 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
   $("caReset").addEventListener("click",()=>{CA=JSON.parse(JSON.stringify(SAMPLE));caAll()});
   $("caClear").addEventListener("click",()=>{CA=JSON.parse(JSON.stringify(EMPTY));caAll()});
   $("caCopy").addEventListener("click",()=>{const t=$("caCsv"),b=$("caCopy");
-    const done=()=>{b.textContent="Tersalin";setTimeout(()=>b.textContent="Salin CSV",1600)};
+    const done=()=>{b.textContent="Copied";setTimeout(()=>b.textContent="Copy CSV",1600)};
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.value).then(done,()=>{t.select();b.textContent="Ctrl/Cmd+C"})}else{t.select();b.textContent="Ctrl/Cmd+C"}});
   caAll();
 
@@ -1384,8 +1387,8 @@ td input.nm{width:140px;text-align:left;font-family:var(--body)}
     $("swSeller").setAttribute("aria-pressed",side==="seller");
     $("swBuyer").setAttribute("aria-pressed",side==="buyer");
     $("swApp").setAttribute("aria-pressed",side==="app");
-    $("swNote").textContent={seller:"Tampilan untuk pabrik dan eksportir Indonesia.",buyer:"View for EU importers and traders buying from Indonesia.",app:"Aplikasi carbon accounting Scope 1–3 untuk satu fasilitas."}[side];
-    document.documentElement.lang=side==="buyer"?"en":"id";
+    $("swNote").textContent={seller:"View for Indonesian factories and exporters.",buyer:"View for EU importers and traders buying from Indonesia.",app:"Scope 1–3 carbon accounting for one facility."}[side];
+
     try{localStorage.setItem("terukur-side",side)}catch(e){}
   }
   $("swSeller").addEventListener("click",()=>{setSide("seller");scrollTo({top:0})});

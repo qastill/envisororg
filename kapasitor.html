@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Cek Kapasitor Bank — Denda kVAR</title>
+<title>Capacitor Bank Check: kVAR Penalty</title>
 <style>
   :root{
     --bg:#0e1318; --surface:#19212a; --surface2:#212c37; --line:#2c3947;
@@ -158,10 +158,10 @@
   <div class="bar">
     <div class="hz"></div>
     <div>
-      <div class="ttl">Cek Kapasitor Bank</div>
-      <div class="sub">denda kVAR · bank terpasang</div>
+      <div class="ttl">Capacitor Bank Check</div>
+      <div class="sub">kVAR penalty · installed banks</div>
     </div>
-    <div class="verdict" id="verdict"><b style="color:var(--faint)">PILIH MODE</b><span style="color:var(--faint)">sudah / belum</span></div>
+    <div class="verdict" id="verdict"><b style="color:var(--faint)">CHOOSE A MODE</b><span style="color:var(--faint)">installed / not yet</span></div>
     <button id="modeswitch" onclick="pickMode()" style="display:none;margin-left:10px;background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:8px 9px;font-size:10px;font-family:var(--mono);letter-spacing:.04em">⇄</button>
   </div>
 </header>
@@ -170,60 +170,60 @@
 
 <!-- 0. PILIH MODE -->
 <section id="s-mode" class="on">
-  <a class="backlink" href="industries.html">&larr; Kembali ke Industries</a>
-  <div class="eyebrow" style="margin-top:8px">Mulai · pilih kondisi</div>
-  <h2 style="font-size:22px;margin-bottom:8px">Kapasitor bank pelanggan?</h2>
-  <p class="lead">Titik mulai menentukan alur. Yang sudah ada → cari kenapa masih kena denda. Yang belum → hitung ukuran pemasangan dari data.</p>
+  <a class="backlink" href="industries.html">&larr; Back to Industries</a>
+  <div class="eyebrow" style="margin-top:8px">Start · choose the situation</div>
+  <h2 style="font-size:22px;margin-bottom:8px">Does the site have a capacitor bank?</h2>
+  <p class="lead">Your starting point sets the steps. If a bank is installed, find out why the penalty continues. If not, work out the size to install from your data.</p>
 
   <button onclick="setMode('ada')" style="width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:12px;color:var(--ink);display:flex;gap:14px;align-items:center">
     <span style="width:46px;height:46px;border-radius:11px;background:rgba(245,179,1,.12);display:grid;place-items:center;flex:none"><svg viewBox="0 0 24 24" style="width:24px;height:24px;stroke:var(--hazard);fill:none;stroke-width:1.8"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M8 9V7M16 9V7M9 13h6"/></svg></span>
-    <span style="flex:1"><b style="font-size:15px;display:block">Sudah terpasang</b><small style="color:var(--muted);font-size:12px">Masih kena denda — troubleshooting akar masalah</small></span>
+    <span style="flex:1"><b style="font-size:15px;display:block">Already installed</b><small style="color:var(--muted);font-size:12px">Still paying a penalty: find the root cause</small></span>
     <svg viewBox="0 0 24 24" style="width:18px;height:18px;stroke:var(--faint);fill:none;stroke-width:2;flex:none"><path d="M9 6l6 6-6 6"/></svg>
   </button>
 
   <button onclick="setMode('baru')" style="width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;color:var(--ink);display:flex;gap:14px;align-items:center">
     <span style="width:46px;height:46px;border-radius:11px;background:rgba(70,167,201,.14);display:grid;place-items:center;flex:none"><svg viewBox="0 0 24 24" style="width:24px;height:24px;stroke:var(--info);fill:none;stroke-width:1.8"><path d="M9 3v6M15 3v6M7 9h10v3a5 5 0 0 1-10 0V9zM12 17v4"/></svg></span>
-    <span style="flex:1"><b style="font-size:15px;display:block">Belum terpasang</b><small style="color:var(--muted);font-size:12px">Pasang baru — hitung kVAR, step & MCCB</small></span>
+    <span style="flex:1"><b style="font-size:15px;display:block">Not installed yet</b><small style="color:var(--muted);font-size:12px">New installation: size the kVAR, steps & MCCB</small></span>
     <svg viewBox="0 0 24 24" style="width:18px;height:18px;stroke:var(--faint);fill:none;stroke-width:2;flex:none"><path d="M9 6l6 6-6 6"/></svg>
   </button>
 </section>
 
 <!-- 1. KESELAMATAN -->
 <section id="s-safe">
-  <div class="eyebrow">Langkah 0 · wajib</div>
-  <h2 style="font-size:21px;margin-bottom:8px">Keselamatan dulu</h2>
-  <p class="lead">Kapasitor menyimpan muatan mematikan walau panel sudah mati. Resistor discharge bisa rusak diam-diam — jangan pernah berasumsi kosong. Konfirmasi semua sebelum membuka checklist.</p>
+  <div class="eyebrow">Step 0 · required</div>
+  <h2 style="font-size:21px;margin-bottom:8px">Safety first</h2>
+  <p class="lead">Capacitors hold a lethal charge even when the panel is off. Discharge resistors can fail without any sign, so never assume a capacitor is empty. Confirm every item before you open the checklist.</p>
 
   <div class="card warn">
     <div class="lock">
       <div class="lockbadge"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
     </div>
     <div id="safelist"></div>
-    <button class="gatebtn" id="gate" disabled onclick="unlock()">Buka checklist</button>
+    <button class="gatebtn" id="gate" disabled onclick="unlock()">Open the checklist</button>
   </div>
-  <div class="disc">Jika ragu pada salah satu langkah, hentikan dan panggil pengawas. Tool ini memandu, bukan menggantikan prosedur K3 dan SOP resmi.</div>
+  <div class="disc">If you are unsure about any step, stop and call your supervisor. This tool is a guide. It does not replace safety procedures or official SOPs.</div>
 </section>
 
 <!-- 2. PEMERIKSAAN -->
 <section id="s-check">
-  <div class="eyebrow">Langkah 1–8 · urut dari termurah</div>
-  <h2 style="font-size:21px;margin-bottom:8px">Pemeriksaan terarah</h2>
-  <p class="lead">Periksa berurutan dari atas. Yang <b>baik</b> sama pentingnya dengan yang <b>rusak</b> — keduanya mengarahkan diagnosis. Buka tiap item untuk cara cek & tujuannya.</p>
+  <div class="eyebrow">Steps 1–8 · cheapest checks first</div>
+  <h2 style="font-size:21px;margin-bottom:8px">Guided inspection</h2>
+  <p class="lead">Work down the list in order. What is <b>good</b> matters as much as what is <b>faulty</b>, because both point to the diagnosis. Open each item to see how to check it and why.</p>
   <div id="checklist"></div>
 </section>
 
 <!-- 3. WIRING -->
 <section id="s-wire">
-  <div class="eyebrow">Kontrol & wiring</div>
+  <div class="eyebrow">Control & wiring</div>
   <h2 style="font-size:21px;margin-bottom:8px">CT, controller & switching</h2>
-  <p class="lead">Penyebab "bank ada tapi tetap denda" yang paling sering tak terlihat: controller buta karena CT salah pasang. Cek di sini.</p>
+  <p class="lead">The most common hidden reason for a penalty with a bank installed: the controller cannot see the load because the CT is fitted wrongly. Check it here.</p>
   <div id="wirelist"></div>
   <div class="card">
-    <div class="field"><div class="lbl">Uji kunci CT</div>
-      <p>Bandingkan PF yang dibaca controller dengan clamp meter TRMS di incomer. Beda jauh = masalah CT/wiring controller, bukan kapasitornya.</p></div>
+    <div class="field"><div class="lbl">Key CT test</div>
+      <p>Compare the PF shown on the controller with a TRMS clamp meter on the incomer. A large gap means a CT or controller wiring problem, not a capacitor problem.</p></div>
     <div class="grid2" style="margin-top:12px">
-      <div class="inp"><label>PF baca controller</label><input id="pfc" type="number" step="0.01" inputmode="decimal" placeholder="0.00"></div>
-      <div class="inp"><label>PF clamp incomer</label><input id="pfm" type="number" step="0.01" inputmode="decimal" placeholder="0.00"></div>
+      <div class="inp"><label>Controller PF reading</label><input id="pfc" type="number" step="0.01" inputmode="decimal" placeholder="0.00"></div>
+      <div class="inp"><label>Incomer clamp PF</label><input id="pfm" type="number" step="0.01" inputmode="decimal" placeholder="0.00"></div>
     </div>
     <div class="readout" id="ctout" style="display:none"></div>
   </div>
@@ -232,82 +232,82 @@
 <!-- 4. KALKULATOR -->
 <section id="s-calc">
   <div class="eyebrow">Sizing</div>
-  <h2 style="font-size:21px;margin-bottom:8px">Kalkulator kVAR</h2>
-  <p class="lead">Dari data kWh meter. Membuktikan apakah dendanya soal <b>ukuran</b> (kurang kapasitor) atau <b>kondisi</b> (rusak/kontrol). Konversi tegangan dihitung otomatis.</p>
+  <h2 style="font-size:21px;margin-bottom:8px">kVAR calculator</h2>
+  <p class="lead">Uses your kWh meter data. It shows whether the penalty comes from <b>size</b> (not enough capacitors) or <b>condition</b> (faults or control). Voltage conversion is automatic.</p>
   <div class="card">
     <div class="grid2">
-      <div class="inp"><label>kWh (periode)</label><input id="kwh" type="number" inputmode="decimal" placeholder="mis. 18000"></div>
-      <div class="inp"><label>kVARh (periode)</label><input id="kvarh" type="number" inputmode="decimal" placeholder="mis. 15000"></div>
-      <div class="inp"><label>Jam operasi</label><input id="jam" type="number" inputmode="decimal" placeholder="mis. 720"></div>
-      <div class="inp"><label>PF target</label><input id="target" type="number" step="0.01" inputmode="decimal" value="0.95"></div>
-      <div class="inp"><label>Tegangan sistem (V)</label><input id="vsys" type="number" inputmode="decimal" value="400"></div>
-      <div class="inp"><label>Tegangan nameplate (V)</label><input id="vname" type="number" inputmode="decimal" value="450"></div>
-      <div class="inp" style="grid-column:1/3"><label>Total kVAR nameplate terpasang</label><input id="qinst" type="number" inputmode="decimal" placeholder="jumlah semua step, mis. 50"></div>
+      <div class="inp"><label>kWh (period)</label><input id="kwh" type="number" inputmode="decimal" placeholder="e.g. 18000"></div>
+      <div class="inp"><label>kVARh (period)</label><input id="kvarh" type="number" inputmode="decimal" placeholder="e.g. 15000"></div>
+      <div class="inp"><label>Operating hours</label><input id="jam" type="number" inputmode="decimal" placeholder="e.g. 720"></div>
+      <div class="inp"><label>Target PF</label><input id="target" type="number" step="0.01" inputmode="decimal" value="0.95"></div>
+      <div class="inp"><label>System voltage (V)</label><input id="vsys" type="number" inputmode="decimal" value="400"></div>
+      <div class="inp"><label>Nameplate voltage (V)</label><input id="vname" type="number" inputmode="decimal" value="450"></div>
+      <div class="inp" style="grid-column:1/3"><label>Total installed nameplate kVAR</label><input id="qinst" type="number" inputmode="decimal" placeholder="sum of all steps, e.g. 50"></div>
     </div>
     <div class="readout" id="calcout" style="display:none"></div>
-    <div class="note">Catatan: ini pakai rata-rata. Bila beban fluktuatif, sizing presisi tetap butuh profil dari PQ logger.</div>
+    <div class="note">Note: this uses averages. If the load fluctuates, precise sizing still needs a profile from a PQ logger.</div>
   </div>
 </section>
 
 <!-- BARU: SIZING PASANG BARU -->
 <section id="s-baru">
-  <div class="eyebrow">Pasang baru · sizing</div>
-  <h2 style="font-size:21px;margin-bottom:8px">Hitung kapasitor bank baru</h2>
-  <p class="lead">Dari cos φ awal & daya. Keluar kebutuhan kVAR, pembagian step, arus per step, dan saran MCCB. Pilih metode basis hitungan.</p>
+  <div class="eyebrow">New installation · sizing</div>
+  <h2 style="font-size:21px;margin-bottom:8px">Size a new capacitor bank</h2>
+  <p class="lead">Enter the initial cos φ and power to get the kVAR required, the step split, the current per step and a suggested MCCB. Choose the calculation basis.</p>
 
   <div class="card">
-    <div class="lbl" style="font-size:11px;font-family:var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--hazard-d);margin-bottom:8px">Metode basis</div>
+    <div class="lbl" style="font-size:11px;font-family:var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--hazard-d);margin-bottom:8px">Calculation basis</div>
     <div class="seg" id="methodseg">
-      <button data-m="P" class="on" onclick="setMethod('P')">Beban nyata (P tetap)</button>
-      <button data-m="S" onclick="setMethod('S')">kVA langganan (S tetap)</button>
+      <button data-m="P" class="on" onclick="setMethod('P')">Real load (constant P)</button>
+      <button data-m="S" onclick="setMethod('S')">Contracted kVA (constant S)</button>
     </div>
     <div class="grid2" style="margin-top:14px">
-      <div class="inp"><label>cos φ awal</label><input id="b_cos1" type="number" step="0.01" inputmode="decimal" placeholder="0.70"></div>
-      <div class="inp"><label>cos φ target</label><input id="b_cos2" type="number" step="0.01" inputmode="decimal" placeholder="0.95"></div>
-      <div class="inp"><label>Daya semu S (kVA)</label><input id="b_s" type="number" inputmode="decimal" placeholder="mis. 50"></div>
-      <div class="inp"><label>Tegangan sistem (V)</label><input id="b_v" type="number" inputmode="decimal" value="400"></div>
+      <div class="inp"><label>Initial cos φ</label><input id="b_cos1" type="number" step="0.01" inputmode="decimal" placeholder="0.70"></div>
+      <div class="inp"><label>Target cos φ</label><input id="b_cos2" type="number" step="0.01" inputmode="decimal" placeholder="0.95"></div>
+      <div class="inp"><label>Apparent power S (kVA)</label><input id="b_s" type="number" inputmode="decimal" placeholder="e.g. 50"></div>
+      <div class="inp"><label>System voltage (V)</label><input id="b_v" type="number" inputmode="decimal" value="400"></div>
     </div>
     <div class="readout" id="baruout" style="display:none"></div>
   </div>
 
-  <div class="gtitle">Pembagian step</div>
-  <div class="card" style="padding:6px 0"><div id="stepout" class="empty">Isi data untuk melihat pembagian step.</div></div>
+  <div class="gtitle">Step split</div>
+  <div class="card" style="padding:6px 0"><div id="stepout" class="empty">Enter your data to see the step split.</div></div>
 </section>
 
 <!-- BARU: CATATAN -->
 <section id="s-baruinfo">
-  <div class="eyebrow">Pasang baru · catatan</div>
-  <h2 style="font-size:21px;margin-bottom:8px">Cara baca & laporan</h2>
+  <div class="eyebrow">New installation · notes</div>
+  <h2 style="font-size:21px;margin-bottom:8px">How to read it & report</h2>
 
   <div class="card">
-    <div class="field"><div class="lbl">Metode P tetap (beban nyata) — bawaan</div>
-      <p>Qc = P·(tan φ₁ − tan φ₂), dengan P = S·cos φ₁. Rumus baku: kapasitor tidak mengubah daya aktif beban. Pakai ini untuk menentukan ukuran bank.</p></div>
-    <div class="field"><div class="lbl">Metode S tetap (kVA langganan)</div>
-      <p>Qc = S·(sin φ₁ − sin φ₂). Menganggap daya semu tetap setelah koreksi. Untuk S yang sama hasilnya selalu <b>lebih kecil</b> daripada P tetap, jadi bank bisa kurang bila beban aktif tidak berubah. Pakai sebagai pembanding.</p></div>
+    <div class="field"><div class="lbl">Constant P method (real load), default</div>
+      <p>Qc = P·(tan φ₁ − tan φ₂), with P = S·cos φ₁. This is the standard formula: a capacitor does not change the active power of the load. Use it to size the bank.</p></div>
+    <div class="field"><div class="lbl">Constant S method (contracted kVA)</div>
+      <p>Qc = S·(sin φ₁ − sin φ₂). This assumes apparent power stays the same after correction. For the same S the result is always <b>smaller</b> than with constant P, so the bank can fall short if the active load does not change. Use it for comparison.</p></div>
     <div class="field tj"><div class="lbl">Target cos φ</div>
-      <p>0,95 aman untuk margin denda. Mengejar 0,99 dengan step besar berisiko PF leading saat beban ringan — pilih step kecil bila target tinggi.</p></div>
+      <p>0.95 leaves a safe margin against penalties. Aiming for 0.99 with large steps risks a leading PF at light load, so choose small steps if the target is high.</p></div>
   </div>
 
   <div class="readout" id="barurepout"></div>
   <div class="act">
-    <button onclick="window.print()">Cetak / PDF</button>
-    <button class="primary" onclick="copyReport()">Salin laporan</button>
+    <button onclick="window.print()">Print / PDF</button>
+    <button class="primary" onclick="copyReport()">Copy report</button>
   </div>
-  <div class="disc" style="margin-top:14px">Arus per step untuk sizing MCB/kontaktor step. MCCB utama disarankan ≥ arus total bank × 1,5 (faktor rangkaian kapasitor, IEC 60831). Verifikasi dengan spec pabrikan.</div>
+  <div class="disc" style="margin-top:14px">Use the current per step to size the step MCB and contactor. The main MCCB should be at least 1.5 × the total bank current (capacitor circuit factor, IEC 60831). Verify against the manufacturer's specification.</div>
 </section>
 
 <!-- 5. DIAGNOSIS -->
 <section id="s-dx">
-  <div class="eyebrow">RCPS · hasil</div>
-  <h2 style="font-size:21px;margin-bottom:8px">Diagnosis & laporan</h2>
-  <p class="lead">Tersangka akar masalah, diurut dari temuan paling kuat. Isi pemeriksaan & kalkulator dulu agar akurat.</p>
+  <div class="eyebrow">RCPS · results</div>
+  <h2 style="font-size:21px;margin-bottom:8px">Diagnosis & report</h2>
+  <p class="lead">Suspected root causes, strongest finding first. Complete the inspection and the calculator first for an accurate result.</p>
   <div id="dxlist"></div>
   <div class="act">
-    <button onclick="window.print()">Cetak / PDF</button>
-    <button class="primary" onclick="copyReport()">Salin laporan</button>
+    <button onclick="window.print()">Print / PDF</button>
+    <button class="primary" onclick="copyReport()">Copy report</button>
   </div>
-  <div class="act"><button onclick="resetAll()" style="color:#ff9ca0;border-color:#4a2a2c">Reset semua data</button></div>
-  <div class="disc" style="margin-top:14px">Diagnosis ini panduan berbasis input petugas, bukan vonis final. Konfirmasi dengan pengukuran energized & data harmonisa sebelum rekomendasi ke pelanggan.</div>
+  <div class="act"><button onclick="resetAll()" style="color:#ff9ca0;border-color:#4a2a2c">Reset all data</button></div>
+  <div class="disc" style="margin-top:14px">This diagnosis is a guide based on what you entered, not a final verdict. Confirm it with energized measurements and harmonic data before advising the customer.</div>
 </section>
 
 </div>
@@ -331,65 +331,65 @@ if(!STATE.calc)STATE.calc={};
 
 /* ---------- data ---------- */
 var SAFE=[
-  ["s1","MCCB / incomer panel kapasitor sudah OFF + LOTO terpasang"],
-  ["s2","Tunggu ≥ 5 menit untuk discharge resistor internal"],
-  ["s3","Ukur tegangan tiap terminal kapasitor — terbaca ~0 V"],
-  ["s4","Discharge manual via resistor + pasang grounding sementara"],
-  ["s5","Serasah/debu/sarang dibersihkan, area kerja aman"]
+  ["s1","Capacitor panel MCCB / incomer is OFF and LOTO is in place"],
+  ["s2","Wait at least 5 minutes for the internal discharge resistors"],
+  ["s3","Measure the voltage at every capacitor terminal: it reads ~0 V"],
+  ["s4","Discharge manually through a resistor and fit temporary earthing"],
+  ["s5","Debris, dust and nests removed, work area safe"]
 ];
 
 var CHECKS=[
-  {id:"c1",g:"Proteksi & switching",n:"Fuse tiap step",sub:"kontinuitas, bukan visual",
-   cara:"Multimeter mode kontinuitas. Ukur kedua ujung tiap fuse, ketiga fasa per step. Bunyi/~0Ω = baik, OL = putus.",
-   tj:"Fuse putus = step offline = bank kurang suplai kVAR. Penyebab tersering & termurah.",
-   bad:"Fuse putus / step offline"},
-  {id:"c2",g:"Proteksi & switching",n:"Kontaktor & pre-charge",sub:"kontak, coil, resistor inrush",
-   cara:"Visual kontak utama (gosong/pitting). Ukur tahanan coil (bukan 0/OL). Pastikan resistor pre-charge tidak putus.",
-   tj:"Kontaktor rusak = step gagal masuk walau diperintah. Pre-charge putus = inrush merusak kapasitor.",
-   bad:"Kontaktor / pre-charge rusak"},
-  {id:"c3",g:"Kapasitor",n:"Fisik kapasitor",sub:"gembung, bocor, gosong, bau",
-   cara:"Inspeksi tiap unit: badan menggembung, rembesan cairan, bekas panas, bau sangit.",
-   tj:"Gembung/bocor = sel rusak, kapasitansi sudah turun jauh dari nameplate.",
-   bad:"Kapasitor gembung/bocor (degradasi)"},
-  {id:"c4",g:"Kapasitor",n:"Kapasitansi vs nameplate",sub:"capacitance meter, >±10% = ganti",
-   cara:"Discharge + isolasi unit. Ukur µF, bandingkan nameplate (mis. 157µF/10kVAR, 79µF/5kVAR). Turun >5–10% = aus.",
-   tj:"Self-healing aus kehilangan µF tanpa tanda luar — kVAR riil di bawah nameplate.",
-   bad:"Kapasitansi turun >10% (aus)"},
-  {id:"c5",g:"Kontrol",n:"Controller (RVC) ada & hidup",sub:"display PF regulator",
-   cara:"Cari PF controller di pintu panel. Ada display & switching otomatis? Atau bank fixed/manual?",
-   tj:"Tanpa controller, bank tak bisa ikuti beban → denda saat beban berubah.",
-   bad:"Tidak ada controller / fixed-manual"},
-  {id:"c6",g:"Desain & sizing",n:"Detuned reactor",sub:"induktor seri sebelum kapasitor",
-   cara:"Cari reactor (lilitan inti besi) seri tiap step. Tidak ada = bank polos. Cek detuning factor (7%/14%) bila ada.",
-   tj:"Bila beban harmonisa & tanpa reactor → kapasitor stres/resonansi, akan rusak lagi walau diganti.",
-   bad:"Tanpa reactor di beban harmonisa"},
-  {id:"c7",g:"Desain & sizing",n:"THD-I dari logger",sub:"harmonisa beban",
-   cara:"Baca THD-I dari PQ logger/power analyzer. Tinggi (>15–20%) = beban non-linear dominan (VFD/furnace).",
-   tj:"THD tinggi = sebagian PF buruk dari distorsi, bukan displacement — kapasitor tak menyelesaikan.",
-   bad:"THD tinggi (perlu detuned/filter)"},
-  {id:"c8",g:"Lingkungan",n:"Suhu & ventilasi panel",sub:"thermal, jejak gosong",
-   cara:"Thermal scan saat operasi. Cek fan, jejak gosong, sirkulasi udara. Panel panas mempercepat degradasi.",
-   tj:"Overheat memperpendek umur kapasitor & memicu kerusakan berulang.",
-   bad:"Panel overheat / ventilasi buruk"}
+  {id:"c1",g:"Protection & switching",n:"Fuse on each step",sub:"continuity, not a visual check",
+   cara:"Multimeter in continuity mode. Measure across each fuse, all three phases per step. A beep or ~0Ω = good, OL = blown.",
+   tj:"A blown fuse takes the step offline, so the bank supplies too little kVAR. This is the most common and cheapest cause.",
+   bad:"Blown fuse / step offline"},
+  {id:"c2",g:"Protection & switching",n:"Contactor & pre-charge",sub:"contacts, coil, inrush resistor",
+   cara:"Inspect the main contacts (burning, pitting). Measure the coil resistance (not 0 or OL). Make sure the pre-charge resistor is not open.",
+   tj:"With a faulty contactor, the step does not switch in when commanded. With an open pre-charge resistor, inrush current damages the capacitor.",
+   bad:"Faulty contactor / pre-charge"},
+  {id:"c3",g:"Capacitor",n:"Physical condition",sub:"bulging, leaks, burns, smell",
+   cara:"Inspect each unit: bulging case, fluid leaks, heat marks, burnt smell.",
+   tj:"Bulging or leaking means failed cells. Capacitance has dropped far below nameplate.",
+   bad:"Bulging / leaking capacitor (degraded)"},
+  {id:"c4",g:"Capacitor",n:"Capacitance vs nameplate",sub:"capacitance meter, >±10% = replace",
+   cara:"Discharge and isolate the unit. Measure µF and compare with the nameplate (e.g. 157µF/10kVAR, 79µF/5kVAR). A drop of >5–10% = worn.",
+   tj:"Worn self-healing capacitors lose µF with no outside sign, so real kVAR is below nameplate.",
+   bad:"Capacitance down >10% (worn)"},
+  {id:"c5",g:"Control",n:"Controller (RVC) fitted & working",sub:"PF regulator display",
+   cara:"Look for a PF controller on the panel door. Is there a display with automatic switching, or is the bank fixed or manual?",
+   tj:"Without a controller the bank cannot follow the load, so penalties appear when the load changes.",
+   bad:"No controller / fixed or manual bank"},
+  {id:"c6",g:"Design & sizing",n:"Detuned reactor",sub:"series inductor ahead of the capacitor",
+   cara:"Look for a reactor (iron-core coil) in series with each step. If there is none, the bank is plain. Check the detuning factor (7%/14%) if fitted.",
+   tj:"With harmonic loads and no reactor, capacitors suffer stress or resonance and will fail again even after replacement.",
+   bad:"No reactor on a harmonic load"},
+  {id:"c7",g:"Design & sizing",n:"THD-I from logger",sub:"load harmonics",
+   cara:"Read THD-I from a PQ logger or power analyzer. High (>15–20%) means mostly non-linear load (VFD/furnace).",
+   tj:"High THD means part of the poor PF comes from distortion, not displacement. Capacitors do not solve that.",
+   bad:"High THD (needs detuning/filter)"},
+  {id:"c8",g:"Environment",n:"Panel temperature & ventilation",sub:"thermal, burn marks",
+   cara:"Do a thermal scan during operation. Check the fan, burn marks and air flow. A hot panel speeds up degradation.",
+   tj:"Overheating shortens capacitor life and causes repeat failures.",
+   bad:"Panel overheating / poor ventilation"}
 ];
 
 var WIRE=[
-  {id:"w1",g:"Kontrol",n:"Setpoint target PF",sub:"harus ≥ 0,95",
-   cara:"Buka menu controller, cek target PF. Bila diset 0,85 → marginal, masih kena denda.",
-   tj:"Setpoint rendah bikin controller 'puas' di PF yang masih didenda.",
-   bad:"Setpoint terlalu rendah (<0,95)"},
-  {id:"w2",g:"Kontrol",n:"Rasio & polaritas CT",sub:"baca seluruh arus beban",
-   cara:"Pastikan CT di sisi yang benar (membaca total beban), rasio sesuai setting controller, polaritas (S1/S2) tidak terbalik.",
-   tj:"CT salah/terbalik/sebagian beban = controller buta. Tersangka utama 'ada bank tapi tetap denda'.",
-   bad:"CT salah pasang/rasio/polaritas"},
-  {id:"w3",g:"Kontrol",n:"Setting C/k (sensitivitas)",sub:"switching step",
-   cara:"Cek nilai C/k controller sesuai step terkecil & CT. Salah = step tidak switching atau hunting.",
-   tj:"C/k salah bikin step tak masuk walau kapasitor & kontaktor sehat.",
-   bad:"C/k salah (step tak switching)"},
-  {id:"w4",g:"Switching",n:"Waktu reconnect antar-step",sub:"≥ 60 dtk discharge",
-   cara:"Amati di mode manual: apakah controller switch ulang sebelum kapasitor discharge (~1 menit)?",
-   tj:"Reconnect terlalu cepat = inrush merusak kontaktor & kapasitor, step bisa terblokir.",
-   bad:"Reconnect terlalu cepat (inrush)"}
+  {id:"w1",g:"Control",n:"Target PF setpoint",sub:"must be ≥ 0.95",
+   cara:"Open the controller menu and check the target PF. A setting of 0.85 is marginal and still brings a penalty.",
+   tj:"With a low setpoint, the controller stops at a PF that is still penalised.",
+   bad:"Setpoint too low (<0.95)"},
+  {id:"w2",g:"Control",n:"CT ratio & polarity",sub:"must read the full load current",
+   cara:"Make sure the CT is on the correct side (reading the total load), the ratio matches the controller setting and the polarity (S1/S2) is not reversed.",
+   tj:"With a CT that is wrong, reversed or reading only part of the load, the controller is blind. This is the main suspect when a bank is installed but the penalty continues.",
+   bad:"Wrong CT position/ratio/polarity"},
+  {id:"w3",g:"Control",n:"C/k setting (sensitivity)",sub:"switching step",
+   cara:"Check that the controller C/k value matches the smallest step and the CT. A wrong value stops steps switching or causes hunting.",
+   tj:"With a wrong C/k, steps do not switch in even when the capacitors and contactors are healthy.",
+   bad:"Wrong C/k (step not switching)"},
+  {id:"w4",g:"Switching",n:"Reconnect time between steps",sub:"≥ 60 s discharge",
+   cara:"Watch in manual mode: does the controller switch back in before the capacitor has discharged (~1 minute)?",
+   tj:"Reconnecting too quickly causes inrush that damages contactors and capacitors. The step can also be blocked.",
+   bad:"Reconnects too quickly (inrush)"}
 ];
 
 /* ---------- icons ---------- */
@@ -401,8 +401,8 @@ var IC={
   dx:'<path d="M9 3h6v4l4 8a2 2 0 0 1-2 3H7a2 2 0 0 1-2-3l4-8V3z"/><path d="M9 3h6"/>'
 };
 var TABSETS={
-  ada:[["s-safe","Aman",IC.safe],["s-check","Periksa",IC.check],["s-wire","Wiring",IC.wire],["s-calc","Hitung",IC.calc],["s-dx","Diagnosis",IC.dx]],
-  baru:[["s-baru","Hitung",IC.calc],["s-baruinfo","Catatan",IC.dx]]
+  ada:[["s-safe","Safety",IC.safe],["s-check","Inspect",IC.check],["s-wire","Wiring",IC.wire],["s-calc","Size",IC.calc],["s-dx","Diagnosis",IC.dx]],
+  baru:[["s-baru","Size",IC.calc],["s-baruinfo","Notes",IC.dx]]
 };
 
 /* ---------- build UI ---------- */
@@ -443,19 +443,19 @@ function renderItems(arr,host){
   arr.forEach(function(it,i){
     if(it.g!==lastG){lastG=it.g;h.appendChild(el("div",{class:"gtitle"},it.g));}
     var v=STATE.checks[it.id]||{};
-    var pill=v.val?'<span class="pill '+(v.val==="ok"?"ok":v.val==="bad"?"bad":"na")+'">'+(v.val==="ok"?"BAIK":v.val==="bad"?"RUSAK":"N/A")+'</span>':'<span class="pill">—</span>';
+    var pill=v.val?'<span class="pill '+(v.val==="ok"?"ok":v.val==="bad"?"bad":"na")+'">'+(v.val==="ok"?"GOOD":v.val==="bad"?"FAULTY":"N/A")+'</span>':'<span class="pill">—</span>';
     var item=el("div",{class:"item"+(v.open?" open":""),id:"it-"+it.id});
     item.appendChild(el("div",{class:"head",onclick:"tglOpen('"+it.id+"')"},
       '<span class="num">'+String(i+1).padStart(2,"0")+'</span><div class="name">'+it.n+'<small>'+it.sub+'</small></div>'+pill+'<svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>'));
     var body=el("div",{class:"body"});
-    body.innerHTML='<div class="field"><div class="lbl">Cara cek</div><p>'+it.cara+'</p></div>'+
-      '<div class="field tj"><div class="lbl">Tujuan</div><p>'+it.tj+'</p></div>'+
+    body.innerHTML='<div class="field"><div class="lbl">How to check</div><p>'+it.cara+'</p></div>'+
+      '<div class="field tj"><div class="lbl">Why it matters</div><p>'+it.tj+'</p></div>'+
       '<div class="seg">'+
-        '<button data-v="ok" class="'+(v.val==="ok"?"on":"")+'" onclick="setVal(\''+it.id+'\',\'ok\')">Baik</button>'+
-        '<button data-v="bad" class="'+(v.val==="bad"?"on":"")+'" onclick="setVal(\''+it.id+'\',\'bad\')">Rusak</button>'+
+        '<button data-v="ok" class="'+(v.val==="ok"?"on":"")+'" onclick="setVal(\''+it.id+'\',\'ok\')">Good</button>'+
+        '<button data-v="bad" class="'+(v.val==="bad"?"on":"")+'" onclick="setVal(\''+it.id+'\',\'bad\')">Faulty</button>'+
         '<button data-v="na" class="'+(v.val==="na"?"on":"")+'" onclick="setVal(\''+it.id+'\',\'na\')">N/A</button>'+
       '</div>'+
-      '<textarea placeholder="Catatan / nilai ukur..." oninput="setNote(\''+it.id+'\',this.value)">'+(v.note||"")+'</textarea>';
+      '<textarea placeholder="Notes / measured value..." oninput="setNote(\''+it.id+'\',this.value)">'+(v.note||"")+'</textarea>';
     item.appendChild(body);
     h.appendChild(item);
   });
@@ -471,8 +471,8 @@ function ctCompare(){
   if(isNaN(a)||isNaN(b)){o.style.display="none";return;}
   var diff=Math.abs(a-b),bad=diff>0.05;
   o.style.display="block";
-  o.innerHTML='<div class="ro big"><span class="k">Selisih PF controller vs clamp</span><span class="v '+(bad?"vfail":"vpass")+'">'+diff.toFixed(2)+'</span></div>'+
-    '<div class="ro"><span class="k">Indikasi</span><span class="v '+(bad?"vfail":"vpass")+'" style="font-size:13px">'+(bad?"CT/wiring controller bermasalah":"Pembacaan CT konsisten")+'</span></div>';
+  o.innerHTML='<div class="ro big"><span class="k">PF gap, controller vs clamp</span><span class="v '+(bad?"vfail":"vpass")+'">'+diff.toFixed(2)+'</span></div>'+
+    '<div class="ro"><span class="k">Indication</span><span class="v '+(bad?"vfail":"vpass")+'" style="font-size:13px">'+(bad?"CT/controller wiring problem":"CT reading is consistent")+'</span></div>';
 }
 
 /* calculator */
@@ -491,14 +491,14 @@ function calc(){
   var Qeff=(qi!=null)?qi*Math.pow(vs/vn,2):null;
   var deficit=(Qneed!=null&&Qeff!=null)?(Qneed-Qeff):null;
   STATE.calc.result={pf:pf,P:P,Qneed:Qneed,Qeff:Qeff,deficit:deficit,qi:qi};
-  var html='<div class="ro"><span class="k">PF aktual</span><span class="v '+(pf<0.85?"vfail":"vpass")+'">'+pf.toFixed(3)+'</span></div>';
-  if(P!=null)html+='<div class="ro"><span class="k">Daya aktif rata-rata</span><span class="v">'+P.toFixed(1)+' <small>kW</small></span></div>';
-  if(Qneed!=null)html+='<div class="ro"><span class="k">Kebutuhan kVAR (→'+tgt+')</span><span class="v vwarn">'+Qneed.toFixed(1)+' <small>kVAR</small></span></div>';
-  if(Qeff!=null)html+='<div class="ro"><span class="k">Terpasang efektif @'+vs+'V</span><span class="v">'+Qeff.toFixed(1)+' <small>kVAR</small></span><\/div>';
+  var html='<div class="ro"><span class="k">Actual PF</span><span class="v '+(pf<0.85?"vfail":"vpass")+'">'+pf.toFixed(3)+'</span></div>';
+  if(P!=null)html+='<div class="ro"><span class="k">Average active power</span><span class="v">'+P.toFixed(1)+' <small>kW</small></span></div>';
+  if(Qneed!=null)html+='<div class="ro"><span class="k">Required kVAR (→'+tgt+')</span><span class="v vwarn">'+Qneed.toFixed(1)+' <small>kVAR</small></span></div>';
+  if(Qeff!=null)html+='<div class="ro"><span class="k">Effective installed @'+vs+'V</span><span class="v">'+Qeff.toFixed(1)+' <small>kVAR</small></span><\/div>';
   if(deficit!=null){
     var und=deficit>1;
-    html+='<div class="ro big"><span class="k">'+(und?"Defisit (kurang)":"Surplus / cukup")+'</span><span class="v '+(und?"vfail":"vpass")+'">'+(deficit>0?"+":"")+deficit.toFixed(1)+' <small>kVAR</small></span></div>';
-    html+='<div class="ro"><span class="k">Vonis sizing</span><span class="v '+(und?"vfail":"vpass")+'" style="font-size:13px">'+(und?"Undersized — perlu tambah":"Ukuran cukup — cek KONDISI")+'</span></div>';
+    html+='<div class="ro big"><span class="k">'+(und?"Deficit (short)":"Surplus / sufficient")+'</span><span class="v '+(und?"vfail":"vpass")+'">'+(deficit>0?"+":"")+deficit.toFixed(1)+' <small>kVAR</small></span></div>';
+    html+='<div class="ro"><span class="k">Sizing verdict</span><span class="v '+(und?"vfail":"vpass")+'" style="font-size:13px">'+(und?"Undersized: add capacity":"Size is sufficient: check CONDITION")+'</span></div>';
   }
   o.style.display="block";o.innerHTML=html;
 }
@@ -516,23 +516,23 @@ function buildDx(){
   }});
   var r=STATE.calc&&STATE.calc.result;
   if(r&&r.deficit!=null){
-    if(r.deficit>1)out.push({sev:"hi",title:"Undersized — kVAR kurang "+r.deficit.toFixed(1)+" kVAR",from:"Kalkulator",note:"Kebutuhan "+r.Qneed.toFixed(1)+" kVAR > terpasang efektif "+r.Qeff.toFixed(1)+" kVAR. Tambah kapasitas."});
-    else if(r.qi!=null)out.push({sev:"lo",title:"Sizing cukup — masalah di KONDISI/KONTROL",from:"Kalkulator",note:"Terpasang ("+r.Qeff.toFixed(1)+") ≥ kebutuhan ("+r.Qneed.toFixed(1)+"). Tetap denda = kapasitor/controller, bukan ukuran."});
+    if(r.deficit>1)out.push({sev:"hi",title:"Undersized: short by "+r.deficit.toFixed(1)+" kVAR",from:"Calculator",note:"Required "+r.Qneed.toFixed(1)+" kVAR > effective installed "+r.Qeff.toFixed(1)+" kVAR. Add capacity."});
+    else if(r.qi!=null)out.push({sev:"lo",title:"Size is sufficient: the problem is CONDITION/CONTROL",from:"Calculator",note:"Installed ("+r.Qeff.toFixed(1)+") ≥ required ("+r.Qneed.toFixed(1)+"). If the penalty continues, the cause is the capacitors or controller, not the size."});
   }
   var ctA=parseFloat(STATE.calc.pfc),ctB=parseFloat(STATE.calc.pfm);
   if(!isNaN(ctA)&&!isNaN(ctB)&&Math.abs(ctA-ctB)>0.05)
-    out.push({sev:"hi",title:"CT/wiring controller bermasalah",from:"Uji CT",note:"PF controller ("+ctA+") ≠ clamp ("+ctB+"). Controller buta — perbaiki CT."});
+    out.push({sev:"hi",title:"CT/controller wiring problem",from:"CT test",note:"Controller PF ("+ctA+") ≠ clamp ("+ctB+"). The controller is blind: fix the CT."});
   var order={hi:0,mid:1,lo:2};
   out.sort(function(a,b){return order[a.sev]-order[b.sev];});
   return out;
 }
 function renderDx(){
   var h=document.getElementById("dxlist");if(!h)return;var dx=buildDx();
-  if(!dx.length){h.innerHTML='<div class="empty">Belum ada temuan.<br>Tandai item "Rusak" / isi kalkulator<br>untuk memunculkan akar masalah.</div>';return;}
+  if(!dx.length){h.innerHTML='<div class="empty">No findings yet.<br>Mark an item "Faulty" or fill in the calculator<br>to see root causes.</div>';return;}
   h.innerHTML="";
   dx.forEach(function(d,i){
     h.appendChild(el("div",{class:"dx "+d.sev},
-      '<div class="rank">Tersangka '+(i+1)+' · '+(d.sev==="hi"?"prioritas tinggi":d.sev==="mid"?"sedang":"rendah")+'</div>'+
+      '<div class="rank">Suspect '+(i+1)+' · '+(d.sev==="hi"?"high priority":d.sev==="mid"?"medium":"low")+'</div>'+
       '<h3>'+d.title+'</h3><p><b>'+d.from+'.</b> '+d.note+'</p>'));
   });
 }
@@ -540,18 +540,18 @@ function renderDx(){
 /* verdict header */
 function updateVerdict(){
   var v=document.getElementById("verdict");
-  if(!STATE.mode){v.innerHTML='<b style="color:var(--faint)">PILIH MODE</b><span style="color:var(--faint)">sudah / belum</span>';return;}
+  if(!STATE.mode){v.innerHTML='<b style="color:var(--faint)">CHOOSE A MODE</b><span style="color:var(--faint)">installed / not yet</span>';return;}
   if(STATE.mode==="baru"){
     var r=STATE.baru&&STATE.baru.result;
     if(r)v.innerHTML='<b style="color:var(--info)">Qc '+r.Qc.toFixed(1)+' kVAr</b><span style="color:var(--muted)">MCCB ~'+r.mccb.toFixed(0)+'A</span>';
-    else v.innerHTML='<b style="color:var(--info)">PASANG BARU</b><span style="color:var(--muted)">isi data sizing</span>';
+    else v.innerHTML='<b style="color:var(--info)">NEW BANK</b><span style="color:var(--muted)">enter sizing data</span>';
     return;
   }
-  if(!STATE.unlocked){v.innerHTML='<b style="color:var(--faint)">BELUM AMAN</b><span style="color:var(--faint)">gerbang terkunci</span>';return;}
+  if(!STATE.unlocked){v.innerHTML='<b style="color:var(--faint)">NOT CLEARED</b><span style="color:var(--faint)">checklist locked</span>';return;}
   var dx=buildDx();
-  if(!dx.length){v.innerHTML='<b style="color:var(--info)">BELUM ADA TEMUAN</b><span style="color:var(--muted)">isi pemeriksaan</span>';return;}
+  if(!dx.length){v.innerHTML='<b style="color:var(--info)">NO FINDINGS YET</b><span style="color:var(--muted)">do the inspection</span>';return;}
   var hi=dx.filter(function(d){return d.sev==="hi";}).length;
-  v.innerHTML='<b style="color:'+(hi?"#ff9ca0":"var(--hazard)")+'">'+dx.length+' TERSANGKA</b><span style="color:var(--muted)">'+(hi?hi+" prioritas tinggi":"lihat diagnosis")+'</span>';
+  v.innerHTML='<b style="color:'+(hi?"#ff9ca0":"var(--hazard)")+'">'+dx.length+''+(dx.length===1?' SUSPECT':' SUSPECTS')+'</b><span style="color:var(--muted)">'+(hi?hi+" high priority":"see diagnosis")+'</span>';
 }
 
 /* report */
@@ -559,45 +559,45 @@ function copyReport(){
   var L;
   if(STATE.mode==="baru"){
     var r=STATE.baru&&STATE.baru.result;
-    L=["LAPORAN SIZING KAPASITOR BANK BARU","Tanggal: "+new Date().toLocaleString("id-ID"),""];
-    if(!r){L.push("(data belum lengkap)");}
+    L=["NEW CAPACITOR BANK SIZING REPORT","Date: "+new Date().toLocaleString("en-GB"),""];
+    if(!r){L.push("(data incomplete)");}
     else{
-      L.push("Metode: "+(r.method==="S"?"kVA langganan (S tetap)":"Beban nyata (P tetap)"));
+      L.push("Method: "+(r.method==="S"?"Contracted kVA (constant S)":"Real load (constant P)"));
       L.push("cos φ: "+r.c1+" → "+r.c2+"  |  S: "+r.S+" kVA  |  V: "+r.V+" V");
-      L.push("Daya aktif P: "+r.P.toFixed(1)+" kW");
-      L.push("Kebutuhan kapasitor Qc: "+r.Qc.toFixed(2)+" kVAr");
-      L.push("  (banding metode lain: "+(r.method==="S"?r.QcP:r.QcS).toFixed(2)+" kVAr)");
-      L.push("Arus total bank: "+r.Itot.toFixed(1)+" A");
-      L.push("MCCB utama disarankan (x1,5): "+r.mccb.toFixed(1)+" A");
-      L.push("","PEMBAGIAN STEP:");
+      L.push("Active power P: "+r.P.toFixed(1)+" kW");
+      L.push("Capacitor requirement Qc: "+r.Qc.toFixed(2)+" kVAr");
+      L.push("  (other method for comparison: "+(r.method==="S"?r.QcP:r.QcS).toFixed(2)+" kVAr)");
+      L.push("Total bank current: "+r.Itot.toFixed(1)+" A");
+      L.push("Suggested main MCCB (x1.5): "+r.mccb.toFixed(1)+" A");
+      L.push("","STEP SPLIT:");
       [4,6,8,12].forEach(function(N){var per=r.Qc/N,I=per*1000/(Math.sqrt(3)*r.V);
-        L.push("  "+N+" step: "+per.toFixed(2)+" kVAr/step  ·  "+I.toFixed(1)+" A/step");});
+        L.push("  "+N+" steps: "+per.toFixed(2)+" kVAr/step  ·  "+I.toFixed(1)+" A/step");});
     }
     finishCopy(L.join("\n"));return;
   }
-  L=["LAPORAN CEK KAPASITOR BANK — DENDA kVAR","Tanggal: "+new Date().toLocaleString("id-ID"),""];
-  L.push("PEMERIKSAAN:");
+  L=["CAPACITOR BANK CHECK REPORT: kVAR PENALTY","Date: "+new Date().toLocaleString("en-GB"),""];
+  L.push("INSPECTION:");
   CHECKS.concat(WIRE).forEach(function(it){var v=STATE.checks[it.id]||{};
-    var s=v.val==="ok"?"BAIK":v.val==="bad"?"RUSAK":v.val==="na"?"N/A":"-";
+    var s=v.val==="ok"?"GOOD":v.val==="bad"?"FAULTY":v.val==="na"?"N/A":"-";
     L.push(" ["+s+"] "+it.n+(v.note?" — "+v.note:""));});
   var rc=STATE.calc&&STATE.calc.result;
-  if(rc){L.push("","KALKULATOR:");L.push(" PF aktual: "+rc.pf.toFixed(3));
-    if(rc.Qneed!=null)L.push(" Kebutuhan kVAR: "+rc.Qneed.toFixed(1));
-    if(rc.Qeff!=null)L.push(" Terpasang efektif: "+rc.Qeff.toFixed(1));
-    if(rc.deficit!=null)L.push(" Defisit: "+rc.deficit.toFixed(1)+" kVAR");}
+  if(rc){L.push("","CALCULATOR:");L.push(" Actual PF: "+rc.pf.toFixed(3));
+    if(rc.Qneed!=null)L.push(" Required kVAR: "+rc.Qneed.toFixed(1));
+    if(rc.Qeff!=null)L.push(" Effective installed: "+rc.Qeff.toFixed(1));
+    if(rc.deficit!=null)L.push(" Deficit: "+rc.deficit.toFixed(1)+" kVAR");}
   L.push("","DIAGNOSIS (RCPS):");
-  var dx=buildDx();if(!dx.length)L.push(" (belum ada temuan)");
+  var dx=buildDx();if(!dx.length)L.push(" (no findings yet)");
   dx.forEach(function(d,i){L.push(" "+(i+1)+". ["+d.sev.toUpperCase()+"] "+d.title+" ("+d.from+")");});
   finishCopy(L.join("\n"));
 }
 function finishCopy(txt){
-  if(navigator.clipboard){navigator.clipboard.writeText(txt).then(function(){toast("Laporan disalin");},function(){fallbackCopy(txt);});}
+  if(navigator.clipboard){navigator.clipboard.writeText(txt).then(function(){toast("Report copied");},function(){fallbackCopy(txt);});}
   else fallbackCopy(txt);
 }
-function fallbackCopy(t){var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy");toast("Laporan disalin");}catch(e){toast("Salin manual gagal");}document.body.removeChild(a);}
+function fallbackCopy(t){var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy");toast("Report copied");}catch(e){toast("Copy failed, please copy manually");}document.body.removeChild(a);}
 function toast(m){var t=el("div",null,m);t.style.cssText="position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--hazard);color:#1a1305;padding:11px 18px;border-radius:20px;font-weight:700;font-size:13px;z-index:99";document.body.appendChild(t);setTimeout(function(){t.remove();},1600);}
 
-function resetAll(){if(confirm("Hapus semua data?")){var m=STATE.mode;STATE={checks:{},safe:{},calc:{},baru:{},mode:m,unlocked:STATE.unlocked};saveState();location.reload();}}
+function resetAll(){if(confirm("Delete all data?")){var m=STATE.mode;STATE={checks:{},safe:{},calc:{},baru:{},mode:m,unlocked:STATE.unlocked};saveState();location.reload();}}
 
 /* ---------- sizing pasang baru ---------- */
 if(!STATE.baru)STATE.baru={};
@@ -613,7 +613,7 @@ function sizing(){
   if(o==null)return;
   if(S==null||c1<=0||c1>1||c2<=0||c2>1||c2<=c1){
     o.style.display="none";
-    if(st)st.outerHTML='<div id="stepout" class="empty">'+(S!=null&&c2<=c1?"Target harus lebih besar dari cos φ awal.":"Isi data untuk melihat pembagian step.")+'</div>';
+    if(st)st.outerHTML='<div id="stepout" class="empty">'+(S!=null&&c2<=c1?"The target must be higher than the initial cos φ.":"Enter your data to see the step split.")+'</div>';
     STATE.baru.result=null;return;
   }
   var p1=Math.acos(c1),p2=Math.acos(c2),sq=Math.sqrt(3),P=S*c1,Q1d,Q2d;
@@ -622,18 +622,18 @@ function sizing(){
   var Qc=Q1d-Q2d,QcS=S*Math.sin(p1)-S*Math.sin(p2),QcP=P*(Math.tan(p1)-Math.tan(p2));
   var Itot=Qc*1000/(sq*V),mccb=Itot*1.5;
   STATE.baru.result={c1:c1,c2:c2,S:S,V:V,P:P,Qc:Qc,QcS:QcS,QcP:QcP,Itot:Itot,mccb:mccb,method:method};
-  var other=method==="S"?QcP:QcS,otherName=method==="S"?"P tetap":"S tetap";
+  var other=method==="S"?QcP:QcS,otherName=method==="S"?"constant P":"constant S";
   o.style.display="block";
   o.innerHTML=
-    '<div class="ro"><span class="k">Daya aktif P</span><span class="v">'+P.toFixed(1)+' <small>kW</small></span></div>'+
-    '<div class="ro"><span class="k">Q awal (cos φ '+c1+')</span><span class="v">'+Q1d.toFixed(2)+' <small>kVAr</small></span></div>'+
-    '<div class="ro"><span class="k">Q target (cos φ '+c2+')</span><span class="v">'+Q2d.toFixed(2)+' <small>kVAr</small></span></div>'+
-    '<div class="ro big"><span class="k">Kebutuhan kapasitor Qc</span><span class="v vwarn">'+Qc.toFixed(2)+' <small>kVAr</small></span></div>'+
-    '<div class="ro"><span class="k">Metode '+otherName+' (banding)</span><span class="v" style="font-size:13px;color:var(--muted)">'+other.toFixed(2)+' kVAr</span></div>'+
-    '<div class="ro"><span class="k">Arus total bank</span><span class="v">'+Itot.toFixed(1)+' <small>A</small></span></div>'+
-    '<div class="ro big"><span class="k">MCCB utama (×1,5)</span><span class="v vfail">'+mccb.toFixed(1)+' <small>A</small></span></div>';
+    '<div class="ro"><span class="k">Active power P</span><span class="v">'+P.toFixed(1)+' <small>kW</small></span></div>'+
+    '<div class="ro"><span class="k">Initial Q (cos φ '+c1+')</span><span class="v">'+Q1d.toFixed(2)+' <small>kVAr</small></span></div>'+
+    '<div class="ro"><span class="k">Target Q (cos φ '+c2+')</span><span class="v">'+Q2d.toFixed(2)+' <small>kVAr</small></span></div>'+
+    '<div class="ro big"><span class="k">Capacitor requirement Qc</span><span class="v vwarn">'+Qc.toFixed(2)+' <small>kVAr</small></span></div>'+
+    '<div class="ro"><span class="k">Method: '+otherName+' (comparison)</span><span class="v" style="font-size:13px;color:var(--muted)">'+other.toFixed(2)+' kVAr</span></div>'+
+    '<div class="ro"><span class="k">Total bank current</span><span class="v">'+Itot.toFixed(1)+' <small>A</small></span></div>'+
+    '<div class="ro big"><span class="k">Main MCCB (×1.5)</span><span class="v vfail">'+mccb.toFixed(1)+' <small>A</small></span></div>';
   if(st){var rows="";[4,6,8,12].forEach(function(N){var per=Qc/N,I=per*1000/(sq*V);
-    rows+='<div class="ro"><span class="k">'+N+' step</span><span class="v" style="font-size:14px">'+per.toFixed(2)+' <small>kVAr</small> · '+I.toFixed(1)+' <small>A</small></span></div>';});
+    rows+='<div class="ro"><span class="k">'+N+' steps</span><span class="v" style="font-size:14px">'+per.toFixed(2)+' <small>kVAr</small> · '+I.toFixed(1)+' <small>A</small></span></div>';});
     st.outerHTML='<div id="stepout" class="readout" style="border:0">'+rows+'</div>';}
 }
 
