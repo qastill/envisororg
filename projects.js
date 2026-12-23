@@ -44,15 +44,24 @@
       ['Integrated Policy Review', 'rice', 'Research leadership for a UN-funded review that connects food systems, energy and rural development.']]]
   ];
 
-  // Footage for the other projects: by title first, then in turn from the category's pool
-  var BY_TITLE = [['Energy Transaction', 'town'], ['AQORTA', 'estate'], ['Huaming', 'yard'], ['Transformer Factory Audit', 'factory'], ['RUPTL', 'grid'], ['Master Plan', 'station'],
-    ['Energy Transition Management', 'windsolar'], ['Bali Distribution', 'pylon'], ['Small Modular', 'cooling'], ['Western Region', 'station'], ['Sumatra and Kalimantan', 'pylon'], ['ASEAN', 'towers'],
-    ['Pre-Feasibility Study of 1 GW', 'windsolar'], ['Nusa Penida', 'island'], ['Hybrid Microgrid', 'village'], ['System Performance', 'village'], ['Cluster-Based', 'terraces'], ['Hybrid System Model', 'laptops'],
-    ['Baubau', 'tanks'], ['Geothermal Working', 'geyser'], ['Geothermal Well', 'geothermal'], ['Sulbagut Geothermal Power Plant (PLTP) 30', 'geyser'], ['Permian', 'refinery'], ['Fuel Terminal', 'tanks'],
-    ['Sustainable Endowment', 'ridge'], ['Legislative', 'jakarta'], ['Climate Funding', 'rice'], ['Clean Energy', 'refinery'], ['ESG', 'laptops'], ['Causer-Pays', 'pylon'], ['Electric Cooperative', 'cebu'],
-    ['Pertamina Downstream', 'refinery'], ['Subholding', 'jakarta'], ['Corporate Planning', 'planning'], ['Energy Audit and ESCO', 'estate'], ['SWITCH', 'garment'], ['Rooftop', 'install'], ['Mini Hydro', 'rapids']];
-  var POOL = { 'Floating PV': ['floating2', 'floating3', 'floating'], 'Solar PV': ['solar2', 'solar3', 'solar'], 'Hybrid & BESS': ['battery', 'solar3', 'windsolar', 'solar2'], 'Wind': ['wind2', 'windsolar', 'ridge'], 'Hydro': ['spillway', 'dam', 'rapids'],
-    'Geothermal & O&G': ['geothermal'], 'Grid, Metering & Analytics': ['grid'], 'Transformer & OLTC': ['yard'], 'Energy Efficiency & Audit': ['panel'], 'Policy, Regulation & ESG': ['ridge'], 'Strategy & Transformation': ['planning'], 'Bioenergy': ['palm'] };
+  // Footage for the other projects, one clip each: [title starts with, footage]. A title that
+  // appears twice uses its rows in turn.
+  var FOOTAGE = [
+    ['Floating PV 130 MWp + 10', 'reservoir'], ['Floating PV 130 MWp', 'valley'], ['Floating PV 348', 'lagoon'], ['Floating PV 114', 'lake'], ['Floating PV 135', 'basin'],
+    ['Floating PV 37', 'panels'], ['Floating PV 60', 'dusk'], ['Floating PV 125', 'riverside'], ['Floating PV 16', 'panels2'], ['Ground-Mounted PV 16 MWp', 'solar3'],
+    ['Sulbagsel Solar Power Plant (PLTS) 50', 'solar2'], ['Sulbagsel Solar Power Plant (PLTS) 73', 'solar4'], ['Sulbagut Solar Power Plant (PLTS) 32', 'solar5'],
+    ['Sulbagsel Solar Power Plant (PLTS) 168', 'solar6'], ['Ground-Mounted PV 50', 'solar7'], ['Ground-Mounted PV 70', 'solar8'], ['Ground-Mounted PV 2 MWp', 'solar9'],
+    ['Ground-Mounted PV 20', 'solar10'], ['Rooftop PV 100', 'rooftop2'], ['Cluster-Based', 'hamlet'], ['Hybrid PV 77', 'plain'], ['BESS Initial', 'racks'], ['Hybrid PV 12.8', 'coast'],
+    ['Hybrid PV 6.7', 'atoll'], ['System Performance', 'boats'], ['Hybrid System Model', 'laptops'], ['Pre-Feasibility Study of 1 GW', 'windsolar'], ['Hybrid Microgrid', 'sea'],
+    ['Nusa Penida', 'cliffs'], ['Hybrid PV 100', 'savanna'], ['Hybrid PV 1.2', 'shed'], ['3 Wind Farm', 'wind3'], ['Sulbagut Wind', 'wind2'], ['Sulbagsel Wind', 'wind4'],
+    ['Wind Farm 55', 'wind5'], ['Wind Farm 66', 'ridge'], ['Sulbagsel Hydropower Plant (PLTA) 500', 'spillway'], ['Sulbagsel Hydropower Plant (PLTA) 400', 'dam2'],
+    ['Sulbagsel Hydropower Plant (PLTA) 600', 'dam3'], ['Mini Hydro 14', 'weir'], ['Mini Hydro 4', 'rapids'], ['Mini Hydro 4', 'hillside'], ['Permian', 'nightplant'],
+    ['Sulbagut Geothermal Power Plant (PLTP) 30', 'geyser'], ['Sulbagut Geothermal Power Plant (PLTP) 40', 'steam'], ['Baubau', 'plant'], ['Geothermal Working', 'crater'],
+    ['Geothermal Well', 'wellhead'], ['Fuel Terminal', 'tanker'], ['RUPTL', 'corridor'], ['Master Plan', 'station'], ['Energy Transition Management', 'highland'],
+    ['Sumatra and Kalimantan', 'lines'], ['ASEAN', 'citynight'], ['Energy Transaction', 'poles'], ['Small Modular', 'cooling'], ['Western Region', 'transformer'],
+    ['Bali Distribution', 'terraces2'], ['AQORTA', 'telecom'], ['Huaming', 'yard'], ['Transformer Factory Audit', 'factory'], ['Energy Audit and ESCO', 'engineers'], ['SWITCH', 'garment'],
+    ['Clean Energy', 'refinery'], ['ESG', 'charts'], ['Electric Cooperative', 'bay'], ['Legislative', 'team'], ['Climate Funding', 'terraces'], ['Sustainable Endowment', 'forest'],
+    ['Causer-Pays', 'sunset'], ['Pertamina Downstream', 'tankersea'], ['Subholding', 'table'], ['Corporate Planning', 'planning']];
 
   // Practice areas in the order the Projects page shows them
   var CATS = [['Floating PV', 'Floating solar'], ['Solar PV', 'Solar'], ['Hybrid & BESS', 'Hybrid & storage'], ['Wind', 'Wind'], ['Hydro', 'Hydro'], ['Geothermal & O&G', 'Geothermal, oil & gas'], ['Bioenergy', 'Bioenergy'],
@@ -86,11 +95,12 @@
 
   var picks = [];
   GROUPS.forEach(function (g) { g[1].forEach(function (r) { picks.push(r); }); });
-  var all = [], turn = {};
+  var all = [], left = FOOTAGE.slice();
   EXPERT_ORDER.forEach(function (id) {
     (EXPERTS[id].projects || []).forEach(function (p) {
-      var c = cat(p), s = find(picks, p.t), b = s || find(BY_TITLE, p.t), pool = POOL[c] || ['planning'];
-      all.push({ p: p, c: c, pick: !!s, team: p.team || [[id, p.role]], d: s ? s[2] : summary(p), v: b ? b[1] : pool[(turn[c] = (turn[c] || 0) + 1, turn[c] - 1) % pool.length] });
+      var c = cat(p), s = find(picks, p.t), b = s || find(left, p.t);
+      if (b && !s) left.splice(left.indexOf(b), 1);
+      all.push({ p: p, c: c, pick: !!s, team: p.team || [[id, p.role]], d: s ? s[2] : summary(p), v: b ? b[1] : 'grid' });
     });
   });
   function byTitle(t) { return all.filter(function (r) { return r.p.t.indexOf(t) === 0; })[0]; }
@@ -99,6 +109,23 @@
   var categories = CATS.map(function (c) {
     return { id: c[0], name: c[1], items: all.filter(function (r) { return r.c === c[0]; }).sort(function (a, b) { return b.pick - a.pick || year(b.p) - year(a.p); }) };
   }).filter(function (g) { return g.items.length; });
+
+  // One project per field at a time, so neighbours look different. Every field gets a slide in the
+  // first round; after that the field with the largest share left goes next, and the three solar
+  // fields never follow each other.
+  var mixed = (function () {
+    var q = ['Floating PV', 'Grid, Metering & Analytics', 'Geothermal & O&G', 'Policy, Regulation & ESG', 'Wind', 'Energy Efficiency & Audit', 'Solar PV', 'Transformer & OLTC', 'Hydro', 'Strategy & Transformation', 'Hybrid & BESS', 'Bioenergy']
+      .map(function (id) { var g = categories.filter(function (c) { return c.id === id; })[0]; return { name: g.name, items: g.items.slice(), n: g.items.length, sun: /PV|BESS/.test(id) }; });
+    var out = [], last;
+    q.forEach(function (g) { out.push({ r: g.items.shift(), field: g.name }); last = g; });
+    while (out.length < all.length) {
+      var open = q.filter(function (g) { return g.items.length && g !== last && !(g.sun && last.sun); });
+      if (!open.length) open = q.filter(function (g) { return g.items.length; });
+      last = open.reduce(function (a, b) { return b.items.length / b.n > a.items.length / a.n ? b : a; });
+      out.push({ r: last.items.shift(), field: last.name });
+    }
+    return out;
+  })();
 
   var calm = matchMedia('(prefers-reduced-motion: reduce)').matches, small = innerWidth < 800;
   var lean = calm || !!(navigator.connection && navigator.connection.saveData);
@@ -152,12 +179,15 @@
     fill(list, i, team); onDlg(true); dlg.showModal(); document.documentElement.style.overflow = 'hidden';
   }
 
-  /* ---------- Slideshow: groups on top, one project at a time over its footage ---------- */
+  /* ---------- Slideshow: one project at a time over its footage ----------
+     groups: [{name, items}] shows the names on top as buttons.
+     opt.mixed: rows of {r, field} play as one run, without the buttons. */
   function slides(box, groups, opt) {
-    var flat = [];
+    var flat = [], mix = opt.mixed, round = 12;
+    if (mix) for (groups = []; groups.length * round < mix.length;) groups.push({ items: mix.slice(groups.length * round, (groups.length + 1) * round).map(function (m) { return m.r; }) });
     groups.forEach(function (g, n) { g.items.forEach(function (r, i) { flat.push({ r: r, g: n, i: i }); }); });
     var I = function (d) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>'; };
-    box.innerHTML = '<div class="chips" role="group" aria-label="Project categories">' + groups.map(function (g, n) { return '<button type="button" data-g="' + n + '">' + esc(g.name) + ' <small>' + g.items.length + '</small></button>'; }).join('') + '</div>'
+    box.innerHTML = (mix ? '' : '<div class="chips" role="group" aria-label="Project categories">' + groups.map(function (g, n) { return '<button type="button" data-g="' + n + '">' + esc(g.name) + ' <small>' + g.items.length + '</small></button>'; }).join('') + '</div>')
       + '<div class="sld" role="group" aria-roledescription="carousel" aria-label="Projects"><div class="vs"><video muted playsinline loop aria-hidden="true" tabindex="-1"></video><video muted playsinline loop aria-hidden="true" tabindex="-1"></video></div>'
       + '<div class="tx"></div><div class="ctl"><div class="bars"></div><span class="cn"></span><div class="ar">'
       + '<button type="button" class="pp" aria-label="Pause slides"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>'
@@ -173,15 +203,15 @@
       if (vs[top].k !== r.v) { top = 1 - top; set(vs[top], r.v); if (!lean && vs[top].readyState) vs[top].currentTime = 0; vs[top].classList.add('on'); vs[1 - top].classList.remove('on'); }
       go();
       clearTimeout(ahead); ahead = setTimeout(function () { vs[1 - top].pause(); if (!holds.off) set(vs[1 - top], flat[(cur + 1) % flat.length].r.v); }, 1300);
-      tx.innerHTML = '<div class="tl"><p class="mt">' + dash(p.loc) + ', ' + dash(p.y) + '</p><h3>' + esc(p.t) + '</h3><p>' + esc(r.d) + '</p><button type="button" class="btn btn-o" data-o aria-haspopup="dialog">View details</button></div>'
+      tx.innerHTML = '<div class="tl"><p class="mt">' + (mix ? '<b>' + esc(mix[cur].field) + '</b>' : '') + dash(p.loc) + ', ' + dash(p.y) + '</p><h3>' + esc(p.t) + '</h3><p>' + esc(r.d) + '</p><button type="button" class="btn btn-o" data-o aria-haspopup="dialog">View details</button></div>'
         + (opt.facts ? '<dl>' + row('Client', p.client) + row('Capacity', size(p)) + row('Technology', (p.tech || []).slice(0, 4).join(', ')) + row('Our role', p.role) + '</dl>' : '');
       if (fresh) {
         bars.innerHTML = g.items.map(function (x, i) { return '<button type="button" data-n="' + i + '" aria-label="' + esc(x.p.t) + '"><span><i></i></span></button>'; }).join('');
-        [].forEach.call(chips.children, function (c, i) { c.setAttribute('aria-pressed', i === s.g); });
-        var c = chips.children[s.g]; chips.scrollTo({ left: c.offsetLeft - parseFloat(getComputedStyle(chips).paddingLeft), behavior: calm ? 'auto' : 'smooth' });
+        if (chips) [].forEach.call(chips.children, function (c, i) { c.setAttribute('aria-pressed', i === s.g); });
+        var c = chips && chips.children[s.g]; if (c) chips.scrollTo({ left: c.offsetLeft - parseFloat(getComputedStyle(chips).paddingLeft), behavior: calm ? 'auto' : 'smooth' });
       }
       [].forEach.call(bars.children, function (b, i) { b.className = i < s.i ? 'done' : i === s.i ? 'on' : ''; if (i === s.i) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
-      cn.textContent = (s.i + 1) + ' / ' + g.items.length;
+      cn.textContent = mix ? (cur + 1) + ' / ' + flat.length : (s.i + 1) + ' / ' + g.items.length;
     }
     function first(g) { for (var i = 0; i < flat.length; i++) if (flat[i].g === g) return i; }
     function hold(k, v) { holds[k] = v; sld.classList.toggle('hold', Object.keys(holds).some(function (x) { return holds[x]; })); go(); }
@@ -192,10 +222,10 @@
     bars.addEventListener('animationend', function () { to(cur + 1); });
     box.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
-      if (b.hasAttribute('data-g')) { to(first(+b.getAttribute('data-g'))); if (opt.onGroup) opt.onGroup(+b.getAttribute('data-g')); }
+      if (b.hasAttribute('data-g')) { to(first(+b.getAttribute('data-g'))); }
       else if (b.hasAttribute('data-n')) to(first(flat[cur].g) + +b.getAttribute('data-n'));
       else if (b.hasAttribute('data-s')) to(cur + +b.getAttribute('data-s'));
-      else if (b.hasAttribute('data-o')) { onDlg = function (v) { hold('dlg', v); if (!v) { hold('foc', false); hold('ptr', false); } }; open(groups[flat[cur].g].items, flat[cur].i, opt.team); }
+      else if (b.hasAttribute('data-o')) { onDlg = function (v) { hold('dlg', v); if (!v) { hold('foc', false); hold('ptr', false); } }; if (mix) open(mix.map(function (m) { return m.r; }), cur, opt.team); else open(groups[flat[cur].g].items, flat[cur].i, opt.team); }
       else if (b.classList.contains('pp')) pause(!stop);
     });
     tx.addEventListener('pointerover', function (e) { if (e.pointerType === 'mouse') hold('ptr', !!e.target.closest('.tl,dl')); });
@@ -210,5 +240,5 @@
     sld.classList.add('hold'); if (calm) pause(true);
   }
 
-  window.Projects = { all: all, selected: selected, categories: categories, slides: slides, open: open, still: still, size: size, esc: esc, dash: dash };
+  window.Projects = { all: all, selected: selected, categories: categories, mixed: mixed, slides: slides, open: open, still: still, size: size, esc: esc, dash: dash };
 })();
