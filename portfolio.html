@@ -4,364 +4,203 @@
 <meta charset="UTF-8">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Our Works &amp; Portfolio — Envisor</title>
-<meta name="description" content="Projects and engagements delivered by Envisor's energy experts: solar PV, floating PV, BESS and hybrid plants, wind, hydro, transformers and grid analytics.">
+<title>Projects — Envisor</title>
+<meta name="description" content="Projects carried out by Envisor's energy experts: solar and floating solar, storage, wind, hydro, geothermal, grids, transformers, energy efficiency and policy.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="projects.css">
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --ivory:#EEF5FC;--paper:#FAFCFF;--ink:#071B3A;--muted:#5C6370;
+  --ivory:#EEF5FC;--paper:#FFFFFF;--ink:#071B3A;--muted:#515967;
   --navy:#071B3A;--navy-2:#0C2B57;
   --gold:#3E9BDB;--champagne:#A9D8F5;--gold-ink:#0049AB;
-  --line:rgba(7,27,58,.10);
+  --line:rgba(7,27,58,.14);
   --font-d:'Cormorant Garamond',Georgia,serif;
   --font-b:'DM Sans',Helvetica,sans-serif;
+  --gut:clamp(20px,5vw,80px);--max:1280px;--sec:clamp(72px,10vw,136px);
 }
-html,body{height:100%}
-body{font-family:var(--font-b);background:var(--ivory);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5;overflow:hidden;display:flex;flex-direction:column;height:100vh;height:100dvh}
-body::before{content:'';position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse 50% 45% at 8% 0%,rgba(62,155,219,.18),transparent 70%),radial-gradient(ellipse 45% 40% at 100% 100%,rgba(62,155,219,.12),transparent 70%)}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-b);background:var(--paper);color:var(--ink);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
-button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+img,svg{display:block;max-width:100%}
+ul{list-style:none}
+.in{max-width:var(--max);margin:0 auto;width:100%}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:4px}
+.skip{position:fixed;left:16px;top:-60px;z-index:200;background:var(--navy);color:#fff;padding:10px 16px;border-radius:8px}
+.skip:focus{top:12px}
 
-header{position:relative;z-index:20;display:flex;align-items:center;justify-content:space-between;height:64px;flex-shrink:0;padding:0 clamp(20px,3.6vw,56px);border-bottom:1px solid var(--line)}
-.logo-text{font-family:var(--font-d);font-size:23px;font-weight:600;letter-spacing:2px}
-.hdr-r{display:flex;align-items:center;gap:10px}
-.back{font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted);padding:10px 14px;transition:color .3s}
-.back:hover{color:var(--gold-ink)}
-.wa{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;padding:11px 18px;border-radius:40px;background:var(--navy);color:var(--champagne);white-space:nowrap;transition:all .3s}
-.wa svg{width:15px;height:15px;color:#4ADE80}
-.wa:hover{background:var(--navy-2);box-shadow:0 8px 24px rgba(7,27,58,.25)}
+/* Header: clear over the hero, solid once scrolled */
+header{position:fixed;inset:0 0 auto;z-index:50;height:84px;padding:0 max(var(--gut),calc((100% - var(--max))/2));display:flex;align-items:center;justify-content:space-between;color:#fff;transition:background .35s,color .35s,height .35s,box-shadow .35s}
+header.solid{background:var(--paper);color:var(--ink);height:72px;box-shadow:0 1px 0 var(--line)}
+.logo{position:relative;display:block}
+.logo img{height:46px;width:auto;transition:opacity .35s}
+.logo .lg-d{position:absolute;inset:0;opacity:0}
+.solid .logo .lg-d{opacity:1}.solid .logo .lg-w{opacity:0}
+.nav{display:flex;align-items:center;gap:clamp(18px,2.1vw,32px)}
+.nav a{font-size:15px;font-weight:500;white-space:nowrap}
+.nav a:not(.btn){position:relative;padding:6px 0}
+.nav a:not(.btn)::after{content:'';position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav a:not(.btn):hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:600;padding:12px 20px;border-radius:8px;white-space:nowrap;transition:background .25s,color .25s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:17px;height:17px}
+.btn-g{background:var(--champagne);color:var(--navy)}.btn-g:hover{background:#CBE8FB}
+.btn-n{background:var(--navy);color:#fff}.btn-n:hover{background:#0049AB}
+.btn-o{border:1px solid rgba(255,255,255,.4);color:#fff}.btn-o:hover{background:rgba(255,255,255,.12)}
+.solid .nav .btn-g{background:var(--navy);color:#fff}
+.ham{display:none;background:none;border:0;color:inherit;cursor:pointer;width:44px;height:44px;margin-right:-10px;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.ham span{width:22px;height:2px;background:currentColor}
 
-.stage{position:relative;z-index:1;flex:1;min-height:0;display:flex;flex-direction:column;width:100%;max-width:1320px;margin:0 auto;padding:clamp(12px,2.2vh,24px) clamp(16px,3vw,40px) 10px}
-.top{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-shrink:0}
-.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:10px;font-weight:700;letter-spacing:3.2px;text-transform:uppercase;color:var(--gold-ink)}
-.eyebrow::before{content:'';width:28px;height:1px;background:var(--gold)}
-h1{font-family:var(--font-d);font-size:clamp(26px,3vw,42px);font-weight:500;line-height:1.05;margin-top:6px}
-h1 em{font-style:italic;font-weight:600;color:var(--gold-ink)}
-.stats{display:flex;gap:8px;flex-shrink:0}
-.st{min-width:92px;padding:9px 12px 8px;border-radius:12px;background:linear-gradient(160deg,var(--navy-2),var(--navy));color:#fff;position:relative;overflow:hidden}
-.st::after{content:'';position:absolute;right:-20px;top:-20px;width:70px;height:70px;border-radius:50%;background:radial-gradient(circle,rgba(169,216,245,.22),transparent 70%)}
-.st b{display:block;font-family:var(--font-d);font-size:clamp(20px,1.8vw,26px);font-weight:600;line-height:1;color:var(--champagne);white-space:nowrap}
-.st span{display:block;font-size:8.5px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:rgba(255,255,255,.72);margin-top:5px;white-space:nowrap}
+h1{font-size:clamp(38px,4.8vw,70px);font-weight:600;line-height:1.05;letter-spacing:-.03em;max-width:15ch;text-wrap:balance}
+h2{font-family:var(--font-d);font-size:clamp(38px,4.4vw,60px);font-weight:500;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+/* Opening: headline and slideshow share the first screen */
+.prj.top{padding-top:clamp(104px,13vh,140px)}
+.prj.top .hd p{font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:#D3DDEA;max-width:25em}
+.prj.top .sld{height:calc(100svh - 370px);min-height:530px;max-height:900px}
 
-.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:clamp(10px,1.8vh,18px) 0 clamp(8px,1.4vh,14px);flex-shrink:0;min-height:34px}
-.crumbs{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;font-weight:600;color:var(--muted)}
-.crumbs button{padding:6px 12px;border-radius:30px;border:1px solid rgba(62,155,219,.35);background:rgba(255,255,255,.6);transition:all .25s}
-.crumbs button:hover{border-color:var(--gold);color:var(--ink)}
-.crumbs .cur{padding:6px 12px;border-radius:30px;background:var(--navy);color:var(--champagne);max-width:46vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.crumbs i{font-style:normal;color:var(--gold)}
-.bar-r{display:flex;align-items:center;gap:8px}
-.pill{font-size:10.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold-ink);border:1px solid var(--gold);padding:8px 14px;border-radius:40px;transition:background .3s;white-space:nowrap}
-.pill:hover{background:rgba(62,155,219,.12)}
-.pager{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--muted)}
-.pager button{width:32px;height:32px;border-radius:50%;border:1px solid rgba(62,155,219,.5);background:#fff;font-size:15px;transition:all .25s}
-.pager button:hover:not(:disabled){background:var(--navy);color:var(--champagne);border-color:var(--navy)}
-.pager button:disabled{opacity:.35;cursor:default}
+/* Every project */
+.ap{padding:var(--sec) var(--gut)}
+.ap .hd{display:flex;align-items:flex-end;justify-content:space-between;gap:20px 48px;flex-wrap:wrap;margin-bottom:clamp(20px,2.4vw,32px)}
+.ap label{font-size:15px;color:var(--muted);display:grid;gap:6px}
+.ap select{font:500 16px var(--font-b);color:var(--ink);background:var(--ivory) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23071B3A' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center/18px;border:1px solid var(--line);border-radius:8px;padding:12px 42px 12px 16px;appearance:none;cursor:pointer;max-width:100%}
+.g{padding-top:clamp(28px,3.4vw,44px)}
+.g h3{font-size:clamp(22px,2vw,28px);font-weight:600;letter-spacing:-.02em;line-height:1.2;margin-bottom:22px}.g h3 span{color:var(--muted);font-weight:400;margin-left:6px}
+.cs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(18px,2.2vw,32px)}
+.c{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.c .ph{display:block;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:var(--ivory)}.c .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.c:hover .ph img{transform:scale(1.04)}.c:hover b{color:var(--gold-ink)}
+.c b,.c span{display:block}.c .m{font-size:15px;color:var(--muted);margin-top:14px;line-height:1.45}
+.c b{font-size:19px;font-weight:600;line-height:1.3;letter-spacing:-.01em;margin:4px 0 6px;transition:color .25s;text-wrap:pretty}
+.c .d{font-size:16px;line-height:1.5;color:#3C4555;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mo{margin-top:28px}.mo button{font-family:inherit;cursor:pointer;border:0;background:var(--ivory);color:var(--ink)}.mo button:hover{background:#D9EAF8}
+.map{margin-top:clamp(40px,5vw,64px)}.map a{font-weight:600;border-bottom:1.5px solid var(--gold);padding:4px 0}
+/* Organisations */
+.org{padding:0 0 var(--sec)}
+.org p{text-align:center;font-weight:600;margin-bottom:26px;padding:0 var(--gut)}
+.mq{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.mq div{display:flex;width:max-content;animation:mq 70s linear infinite}
+.mq:hover div{animation-play-state:paused}
+.mq ul{display:flex;align-items:center}
+.mq img{width:auto;max-width:none;display:block}
+.mq-t{margin-top:26px}.mq-t div{animation-direction:reverse}
+.mq li{font-family:var(--font-d);font-size:24px;font-weight:600;color:#47505F;white-space:nowrap;padding:0 clamp(22px,2.6vw,40px)}
+.mq small{font-family:var(--font-b);font-size:13px;font-weight:500}
+@keyframes mq{to{transform:translateX(-50%)}}
 
-.view{position:relative;flex:1;min-height:0}
-.pane{position:absolute;inset:0;animation:enter .45s cubic-bezier(.16,1,.3,1) both}
-@keyframes enter{from{opacity:0;transform:translateX(24px) scale(.985)}to{opacity:1;transform:none}}
-.pane.back-anim{animation-name:enterBack}
-@keyframes enterBack{from{opacity:0;transform:translateX(-24px) scale(.985)}to{opacity:1;transform:none}}
+/* Footer */
+footer{margin:clamp(8px,1vw,16px) clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color:#fff;background:radial-gradient(ellipse 55% 90% at 24% 40%,#0B4FA8,transparent 75%),radial-gradient(ellipse 40% 70% at 100% 0,rgba(62,155,219,.22),transparent 75%),#051530;padding:clamp(44px,6vw,88px) clamp(20px,5vw,72px) 28px}
+.ft{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr) minmax(0,1fr);gap:40px clamp(32px,5vw,80px)}
+.ft img{height:58px;width:auto;margin-bottom:22px}
+.ft p{font-size:20px;line-height:1.5;max-width:24em;color:#E6E9EF}
+.ft h2{font-family:var(--font-b);font-size:15px;font-weight:600;letter-spacing:0;color:var(--champagne);margin-bottom:12px}
+.ft li a{display:inline-block;padding:5px 0}.ft li a:hover{color:var(--champagne)}
+.ft .btn{margin-top:16px}
+.fb details{margin-top:8px}.fb summary{cursor:pointer;width:max-content}.fb p{font-size:14px;max-width:none;color:inherit;margin-top:6px}.fb p a{text-decoration:underline}
+.fb{margin-top:clamp(40px,6vw,80px);padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:14px;color:#A9B1BF}
 
-/* Level 1 — category tiles */
-.cats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:1fr;gap:clamp(8px,1vw,14px);height:100%}
-.tile{position:relative;display:flex;flex-direction:column;justify-content:flex-end;text-align:left;padding:clamp(12px,1.6vh,18px) 16px;border-radius:16px;background:linear-gradient(160deg,var(--navy-2),var(--navy));color:#fff;overflow:hidden;border:1px solid rgba(169,216,245,.14);transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s,border-color .35s;animation:rise .55s cubic-bezier(.16,1,.3,1) both}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.tile:hover,.tile:focus-visible{transform:translateY(-4px);box-shadow:0 18px 40px rgba(7,27,58,.28);border-color:rgba(169,216,245,.5);outline:none}
-.tile>span:last-child{position:relative}
-.ph{position:absolute;inset:0}
-.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.16,1,.3,1)}
-.ph::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,27,58,.05) 0%,rgba(7,27,58,.62) 48%,rgba(7,27,58,.94) 100%)}
-.tile:hover .ph img,.tile:focus-visible .ph img{transform:scale(1.07)}
-.t-name{font-family:var(--font-d);font-size:clamp(17px,1.45vw,22px);font-weight:600;line-height:1.1;margin-top:8px}
-.t-sub{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:6px;font-size:10px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:rgba(255,255,255,.6)}
-.t-sub b{color:var(--champagne);font-size:11px}
-.t-go{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(169,216,245,.15);color:var(--champagne);font-size:13px;transition:all .3s}
-.tile:hover .t-go{background:var(--champagne);color:var(--navy);transform:translateX(3px)}
-.tile.all{background:linear-gradient(160deg,#CBE8FB,#3E9BDB);color:var(--navy)}
-.tile.all .t-sub b{color:var(--navy)}
-.tile.all .t-sub{color:rgba(7,27,58,.65)}
-.tile.all .t-go{background:rgba(7,27,58,.12);color:var(--navy)}
+/* Mobile menu */
+.mnav{display:none;position:fixed;inset:0;z-index:99;background:var(--navy);color:#fff;flex-direction:column;justify-content:center;gap:6px;padding:72px 28px 28px;overflow:auto}
+.mnav.open{display:flex}
+.mnav a{font-size:25px;font-weight:500;padding:8px 0}
+.mnav-x{position:absolute;top:18px;right:14px;width:48px;height:48px;background:none;border:0;font-size:34px;line-height:1;cursor:pointer;color:inherit}
 
-
-/* Level 2 — project list */
-.plist{display:grid;gap:12px;height:100%;align-content:start}
-.pc{position:relative;display:flex;flex-direction:column;text-align:left;height:var(--ch,170px);padding:14px 16px 12px;border-radius:14px;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--gold);overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s;animation:rise .5s cubic-bezier(.16,1,.3,1) both}
-.pc:hover,.pc:focus-visible{transform:translateY(-3px);box-shadow:0 16px 32px rgba(7,27,58,.12);outline:none}
-.pc-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.pc-top .mi{width:46px;height:28px;border-radius:7px;overflow:hidden}
-.pc-top .mi img{width:100%;height:100%;object-fit:cover;display:block}
-.yr{font-size:10.5px;font-weight:700;color:var(--navy);background:var(--champagne);padding:2px 9px;border-radius:20px;white-space:nowrap}
-.pc h3{font-family:var(--font-d);font-size:18px;font-weight:600;line-height:1.15;margin:7px 0 3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.loc{font-size:11.5px;font-weight:600;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pc .cl{font-size:11px;color:#3A4150;margin-top:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pc .cl b{font-size:9px;letter-spacing:1.2px;text-transform:uppercase;color:var(--gold-ink);margin-right:6px}
-.specs{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px;max-height:24px;overflow:hidden}
-.sp{display:inline-flex;align-items:baseline;gap:4px;font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;background:var(--navy);color:var(--champagne)}
-.sp small{font-size:8.5px;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.7)}
-.pc .go{position:absolute;right:12px;bottom:10px;font-size:10px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--gold-ink);opacity:0;transform:translateX(-4px);transition:all .3s}
-.pc:hover .go{opacity:1;transform:none}
-
-/* Level 3 — project detail */
-.detail{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);height:100%;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(7,27,58,.14);border:1px solid var(--line)}
-.d-l{position:relative;background:linear-gradient(160deg,var(--navy-2),var(--navy));color:#fff;padding:clamp(18px,3vh,30px) clamp(18px,2.4vw,30px);display:flex;flex-direction:column;overflow:hidden}
-.d-l>*{position:relative}
-.d-l .big{position:absolute;inset:0}
-.d-l .big img{width:100%;height:100%;object-fit:cover;display:block}
-.d-l .big::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,27,58,.9),rgba(7,27,58,.74) 55%,rgba(7,27,58,.78))}
-.d-cat{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--champagne)}
-.d-l h2{font-family:var(--font-d);font-size:clamp(24px,2.4vw,34px);font-weight:600;line-height:1.08;margin:8px 0 6px}
-.d-l .loc{color:rgba(255,255,255,.75);white-space:normal}
-.d-l .specs{max-height:none}
-.d-l .sp{background:var(--champagne);color:var(--navy)}
-.d-l .sp small{color:rgba(7,27,58,.6)}
-.meta{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin-top:16px;font-size:13px}
-.meta dt{font-weight:700;color:var(--champagne);font-size:9.5px;letter-spacing:1.4px;text-transform:uppercase;padding-top:3px}
-.meta dd{color:rgba(255,255,255,.88)}
-.d-nav{display:flex;gap:8px;margin-top:auto;padding-top:16px;position:relative;z-index:1}
-.d-nav button{font-size:10.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:9px 14px;border-radius:30px;border:1px solid rgba(169,216,245,.4);color:var(--champagne);transition:all .25s}
-.d-nav button:hover:not(:disabled){background:var(--champagne);color:var(--navy)}
-.d-nav button:disabled{opacity:.3;cursor:default}
-.d-r{background:var(--paper);padding:clamp(18px,3vh,30px) clamp(18px,2.4vw,32px);overflow:auto}
-.d-r h4{font-size:10px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;color:var(--gold-ink);margin:18px 0 8px}
-.d-r h4:first-child{margin-top:0}
-.scope{list-style:none}
-.scope li{position:relative;padding-left:16px;font-size:13.5px;line-height:1.55;color:#2B3240}
-.scope li+li{margin-top:5px}
-.scope li::before{content:'';position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
-.inv{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
-.inv div{padding:10px 12px;border-radius:12px;background:#fff;border:1px solid var(--line)}
-.inv b{display:block;font-size:12.5px}
-.inv span{display:block;font-size:11.5px;color:var(--muted);line-height:1.5;margin-top:3px}
-.d-note{font-size:11px;color:var(--muted);margin-top:16px}
-
-.pc .sn{font-size:11.5px;line-height:1.45;color:#4A5160;margin-top:7px;display:-webkit-box;-webkit-line-clamp:var(--sl,2);-webkit-box-orient:vertical;overflow:hidden}
-.pc .cl{padding-top:6px}
-.t-tag{display:block;font-size:11.5px;line-height:1.4;color:rgba(255,255,255,.62);margin-top:4px}
-.tile.all .t-tag{color:rgba(7,27,58,.7)}
-.pane{display:flex;flex-direction:column}
-.pane>.cats{height:auto;flex:1;max-height:min(100%,620px);margin:auto 0}
-.pane>.plist{flex:1}
-.pane>.detail{flex:1;height:auto;min-height:0}
-@media(min-height:900px) and (min-width:901px){.t-name{font-size:clamp(19px,1.5vw,24px)}}
-@media(max-height:760px) and (min-width:901px){.t-tag{display:none}}
-/* Partners strip */
-.partners{position:relative;z-index:1;flex-shrink:0;display:flex;align-items:center;gap:18px;height:52px;padding:0 clamp(16px,3.6vw,56px);border-top:1px solid var(--line);background:rgba(255,255,255,.35)}
-.partners .lbl{flex-shrink:0;font-size:9.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold-ink);line-height:1.3}
-.marq{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.track{display:flex;align-items:center;gap:34px;width:max-content;animation:marq 60s linear infinite}
-.marq:hover .track{animation-play-state:paused}
-@keyframes marq{to{transform:translateX(-50%)}}
-.wm{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-d);font-size:18px;font-weight:700;letter-spacing:.5px;color:#3A4150;opacity:.62;white-space:nowrap;transition:opacity .3s}
-.wm:hover{opacity:1}
-.wm small{font-family:var(--font-b);font-size:9px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted)}
-.wm::before{content:'';width:6px;height:6px;transform:rotate(45deg);background:var(--gold);opacity:.7}
-
-@media(max-width:1280px){.st{min-width:80px;padding:8px 10px}.cats{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-height:760px) and (min-width:901px){.top .eyebrow{display:none}h1{margin-top:0}.st span{font-size:8px}}
-@media(max-width:1060px){.stats .st:nth-child(n+4){display:none}}
-@media(max-width:900px),(max-height:520px){
-  body{overflow:auto;height:auto;display:block}
-  .stage{display:block}
-  .top{flex-direction:column;align-items:flex-start}
-  .stats{flex-wrap:wrap}.stats .st:nth-child(n+4){display:block}
-  .view{min-height:0}.pane{position:relative;inset:auto}
-  .cats{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px;height:auto}
-  .plist{height:auto}
-  .detail{grid-template-columns:1fr;height:auto}.d-r{overflow:visible}
-  .partners{height:auto;padding:14px 16px;flex-direction:column;align-items:flex-start;gap:8px}.marq{width:100%}
-  .wa span{display:none}.wa{padding:10px 12px}.back span{display:none}
-  .bar{flex-wrap:wrap}.crumbs .cur{max-width:80vw}
+@media(max-width:1100px){.nav a{display:none}.ham{display:flex}}
+@media(max-width:900px){.cs{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){
+  .ft{grid-template-columns:1fr 1fr}.ft>div:first-child{grid-column:1/-1}
+  header{height:72px}.logo img{height:40px}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-
-/* Envisor brand mark (shared) */
-.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
-.env-mark{width:36px;height:36px;flex-shrink:0;display:block;border-radius:50%;box-shadow:0 4px 14px rgba(7,27,58,.22)}
-.env-mark svg{width:100%;height:100%;display:block}
-.env-wave{stroke-dasharray:14;stroke-dashoffset:0}
-.logo:hover .env-wave{animation:envflow 1.2s linear infinite}
-.env-spark{transform-origin:27.6px 20px;animation:envglow 3s ease-in-out infinite}
-@keyframes envflow{to{stroke-dashoffset:-28}}
-@keyframes envglow{0%,100%{opacity:.7}50%{opacity:1}}
-.logo .logo-text{letter-spacing:4px!important}
-@media(prefers-reduced-motion:reduce){.env-wave,.env-spark{animation:none!important}}
-.cp-dl{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--gold-ink)!important;border:1px solid var(--gold);padding:9px 14px;border-radius:40px;white-space:nowrap;transition:background .3s}
-.cp-dl:hover{background:rgba(62,155,219,.14)}
-.cp-dl svg{width:14px;height:14px}
-@media(max-width:760px){.hdr-r .cp-dl{display:none}}
-
-/* Envisor Consulting logo (assets/brand) */
-.logo .brand-logo{height:44px;width:auto;display:block}
-@media(max-width:600px){.logo .brand-logo{height:36px}}
+@media(max-width:560px){.ft,.cs{grid-template-columns:minmax(0,1fr)}.prj.top .sld{height:620px}.ap label,.ap select{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.mq{overflow-x:auto}}
 </style>
 </head>
 <body>
-<header>
-  <a href="index.html" class="logo" aria-label="Envisor Consulting home"><img class="brand-logo" src="assets/brand/envisor-logo.svg" alt="Envisor Consulting" width="116" height="44"></a>
-  <div class="hdr-r">
-    <a class="back" href="advisor.html">&larr; <span>Experts</span></a>
-    <a class="wa" href="https://wa.me/6285121532407?text=Hello%20Envisor%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span>Discuss a Project</span></a>
-  </div>
+<a class="skip" href="#main">Skip to main content</a>
+<header id="hd">
+  <a href="index.html" class="logo" aria-label="Envisor Consulting home"><img class="lg-w" src="assets/brand/envisor-logo-white.svg" alt="" width="121" height="46"><img class="lg-d" src="assets/brand/envisor-logo.svg" alt="" width="121" height="46"></a>
+  <nav class="nav" aria-label="Main">
+    <a href="industries.html">Energy Audit</a>
+    <a href="advisor.html">Experts</a>
+    <a href="portfolio.html">Projects</a>
+    <a href="https://electraacademy.com" target="_blank" rel="noopener">Academy</a>
+    <a class="btn btn-g" href="https://wa.me/6285121532407?text=Hello%20Envisor%2C%20I%27d%20like%20to%20discuss%20my%20electrical%20%2F%20energy%20needs." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Contact Us</a>
+    <button class="ham" id="hm" aria-label="Open menu" aria-expanded="false" aria-controls="mn"><span></span><span></span></button>
+  </nav>
 </header>
 
-<main class="stage">
-  <section class="top">
-    <div>
-      <div class="eyebrow">Our Works &amp; Portfolio</div>
-      <h1>Projects delivered by <em>Envisor experts.</em></h1>
-    </div>
-    <div class="stats" id="stats"></div>
+<main id="main">
+  <section class="prj top fx">
+    <div class="hd"><h1>Projects our experts have delivered.</h1><p id="sum"></p></div>
+    <div id="prj"></div>
   </section>
-  <div class="bar">
-    <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
-    <div class="bar-r" id="barR"></div>
-  </div>
-  <div class="view" id="view" aria-live="polite"></div>
+
+  <section class="ap" id="all" aria-labelledby="ah"><div class="in">
+    <div class="hd"><h2 id="ah">All projects</h2><label>Show<select id="sel"></select></label></div>
+    <div id="gs" aria-live="polite"></div>
+    <p class="map"><a href="https://storymaps.arcgis.com/stories/ac01da24257946b2bc8f2ed94c90306c" target="_blank" rel="noopener">See the projects on a map</a></p>
+  </div></section>
+
+  <section class="org" aria-label="Organisations our experts have worked with">
+    <p>Our experts have worked with</p>
+    <div class="mq"><div><ul><li><img src="assets/partners/pln.webp" alt="PLN" style="height:66px"></li><li><img src="assets/partners/iesr.webp" alt="IESR, Institute for Essential Services Reform" style="height:46px"></li><li><img src="assets/partners/pertamina.svg" alt="Pertamina" style="height:42px"></li><li><img src="assets/partners/esdm.webp" alt="Ministry of Energy and Mineral Resources" style="height:66px"></li><li><img src="assets/partners/kemenkeu.webp" alt="Ministry of Finance" style="height:66px"></li><li><img src="assets/partners/giz.svg" alt="GIZ" style="height:46px"></li><li><img src="assets/partners/jica.svg" alt="JICA" style="height:46px"></li><li><img src="assets/partners/akuo.svg" alt="Akuo Energy" style="height:50px"></li><li><img src="assets/partners/mr.svg" alt="Maschinenfabrik Reinhausen" style="height:46px"></li><li><img src="assets/partners/wri.svg" alt="World Resources Institute" style="height:46px"></li><li><img src="assets/partners/itb.webp" alt="Institut Teknologi Bandung" style="height:66px"></li><li><img src="assets/partners/ugm.webp" alt="Universitas Gadjah Mada" style="height:66px"></li><li><img src="assets/partners/tetra-tech.svg" alt="Tetra Tech" style="height:36px"></li><li><img src="assets/partners/curtin.webp" alt="Curtin University" style="height:44px"></li></ul><ul aria-hidden="true"><li><img src="assets/partners/pln.webp" alt="" style="height:66px"></li><li><img src="assets/partners/iesr.webp" alt="" style="height:46px"></li><li><img src="assets/partners/pertamina.svg" alt="" style="height:42px"></li><li><img src="assets/partners/esdm.webp" alt="" style="height:66px"></li><li><img src="assets/partners/kemenkeu.webp" alt="" style="height:66px"></li><li><img src="assets/partners/giz.svg" alt="" style="height:46px"></li><li><img src="assets/partners/jica.svg" alt="" style="height:46px"></li><li><img src="assets/partners/akuo.svg" alt="" style="height:50px"></li><li><img src="assets/partners/mr.svg" alt="" style="height:46px"></li><li><img src="assets/partners/wri.svg" alt="" style="height:46px"></li><li><img src="assets/partners/itb.webp" alt="" style="height:66px"></li><li><img src="assets/partners/ugm.webp" alt="" style="height:66px"></li><li><img src="assets/partners/tetra-tech.svg" alt="" style="height:36px"></li><li><img src="assets/partners/curtin.webp" alt="" style="height:44px"></li></ul></div></div>
+    <div class="mq mq-t"><div><ul><li>Huaming Power</li><li>Chevron</li><li>UNIDO</li><li>WWF</li><li>FAO</li><li>EU SWITCH-Asia</li><li>CAPRED</li><li>Geres</li><li>Department of Energy <small>Philippines</small></li><li>NEA <small>Philippines</small></li><li>KEPCO KINGS</li><li>Sintra Power</li></ul><ul aria-hidden="true"><li>Huaming Power</li><li>Chevron</li><li>UNIDO</li><li>WWF</li><li>FAO</li><li>EU SWITCH-Asia</li><li>CAPRED</li><li>Geres</li><li>Department of Energy <small>Philippines</small></li><li>NEA <small>Philippines</small></li><li>KEPCO KINGS</li><li>Sintra Power</li></ul></div></div>
+  </section>
 </main>
 
-<section class="partners" aria-label="Organisations our experts have worked with">
-  <span class="lbl">Our experts<br>have worked with</span>
-  <div class="marq"><div class="track" id="track"></div></div>
-</section>
+<footer>
+  <div class="in">
+    <div class="ft">
+      <div><img src="assets/brand/envisor-logo-white.svg" alt="Envisor Consulting" width="153" height="58"><p>Electrical and energy experts for homes, industry and the grid.</p></div>
+      <div><h2>Explore</h2><ul>
+        <li><a href="home.html">Energy Audit: Homes</a></li><li><a href="industries.html">Energy Audit: Industry</a></li><li><a href="advisor.html">Experts</a></li><li><a href="portfolio.html">Projects</a></li></ul></div>
+      <div><h2>Contact</h2><ul>
+        <li><a href="https://wa.me/6285121532407" target="_blank" rel="noopener">+62 851-2153-2407</a></li><li><a href="mailto:qashtalani.haramaini@envisor.org">qashtalani.haramaini@envisor.org</a></li></ul>
+        <a class="btn btn-o" href="Envisor-Company-Profile.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Company Profile</a></div>
+    </div>
+    <div class="fb">&copy; 2026 Envisor Group<details><summary>Footage credits</summary><p>Illustrative stock footage from Pexels, not Envisor project sites: <a href="https://www.pexels.com/video/35440558/" target="_blank" rel="noopener">Tom Schönmann</a>, <a href="https://www.pexels.com/video/7134472/" target="_blank" rel="noopener">Rhys Abel</a>, <a href="https://www.pexels.com/video/32475814/" target="_blank" rel="noopener">Toàn BDS</a>, <a href="https://www.pexels.com/video/28886877/" target="_blank" rel="noopener">ranjeet</a>, <a href="https://www.pexels.com/video/8135791/" target="_blank" rel="noopener">Antoni Shkraba</a>, <a href="https://www.pexels.com/video/8141243/" target="_blank" rel="noopener">Alena Darmel</a>, <a href="https://www.pexels.com/video/2231801/" target="_blank" rel="noopener">Tom Fisk</a>, <a href="https://www.pexels.com/video/4715165/" target="_blank" rel="noopener">ArtHouse Studio</a>, <a href="https://www.pexels.com/video/17779880/" target="_blank" rel="noopener">Andriall</a>, <a href="https://www.pexels.com/video/34788650/" target="_blank" rel="noopener">Toàn BDS (industrial park)</a>, <a href="https://www.pexels.com/video/5762400/" target="_blank" rel="noopener">RDNE Stock project</a>, <a href="https://www.pexels.com/video/7796797/" target="_blank" rel="noopener">Edouard Matte</a>, <a href="https://www.pexels.com/video/36167827/" target="_blank" rel="noopener">Mumtaz Niazi</a>, <a href="https://www.pexels.com/video/10008388/" target="_blank" rel="noopener">Andrey Kirievskiy</a>, <a href="https://www.pexels.com/video/32088352/" target="_blank" rel="noopener">ttudays</a>, <a href="https://www.pexels.com/video/32966305/" target="_blank" rel="noopener">Jakub Zerdzicki</a>, <a href="https://www.pexels.com/video/36498924/" target="_blank" rel="noopener">Gylfi Gylfason</a>, <a href="https://www.pexels.com/video/30556132/" target="_blank" rel="noopener">AK Goldenesia</a>, <a href="https://www.pexels.com/video/10058463/" target="_blank" rel="noopener">transformer bushings</a>, <a href="https://www.pexels.com/video/10151854/" target="_blank" rel="noopener">substation crew</a>, <a href="https://www.pexels.com/video/10416553/" target="_blank" rel="noopener">grid substation</a>, <a href="https://www.pexels.com/video/11423716/" target="_blank" rel="noopener">steam vent</a>, <a href="https://www.pexels.com/video/12299062/" target="_blank" rel="noopener">solar rows</a>, <a href="https://www.pexels.com/video/13448387/" target="_blank" rel="noopener">river weir</a>, <a href="https://www.pexels.com/video/15046856/" target="_blank" rel="noopener">homes with solar</a>, <a href="https://www.pexels.com/video/15459709/" target="_blank" rel="noopener">garment factory</a>, <a href="https://www.pexels.com/video/16891597/" target="_blank" rel="noopener">Jakarta</a>, <a href="https://www.pexels.com/video/19847790/" target="_blank" rel="noopener">sewing workshop</a>, <a href="https://www.pexels.com/video/2711305/" target="_blank" rel="noopener">log yard</a>, <a href="https://www.pexels.com/video/2836004/" target="_blank" rel="noopener">rooftop solar</a>, <a href="https://www.pexels.com/video/30915329/" target="_blank" rel="noopener">substation</a>, <a href="https://www.pexels.com/video/3191710/" target="_blank" rel="noopener">rice terraces</a>, <a href="https://www.pexels.com/video/3629742/" target="_blank" rel="noopener">dam spillway</a>, <a href="https://www.pexels.com/video/4081745/" target="_blank" rel="noopener">transmission towers</a>, <a href="https://www.pexels.com/video/41232966/" target="_blank" rel="noopener">coastal town</a>, <a href="https://www.pexels.com/video/4842993/" target="_blank" rel="noopener">wind on hills</a>, <a href="https://www.pexels.com/video/5022707/" target="_blank" rel="noopener">Cebu City</a>, <a href="https://www.pexels.com/video/5046217/" target="_blank" rel="noopener">rice fields</a>, <a href="https://www.pexels.com/video/5092302/" target="_blank" rel="noopener">water treatment</a>, <a href="https://www.pexels.com/video/5121743/" target="_blank" rel="noopener">smelter</a>, <a href="https://www.pexels.com/video/6034674/" target="_blank" rel="noopener">storage tanks</a>, <a href="https://www.pexels.com/video/6046361/" target="_blank" rel="noopener">factory hall</a>, <a href="https://www.pexels.com/video/6534499/" target="_blank" rel="noopener">cooling towers</a>, <a href="https://www.pexels.com/video/7437509/" target="_blank" rel="noopener">team at work</a>, <a href="https://www.pexels.com/video/8851164/" target="_blank" rel="noopener">solar farm</a>, <a href="https://www.pexels.com/video/8853483/" target="_blank" rel="noopener">solar installers</a>, <a href="https://www.pexels.com/video/9339478/" target="_blank" rel="noopener">refinery</a>, <a href="https://www.pexels.com/video/9789882/" target="_blank" rel="noopener">wind and solar</a>.</p></details></div>
+  </div>
+</footer>
 
+<div class="mnav" id="mn" role="dialog" aria-modal="true" aria-label="Menu">
+  <button class="mnav-x" id="mx" aria-label="Close menu">&times;</button>
+  <a href="home.html">Energy Audit: Homes</a>
+  <a href="industries.html">Energy Audit: Industry</a>
+  <a href="advisor.html">Experts</a>
+  <a href="portfolio.html">Projects</a>
+  <a href="https://electraacademy.com" target="_blank" rel="noopener">Electra Academy</a>
+  <a href="Envisor-Company-Profile.pdf" download>Company Profile</a>
+  <a href="https://wa.me/6285121532407" target="_blank" rel="noopener">WhatsApp Us</a>
+</div>
 <script src="experts.js"></script>
+<script src="projects.js"></script>
 <script>
 (function(){
-  function esc(t){var d=document.createElement('div');d.textContent=t==null?'':String(t);return d.innerHTML}
-  function cat(x){
-    if(x.cat)return x.cat;var t=x.t;
-    if(/Floating PV/i.test(t))return 'Floating PV';
-    if(/Hybrid|BESS/i.test(t))return 'Hybrid & BESS';
-    if(/Wind/i.test(t))return 'Wind';
-    if(/Hydro/i.test(t))return 'Hydro';
-    if(/Transformer/i.test(t))return 'Transformer & OLTC';
-    if(/PV/i.test(t))return 'Solar PV';
-    return 'Studies & Consulting';
-  }
-  function year(y){var m=String(y).match(/\d{4}/);return m?+m[0]:0}
+  var $=function(i){return document.getElementById(i)},hd=$('hd'),mn=$('mn'),hm=$('hm'),P=Projects,C=P.categories;
+  function sc(){hd.classList.toggle('solid',scrollY>60)}
+  addEventListener('scroll',sc,{passive:true});sc();
+  function menu(o){mn.classList.toggle('open',o);hm.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';(o?$('mx'):hm).focus()}
+  hm.onclick=function(){menu(true)};$('mx').onclick=function(){menu(false)};
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&mn.classList.contains('open'))menu(false)});
 
-  // One photograph per practice area (stock footage stills, credited on the homepage)
-  var PIC={'Solar PV':'solar','Floating PV':'floating-pv','Hybrid & BESS':'battery','Wind':'wind','Hydro':'hydro','Transformer & OLTC':'transformer','Grid, Metering & Analytics':'grid','Geothermal & O&G':'geothermal','Policy, Regulation & ESG':'policy','Strategy & Transformation':'strategy','Energy Efficiency & Audit':'audit-work','Bioenergy':'bioenergy'};
-  function pic(c,p){return '<img src="assets/media/prj-'+((p&&p.img)||PIC[c]||'strategy')+'.webp" alt="" width="840" height="630">'}
-  var TAG={'Hybrid & BESS':'Battery storage & hybrid power plants','Solar PV':'Ground-mounted, rooftop & C&I solar','Floating PV':'Reservoir & lake-based solar','Strategy & Transformation':'Corporate strategy & value chains','Energy Efficiency & Audit':'Industrial, water & resource audits','Grid, Metering & Analytics':'Planning, metering & grid studies','Wind':'Wind resource & plant design','Geothermal & O&G':'Geothermal, oil & gas economics','Policy, Regulation & ESG':'Energy law, climate policy & ESG','Transformer & OLTC':'Power transformers & tap changers','Hydro':'Mini & run-of-river hydro','Bioenergy':'Biomass power plants','Studies & Consulting':'Technical studies & advisory'};
+  var pv=0,wh=0,land={};
+  P.all.forEach(function(r){pv+=r.p.pv||0;wh+=r.p.bess||0;
+    String(r.p.loc).split(/,|&/).forEach(function(l){var m=l.match(/New Zealand|China|Malaysia|Australia|Taiwan|United States|Switzerland|Cambodia|Philippines/);if(m)land[m[0]]=1;else if(!/remote/i.test(l))land.Indonesia=1})});
+  $('sum').textContent=P.all.length+' projects in '+Object.keys(land).length+' countries, with '+(pv/1000).toFixed(1)+' GWp of solar and '+Math.round(wh)+' MWh of storage among them.';
 
-  var all=[];
-  EXPERT_ORDER.forEach(function(id){var e=EXPERTS[id];(e.projects||[]).forEach(function(p){all.push({p:p,c:cat(p)})})});
-  all.sort(function(a,b){return year(b.p.y)-year(a.p.y)});
+  P.slides($('prj'),C,{facts:true});
 
-  // Stats
-  var pv=0,bess=0,wh=0,countries={};
-  all.forEach(function(r){var p=r.p;pv+=p.pv||0;bess+=p.bess||0;wh+=p.mw||0;
-    String(p.loc).split(/,|&/).forEach(function(l){l=l.trim();var m=l.match(/New Zealand|China|Malaysia|Australia|Taiwan|United States|Switzerland|Cambodia|Philippines/);if(m)countries[m[0]]=1;else if(!/remote/i.test(l))countries.Indonesia=1});
-  });
-  var stats=[[all.length,'Projects'],[(pv/1000).toFixed(1)+' GWp','Solar PV'],[Math.round(bess).toLocaleString('en')+' MWh','Storage'],[Math.round(wh).toLocaleString('en')+' MW','Wind & hydro'],[Object.keys(countries).length,'Countries']];
-  document.getElementById('stats').innerHTML=stats.map(function(s){return '<div class="st"><b>'+s[0]+'</b><span>'+s[1]+'</span></div>'}).join('');
-
-  // Categories, largest first
-  var cmap={};all.forEach(function(r){(cmap[r.c]=cmap[r.c]||[]).push(r)});
-  var cats=Object.keys(cmap).sort(function(a,b){return cmap[b].length-cmap[a].length});
-  function list(c){return c==='All'?all:(cmap[c]||[])}
-
-  function specs(p){var o=[];
-    if(p.pv)o.push(['Solar',(p.pv<1?Math.round(p.pv*1000)+' kWp':p.pv+' MWp')]);
-    if(p.bess)o.push(['BESS',p.bess+' MWh']);
-    if(p.mw)o.push([/Wind/i.test(p.t)?'Wind':'Hydro',p.mw+' MW']);
-    return o.length?'<div class="specs">'+o.map(function(x){return '<span class="sp"><small>'+x[0]+'</small>'+esc(x[1])+'</span>'}).join('')+'</div>':''}
-  function metric(c){var a=cmap[c],s=0,u='';
-    if(/Solar|Floating/.test(c)){a.forEach(function(r){s+=r.p.pv||0});u=s>=1000?(s/1000).toFixed(1)+' GWp':Math.round(s)+' MWp'}
-    else if(/BESS/.test(c)){a.forEach(function(r){s+=r.p.bess||0});u=Math.round(s)+' MWh'}
-    else if(/Wind|Hydro/.test(c)){a.forEach(function(r){s+=r.p.mw||0});u=Math.round(s)+' MW'}
-    return s?u:''}
-  var GLOSS=[
-    [/sizing, design, (and )?yield simulation|sizing, design, yield simulation/i,'Plant sizing, design & yield simulation','Selecting DC/AC capacity and equipment, laying out the plant, and simulating hour-by-hour production to estimate annual yield.'],
-    [/grid interconnection (study|assessment)|grid connection/i,'Grid interconnection study','Load flow, short-circuit, voltage and frequency checks, and the substation or line upgrades required to connect.'],
-    [/grid impact/i,'Grid impact study','The plant\'s effect on the surrounding network under normal and contingency conditions.'],
-    [/bidding tender|EPC tender/i,'Tender & EPC selection','Technical specifications and scopes of work, then bid evaluation to select the EPC contractor and suppliers.'],
-    [/feasibility/i,'Feasibility study','Technical viability — resource, site, design and grid — to support the investment decision.'],
-    [/hybrid (system )?model|hybrid power plant modelling|sizing tool/i,'Hybrid system modelling','How PV, batteries, wind and gensets share the load over time, to find the least-cost reliable mix.'],
-    [/BESS integration/i,'BESS integration study','Sizing battery storage and checking its effect on the distribution network before connection.'],
-    [/energy audit|audits?\b/i,'Energy & resource audit','Baselines, on-site measurement and savings estimates that turn into investment-ready measures.'],
-    [/tap.changer|OLTC/i,'On-load tap changer service','Reliable transformer voltage regulation through inspection, maintenance, retrofit and training.'],
-    [/high-voltage testing|SFRA|impulse/i,'Transformer testing','Dielectric, thermal and diagnostic tests proving a power transformer is fit for service.'],
-    [/expansion planning|RUPTL|master plan/i,'System planning','Long-term generation and transmission expansion scenarios against demand growth.'],
-    [/policy|regulat|market design/i,'Policy & regulatory analysis','Evidence-based recommendations on rules, markets and incentives for decision makers.']
-  ];
-  function involves(p){var txt=(p.scope||[p.d]).join(' ')+' '+p.t,seen={},o=[];
-    GLOSS.forEach(function(g){if(g[0].test(txt)&&!seen[g[1]]){seen[g[1]]=1;o.push(g)}});return o.slice(0,4)}
-
-  var view=document.getElementById('view'),crumbs=document.getElementById('crumbs'),barR=document.getElementById('barR');
-  var MAP='<a class="pill" href="https://storymaps.arcgis.com/stories/ac01da24257946b2bc8f2ed94c90306c" target="_blank" rel="noopener">Project map &#8599;</a>';
-  var state={v:'cats'};
-  function scrollMode(){return innerWidth<=900||innerHeight<=520}
-
-  function renderCats(){
-    crumbs.innerHTML='<span class="cur">All categories</span>';
-    barR.innerHTML='<button class="pill" data-go="all">View all '+all.length+' projects &#8594;</button>'+MAP;
-    return '<div class="cats">'+cats.map(function(c,i){var m=metric(c);
-      return '<button class="tile" data-c="'+esc(c)+'" style="animation-delay:'+(i*45)+'ms"><span class="ph">'+pic(c)+'</span><span><span class="t-name">'+esc(c)+'</span><span class="t-tag">'+esc(TAG[c]||'')+'</span><span class="t-sub"><span><b>'+cmap[c].length+'</b> project'+(cmap[c].length>1?'s':'')+(m?' · <b>'+m+'</b>':'')+'</span><span class="t-go">&#8594;</span></span></span></button>'}).join('')
-      +'</div>'}
-
-  function layout(){var w=view.clientWidth,h=view.clientHeight,gap=12;
-    var cols=w>=1150?4:w>=820?3:w>=520?2:1;
-    if(scrollMode())return {cols:cols,per:1e9,ch:170};
-    var ch=170,rows=Math.max(1,Math.floor((h+gap)/(ch+gap)));
-    ch=Math.min(220,Math.floor((h-(rows-1)*gap)/rows));
-    return {cols:cols,per:cols*rows,ch:ch}}
-
-  function renderList(){var L=list(state.c),lay=layout(),pages=Math.max(1,Math.ceil(L.length/lay.per));
-    state.pg=Math.min(state.pg||0,pages-1);
-    crumbs.innerHTML='<button data-go="cats">All categories</button><i>&rsaquo;</i><span class="cur">'+esc(state.c==='All'?'All projects':state.c)+' &middot; '+L.length+'</span>';
-    barR.innerHTML=(pages>1?'<div class="pager"><button data-pg="-1" aria-label="Previous page"'+(state.pg?'':' disabled')+'>&#8249;</button><span>'+(state.pg+1)+' / '+pages+'</span><button data-pg="1" aria-label="Next page"'+(state.pg<pages-1?'':' disabled')+'>&#8250;</button></div>':'')+MAP;
-    var slice=L.slice(state.pg*lay.per,(state.pg+1)*lay.per);
-    return '<div class="plist" style="grid-template-columns:repeat('+lay.cols+',minmax(0,1fr));--ch:'+lay.ch+'px;--sl:'+(lay.ch>=205?3:lay.ch>=180?2:1)+'">'+slice.map(function(r,k){var i=state.pg*lay.per+k,p=r.p;
-      return '<button class="pc" data-i="'+i+'" style="animation-delay:'+(k*35)+'ms"><span class="pc-top"><span class="mi">'+pic(r.c,p)+'</span><span class="yr">'+esc(p.y)+'</span></span><h3>'+esc(p.t)+'</h3><span class="loc">'+esc(p.loc)+'</span>'+specs(p)+'<span class="sn">'+esc((p.scope||[p.d])[0]||'')+'</span>'
-        +(p.client?'<span class="cl"><b>Client</b>'+esc(p.client)+'</span>':(p.tech?'<span class="cl"><b>Tech</b>'+esc(p.tech.join(' · '))+'</span>':''))+'<span class="go">Details &#8594;</span></button>'}).join('')+'</div>'}
-
-  function renderDetail(){var L=list(state.c),r=L[state.i],p=r.p,inv=involves(p),o=[];
-    if(p.client)o.push(['Client',p.client]);
-    if(p.tech&&p.tech.length)o.push(['Technology',p.tech.join(' · ')]);
-    if(p.role)o.push(['Expert role',p.role]);
-    crumbs.innerHTML='<button data-go="cats">All categories</button><i>&rsaquo;</i><button data-go="list">'+esc(state.c==='All'?'All projects':state.c)+'</button><i>&rsaquo;</i><span class="cur">'+esc(p.t)+'</span>';
-    barR.innerHTML='<div class="pager"><span>'+(state.i+1)+' / '+L.length+'</span></div>'+MAP;
-    return '<div class="detail"><div class="d-l"><span class="big">'+pic(r.c,p)+'</span><span class="d-cat">'+esc(r.c)+' &middot; '+esc(p.y)+'</span><h2>'+esc(p.t)+'</h2><span class="loc">'+esc(p.loc)+'</span>'+specs(p)
-      +(o.length?'<dl class="meta">'+o.map(function(x){return '<dt>'+x[0]+'</dt><dd>'+esc(x[1])+'</dd>'}).join('')+'</dl>':'')
-      +'<div class="d-nav"><button data-step="-1"'+(state.i?'':' disabled')+'>&#8249; Previous</button><button data-step="1"'+(state.i<L.length-1?'':' disabled')+'>Next &#8250;</button></div></div>'
-      +'<div class="d-r"><h4>Scope of work</h4><ul class="scope">'+(p.scope||[p.d]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'
-      +(inv.length?'<h4>What this involved</h4><div class="inv">'+inv.map(function(g){return '<div><b>'+g[1]+'</b><span>'+g[2]+'</span></div>'}).join('')+'</div>':'')
-      +'<p class="d-note">Delivered by Envisor\'s expert team in their professional roles, including with current and previous employers and as independent consultants.</p></div></div>'}
-
-  function render(dir){var html=state.v==='list'?renderList():state.v==='det'?renderDetail():renderCats();
-    view.innerHTML='<div class="pane'+(dir<0?' back-anim':'')+'">'+html+'</div>';
-    var f=view.querySelector('.tile,.pc,.d-nav button:not([disabled])');if(dir&&f&&!scrollMode())f.focus({preventScroll:true})}
-  function go(s,dir){state=s;history.pushState(s,'');render(dir||1)}
-  history.replaceState(state,'');
-  addEventListener('popstate',function(e){state=e.state||{v:'cats'};render(-1)});
-
-  document.addEventListener('click',function(ev){var t;
-    if(t=ev.target.closest('.tile'))return go({v:'list',c:t.getAttribute('data-c'),pg:0});
-    if(t=ev.target.closest('.pc'))return go({v:'det',c:state.c,i:+t.getAttribute('data-i')});
-    if(t=ev.target.closest('[data-go]')){var g=t.getAttribute('data-go');
-      if(g==='all')return go({v:'list',c:'All',pg:0});
-      if(g==='cats')return go({v:'cats'},-1);
-      if(g==='list')return go({v:'list',c:state.c,pg:Math.floor(state.i/layout().per)},-1)}
-    if(t=ev.target.closest('[data-pg]')){state.pg+=+t.getAttribute('data-pg');history.replaceState(state,'');return render(+t.getAttribute('data-pg'))}
-    if(t=ev.target.closest('[data-step]')){state.i+=+t.getAttribute('data-step');history.replaceState(state,'');return render(+t.getAttribute('data-step'))}
-  });
-  document.addEventListener('keydown',function(ev){
-    if(ev.key==='Escape'){if(state.v==='det')go({v:'list',c:state.c,pg:Math.floor(state.i/layout().per)},-1);else if(state.v==='list')go({v:'cats'},-1)}
-    var d=ev.key==='ArrowRight'?1:ev.key==='ArrowLeft'?-1:0;if(!d)return;
-    var b=view.parentNode.parentNode.querySelector(state.v==='det'?'[data-step="'+d+'"]':'[data-pg="'+d+'"]');if(b&&!b.disabled)b.click()});
-  var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){render(0)},150)});
-  render(0);
-
-  // Partner wordmarks (organisations our experts have worked with or for)
-  var P=['PLN','IESR','Pertamina','Akuo Energy','Ministry of Energy & Mineral Resources','Ministry of Finance','JICA','Institut Teknologi Bandung','Universitas Gadjah Mada','Reinhausen','Huaming Power','Chevron','WRI Indonesia','Tetra Tech','UNIDO','GIZ','WWF','FAO','EU SWITCH-Asia','CAPRED','Geres','Department of Energy <small>Philippines</small>','NEA <small>Philippines</small>','Curtin University','KEPCO KINGS','Sintra Power'];
-  var items=P.map(function(n){return '<span class="wm">'+n+'</span>'}).join('');
-  document.getElementById('track').innerHTML=items+items;
+  // The full list: six per category until opened, or one category in full
+  $('sel').innerHTML='<option value="">All categories ('+P.all.length+')</option>'+C.map(function(g,i){return '<option value="'+i+'">'+P.esc(g.name)+' ('+g.items.length+')</option>'}).join('');
+  function card(g,r,i){var s=P.size(r.p);return '<button type="button" class="c" data-g="'+g+'" data-i="'+i+'" aria-haspopup="dialog"><span class="ph"><img loading="lazy" src="'+P.still(r.v,1)+'" alt="" width="800" height="450"></span><span class="m">'+P.dash(r.p.loc)+', '+P.dash(r.p.y)+'</span><b>'+P.esc(r.p.t)+'</b><span class="d">'+P.esc(r.d)+'</span></button>'}
+  function draw(){var v=$('sel').value;
+    $('gs').innerHTML=C.map(function(g,n){if(v!==''&&+v!==n)return '';var k=v===''&&g.items.length>7?6:g.items.length;
+      return '<div class="g"><h3>'+P.esc(g.name)+'<span>'+g.items.length+'</span></h3><div class="cs">'+g.items.slice(0,k).map(function(r,i){return card(n,r,i)}).join('')+'</div>'+(k<g.items.length?'<div class="mo"><button type="button" class="btn" data-m="'+n+'">Show all '+g.items.length+' projects</button></div>':'')+'</div>'}).join('')}
+  $('sel').onchange=draw;draw();
+  $('gs').addEventListener('click',function(e){var c=e.target.closest('.c'),m=e.target.closest('[data-m]');
+    if(c)P.open(C[+c.getAttribute('data-g')].items,+c.getAttribute('data-i'));
+    else if(m){var n=+m.getAttribute('data-m'),b=m.closest('.g'),k=b.querySelectorAll('.c').length;b.querySelector('.cs').insertAdjacentHTML('beforeend',C[n].items.slice(k).map(function(r,i){return card(n,r,i+k)}).join(''));m.parentNode.remove();b.querySelectorAll('.c')[k].focus({preventScroll:true})}});
 })();
 </script>
 </body>
