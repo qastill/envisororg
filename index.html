@@ -282,7 +282,7 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
   <section class="num"><div class="in">
     <div><h2>Experience you can measure</h2><p class="sub">The combined project record of our experts, across generation, grid, efficiency and policy.</p></div>
     <dl id="st">
-      <div><dt>Projects</dt><dd>102</dd></div>
+      <div><dt>Projects</dt><dd>101</dd></div>
       <div><dt>Countries</dt><dd>10</dd></div>
       <div><dt>Solar PV</dt><dd>2.0<small>GWp</small></dd></div>
       <div><dt>Wind and hydro</dt><dd>4,013<small>MW</small></dd></div>
@@ -376,7 +376,7 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
 
   // Selected projects, matched by title in experts.js; each opens its detail
   var yrs=function(p){return esc(p.y.replace(/-/g,'\u2013'))};
-  var sel=[["Diesel-to-Renewables Pre-Feasibility Study, Sabu", "sabu"], ["HDV Operational Behaviour", "hdv"], ["Diesel-to-Renewables Pre-Feasibility Study, Rote", "rote"], ["Green Industrial Estate Framework", "industrial"], ["Sumatra-Java and Sumatra-Batam HVDC", "grid"], ["Floating PV 425 MWp", "floating-pv"], ["Investment Grade Audits", "audit-work"], ["MR OLTC Field Service", "transformer"], ["Low-Emission Growth", "policy"]].map(function(k){
+  var sel=[["Diesel-to-Renewables Pre-Feasibility Study, Sabu", "sabu"], ["HDV Operational Behaviour", "hdv"], ["Diesel-to-Renewables Pre-Feasibility Study, Rote", "rote"], ["Wind Farm 60 MW + BESS 13 MWh", "wind"], ["Sumatra-Java and Sumatra-Batam HVDC", "grid"], ["Floating PV 425 MWp", "floating-pv"], ["Investment Grade Audits", "audit-work"], ["MR OLTC Field Service", "transformer"], ["Low-Emission Growth", "policy"]].map(function(k){
     var r=all.filter(function(x){return x.p.t.indexOf(k[0])===0})[0];return r&&{p:r.p,team:r.team,img:'assets/media/prj-'+k[1]+'.webp'}}).filter(Boolean);
   $('gr').innerHTML=sel.map(function(r,i){var p=r.p;
     return '<button type="button" class="pj" data-i="'+i+'" aria-haspopup="dialog"><span class="vis" style="display:block"><img loading="lazy" src="'+r.img+'" alt="" width="1200" height="900"></span><em>'+yrs(p)+'</em><b>'+esc(p.t)+'</b><span class="by">View details</span></button>'}).join('');
