@@ -99,8 +99,10 @@ h2{font-family:var(--font-d);font-size:clamp(38px,4.4vw,60px);font-weight:500;li
 .mq{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
 .mq div{display:flex;width:max-content;animation:mq 70s linear infinite}
 .mq:hover div{animation-play-state:paused}
-.mq ul{display:flex}
-.mq li{font-family:var(--font-d);font-size:27px;font-weight:600;color:#47505F;white-space:nowrap;padding:0 clamp(22px,2.6vw,40px)}
+.mq ul{display:flex;align-items:center}
+.mq img{width:auto;max-width:none;display:block}
+.mq-t{margin-top:26px}.mq-t div{animation-direction:reverse}
+.mq li{font-family:var(--font-d);font-size:24px;font-weight:600;color:#47505F;white-space:nowrap;padding:0 clamp(22px,2.6vw,40px)}
 .mq small{font-family:var(--font-b);font-size:13px;font-weight:500}
 @keyframes mq{to{transform:translateX(-50%)}}
 
@@ -126,6 +128,46 @@ h2{font-family:var(--font-d);font-size:clamp(38px,4.4vw,60px);font-weight:500;li
 .pc:hover img{transform:scale(1.04)}
 .pc b{display:block;font-weight:600;line-height:1.3;margin-top:14px}
 .pc span{display:block;font-size:15px;line-height:1.4;color:var(--muted);margin-top:3px}
+
+/* Leadership */
+.ld{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,2vw,28px);margin-top:clamp(28px,3.6vw,48px)}
+.lc{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);border-radius:20px;overflow:hidden;color:#fff;background:radial-gradient(ellipse 90% 80% at 100% 0,#0B4FA8,transparent 75%),var(--navy)}
+.lc .ph{min-height:400px;background:#CBE8FB;overflow:hidden}
+.lc .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.lc .tx{padding:clamp(22px,2.2vw,34px);display:flex;flex-direction:column;align-items:flex-start}
+.lc .po{color:var(--champagne);font-weight:600;font-size:15px}
+.lc h3{font-family:var(--font-d);font-size:clamp(28px,2.5vw,36px);font-weight:600;line-height:1.1;margin:8px 0 12px}
+.lc p{font-size:16px;color:#D5DAE3;line-height:1.5}
+.lc ul{margin:16px 0 22px;padding-top:16px;border-top:1px solid rgba(255,255,255,.18);width:100%;font-size:15px;line-height:1.4;color:#D5DAE3;display:grid;gap:8px}
+.lc ul b{color:#fff;font-weight:600}
+.lc .lk{margin-top:auto;display:flex;flex-wrap:wrap;gap:4px 22px}
+.lc .lnk{border-color:var(--champagne)}.lc .lnk:hover{color:var(--champagne)}
+.xp{padding-top:clamp(56px,7vw,96px)}
+
+/* Project detail */
+.pj{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;width:100%;padding:0;background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.pj .by{display:block;font-size:15px;color:var(--gold-ink);font-weight:600;margin-top:8px}
+.pj .vis{position:relative}
+.dlg{width:min(1040px,calc(100vw - 32px));max-width:none;max-height:min(860px,calc(100dvh - 32px));margin:auto;padding:0;border:0;border-radius:20px;overflow:hidden;color:var(--ink);background:#fff}
+.dlg::backdrop{background:rgba(5,21,48,.72)}
+.dlg[open]{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);animation:dl .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes dl{from{opacity:0;transform:translateY(18px)}}
+.dlg .im{background:var(--navy);min-height:100%}.dlg .im img{width:100%;height:100%;object-fit:cover}
+.dlg .bd{padding:clamp(22px,3vw,40px);overflow:auto;max-height:inherit;overscroll-behavior:contain}
+.dlg .yr{color:var(--muted);font-size:15px;padding-right:52px;display:block}
+.dlg h2{font-family:var(--font-b);font-size:clamp(23px,2.2vw,30px);font-weight:600;letter-spacing:-.02em;line-height:1.2;margin:6px 0 18px;padding-right:40px}
+.dlg h3{font-size:16px;font-weight:600;margin:22px 0 10px}
+.dlg dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 22px;font-size:16px;line-height:1.45}
+.dlg dt{color:var(--muted)}
+.dlg .sco{display:grid;gap:8px;font-size:16px;line-height:1.5;padding-left:18px;list-style:disc}
+.dlg .tm{display:grid;gap:4px;margin:0 -10px}
+.dlg .tm a{display:flex;gap:14px;align-items:center;padding:8px 10px;border-radius:12px;font-size:15px;line-height:1.4;color:var(--muted)}
+.dlg .tm a:hover{background:var(--ivory)}
+.dlg .tm b{display:block;color:var(--ink);font-size:16px;font-weight:600}
+.dlg .tm i{width:52px;height:52px;border-radius:50%;overflow:hidden;flex-shrink:0;background:#E0EFFA;display:grid;place-items:center;font-style:normal;font-weight:600;color:var(--gold-ink)}
+.dlg .tm img{width:100%;height:100%;object-fit:cover}
+.dlg .cl{position:absolute;top:14px;right:14px;z-index:1;width:44px;height:44px;border:0;border-radius:50%;background:var(--ivory);color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
+.dlg .cl:hover{background:#D9EAF8}
 
 /* Projects */
 .prj{padding:var(--sec) var(--gut)}
@@ -167,7 +209,15 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
   .gr{grid-template-columns:1fr 1fr}
   header{height:72px}.logo img{height:40px}
 }
+@media(max-width:1180px){.ld{grid-template-columns:1fr}}
+@media(max-width:760px){
+  .dlg[open]{display:block;overflow:auto}
+  .dlg .im{min-height:0;aspect-ratio:16/9}.dlg .bd{overflow:visible;max-height:none}
+  .dlg .cl{position:fixed;top:28px;right:28px}
+}
 @media(max-width:560px){
+  .lc{grid-template-columns:1fr}.lc .ph{min-height:0;aspect-ratio:1/1}
+  .dlg dl{grid-template-columns:1fr;gap:0}.dlg dd{margin-bottom:10px}
   .ft{grid-template-columns:1fr}
   .gr{gap:28px 16px}
   .pg{grid-auto-columns:62%}
@@ -199,7 +249,7 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
 
   <section class="say"><div class="in">
     <p>From a single home to an industrial plant, Envisor connects you with the right practitioner.</p>
-    <div class="cta"><a class="btn btn-g" href="advisor.html">Meet the experts</a><a class="btn btn-o" href="Envisor-Company-Profile.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Company Profile</a></div>
+    <div class="cta"><a class="btn btn-g" href="advisor.html">Meet the experts</a></div>
   </div></section>
 
   <section class="svc" id="services"><div class="in">
@@ -225,13 +275,14 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
 
   <section class="org" aria-label="Organisations our experts have worked with">
     <p>Our experts have worked with</p>
-    <div class="mq"><div><ul><li>PLN</li><li>Pertamina</li><li>Akuo Energy</li><li>Ministry of Energy &amp; Mineral Resources</li><li>Ministry of Finance</li><li>JICA</li><li>Institut Teknologi Bandung</li><li>Universitas Gadjah Mada</li><li>Reinhausen</li><li>Huaming Power</li><li>Chevron</li><li>WRI Indonesia</li><li>Tetra Tech</li><li>UNIDO</li><li>GIZ</li><li>WWF</li><li>FAO</li><li>EU SWITCH-Asia</li><li>CAPRED</li><li>Geres</li><li>Department of Energy <small>Philippines</small></li><li>NEA <small>Philippines</small></li><li>Curtin University</li><li>KEPCO KINGS</li><li>Sintra Power</li></ul><ul aria-hidden="true"><li>PLN</li><li>Pertamina</li><li>Akuo Energy</li><li>Ministry of Energy &amp; Mineral Resources</li><li>Ministry of Finance</li><li>JICA</li><li>Institut Teknologi Bandung</li><li>Universitas Gadjah Mada</li><li>Reinhausen</li><li>Huaming Power</li><li>Chevron</li><li>WRI Indonesia</li><li>Tetra Tech</li><li>UNIDO</li><li>GIZ</li><li>WWF</li><li>FAO</li><li>EU SWITCH-Asia</li><li>CAPRED</li><li>Geres</li><li>Department of Energy <small>Philippines</small></li><li>NEA <small>Philippines</small></li><li>Curtin University</li><li>KEPCO KINGS</li><li>Sintra Power</li></ul></div></div>
+    <div class="mq"><div><ul><li><img src="assets/partners/pln.webp" alt="PLN" style="height:66px"></li><li><img src="assets/partners/iesr.webp" alt="IESR, Institute for Essential Services Reform" style="height:46px"></li><li><img src="assets/partners/pertamina.svg" alt="Pertamina" style="height:42px"></li><li><img src="assets/partners/esdm.webp" alt="Ministry of Energy and Mineral Resources" style="height:66px"></li><li><img src="assets/partners/kemenkeu.webp" alt="Ministry of Finance" style="height:66px"></li><li><img src="assets/partners/giz.svg" alt="GIZ" style="height:46px"></li><li><img src="assets/partners/jica.svg" alt="JICA" style="height:46px"></li><li><img src="assets/partners/akuo.svg" alt="Akuo Energy" style="height:50px"></li><li><img src="assets/partners/mr.svg" alt="Maschinenfabrik Reinhausen" style="height:46px"></li><li><img src="assets/partners/wri.svg" alt="World Resources Institute" style="height:46px"></li><li><img src="assets/partners/itb.webp" alt="Institut Teknologi Bandung" style="height:66px"></li><li><img src="assets/partners/ugm.webp" alt="Universitas Gadjah Mada" style="height:66px"></li><li><img src="assets/partners/tetra-tech.svg" alt="Tetra Tech" style="height:36px"></li><li><img src="assets/partners/curtin.webp" alt="Curtin University" style="height:44px"></li></ul><ul aria-hidden="true"><li><img src="assets/partners/pln.webp" alt="" style="height:66px"></li><li><img src="assets/partners/iesr.webp" alt="" style="height:46px"></li><li><img src="assets/partners/pertamina.svg" alt="" style="height:42px"></li><li><img src="assets/partners/esdm.webp" alt="" style="height:66px"></li><li><img src="assets/partners/kemenkeu.webp" alt="" style="height:66px"></li><li><img src="assets/partners/giz.svg" alt="" style="height:46px"></li><li><img src="assets/partners/jica.svg" alt="" style="height:46px"></li><li><img src="assets/partners/akuo.svg" alt="" style="height:50px"></li><li><img src="assets/partners/mr.svg" alt="" style="height:46px"></li><li><img src="assets/partners/wri.svg" alt="" style="height:46px"></li><li><img src="assets/partners/itb.webp" alt="" style="height:66px"></li><li><img src="assets/partners/ugm.webp" alt="" style="height:66px"></li><li><img src="assets/partners/tetra-tech.svg" alt="" style="height:36px"></li><li><img src="assets/partners/curtin.webp" alt="" style="height:44px"></li></ul></div></div>
+    <div class="mq mq-t"><div><ul><li>Huaming Power</li><li>Chevron</li><li>UNIDO</li><li>WWF</li><li>FAO</li><li>EU SWITCH-Asia</li><li>CAPRED</li><li>Geres</li><li>Department of Energy <small>Philippines</small></li><li>NEA <small>Philippines</small></li><li>KEPCO KINGS</li><li>Sintra Power</li></ul><ul aria-hidden="true"><li>Huaming Power</li><li>Chevron</li><li>UNIDO</li><li>WWF</li><li>FAO</li><li>EU SWITCH-Asia</li><li>CAPRED</li><li>Geres</li><li>Department of Energy <small>Philippines</small></li><li>NEA <small>Philippines</small></li><li>KEPCO KINGS</li><li>Sintra Power</li></ul></div></div>
   </section>
 
   <section class="num"><div class="in">
     <div><h2>Experience you can measure</h2><p class="sub">The combined project record of our experts, across generation, grid, efficiency and policy.</p></div>
     <dl id="st">
-      <div><dt>Projects</dt><dd>98</dd></div>
+      <div><dt>Projects</dt><dd>102</dd></div>
       <div><dt>Countries</dt><dd>10</dd></div>
       <div><dt>Solar PV</dt><dd>2.0<small>GWp</small></dd></div>
       <div><dt>Wind and hydro</dt><dd>4,013<small>MW</small></dd></div>
@@ -239,12 +290,17 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
   </div></section>
 
   <section class="ppl"><div class="in">
-    <div class="hd"><div><h2>The people you will work with</h2><p>Practitioners from Indonesia, Malaysia, the Philippines and Cambodia.</p></div><a class="btn btn-n" href="advisor.html">All experts</a></div>
+    <h2>Our leadership</h2>
+    <div class="ld" id="ld"></div>
+  </div></section>
+
+  <section class="ppl xp"><div class="in">
+    <div class="hd"><div><h2>Our experts</h2><p>Practitioners from Indonesia, Malaysia, the Philippines and Cambodia.</p></div><a class="btn btn-n" href="advisor.html">All experts</a></div>
     <div class="pg" id="pg" tabindex="0" role="group" aria-label="Experts"></div>
   </div></section>
 
   <section class="prj"><div class="in">
-    <div class="side"><h2>Selected projects</h2><p>Work our experts have carried out, from grid planning to energy audits.</p><a class="btn btn-n" href="portfolio.html">View all projects</a></div>
+    <div class="side"><h2>Selected projects</h2><p>From island microgrids to national grid planning. Select a project for its scope and the experts behind it.</p><a class="btn btn-n" href="portfolio.html">View all projects</a></div>
     <div class="gr" id="gr"></div>
   </div></section>
 </main>
@@ -256,12 +312,14 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
       <div><h2>Explore</h2><ul>
         <li><a href="home.html">Energy Audit: Homes</a></li><li><a href="industries.html">Energy Audit: Industry</a></li><li><a href="advisor.html">Experts</a></li><li><a href="portfolio.html">Projects</a></li></ul></div>
       <div><h2>Contact</h2><ul>
-        <li><a href="https://wa.me/6285121532407" target="_blank" rel="noopener">+62 851-2153-2407</a></li><li><a href="mailto:hello@envisorai.com">hello@envisorai.com</a></li></ul>
+        <li><a href="https://wa.me/6285121532407" target="_blank" rel="noopener">+62 851-2153-2407</a></li><li><a href="mailto:qashtalani.haramaini@envisor.org">qashtalani.haramaini@envisor.org</a></li></ul>
         <a class="btn btn-o" href="Envisor-Company-Profile.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Company Profile</a></div>
     </div>
-    <div class="fb">&copy; 2026 Envisor Group<details><summary>Footage credits</summary><p>Illustrative stock footage from Pexels, not Envisor project sites: <a href="https://www.pexels.com/video/35440558/" target="_blank" rel="noopener">Tom Schönmann</a>, <a href="https://www.pexels.com/video/7134472/" target="_blank" rel="noopener">Rhys Abel</a>, <a href="https://www.pexels.com/video/32475814/" target="_blank" rel="noopener">Toàn BDS</a>, <a href="https://www.pexels.com/video/28886877/" target="_blank" rel="noopener">ranjeet</a>, <a href="https://www.pexels.com/video/8135792/" target="_blank" rel="noopener">Antoni Shkraba</a>, <a href="https://www.pexels.com/video/5762400/" target="_blank" rel="noopener">RDNE Stock project</a>, <a href="https://www.pexels.com/video/7796797/" target="_blank" rel="noopener">Edouard Matte</a>, <a href="https://www.pexels.com/video/36167827/" target="_blank" rel="noopener">Mumtaz Niazi</a>, <a href="https://www.pexels.com/video/10008388/" target="_blank" rel="noopener">Andrey Kirievskiy</a>, <a href="https://www.pexels.com/video/32088352/" target="_blank" rel="noopener">ttudays</a>, <a href="https://www.pexels.com/video/32966305/" target="_blank" rel="noopener">Jakub Zerdzicki</a>, <a href="https://www.pexels.com/video/36498924/" target="_blank" rel="noopener">Gylfi Gylfason</a>, <a href="https://www.pexels.com/video/30556132/" target="_blank" rel="noopener">AK Goldenesia</a>.</p></details></div>
+    <div class="fb">&copy; 2026 Envisor Group<details><summary>Footage credits</summary><p>Illustrative stock footage from Pexels, not Envisor project sites: <a href="https://www.pexels.com/video/35440558/" target="_blank" rel="noopener">Tom Schönmann</a>, <a href="https://www.pexels.com/video/7134472/" target="_blank" rel="noopener">Rhys Abel</a>, <a href="https://www.pexels.com/video/32475814/" target="_blank" rel="noopener">Toàn BDS</a>, <a href="https://www.pexels.com/video/28886877/" target="_blank" rel="noopener">ranjeet</a>, <a href="https://www.pexels.com/video/8135791/" target="_blank" rel="noopener">Antoni Shkraba</a>, <a href="https://www.pexels.com/video/8141243/" target="_blank" rel="noopener">Alena Darmel</a>, <a href="https://www.pexels.com/video/2231801/" target="_blank" rel="noopener">Tom Fisk</a>, <a href="https://www.pexels.com/video/4715165/" target="_blank" rel="noopener">ArtHouse Studio</a>, <a href="https://www.pexels.com/video/17779880/" target="_blank" rel="noopener">Andriall</a>, <a href="https://www.pexels.com/video/34788650/" target="_blank" rel="noopener">Toàn BDS (industrial park)</a>, <a href="https://www.pexels.com/video/5762400/" target="_blank" rel="noopener">RDNE Stock project</a>, <a href="https://www.pexels.com/video/7796797/" target="_blank" rel="noopener">Edouard Matte</a>, <a href="https://www.pexels.com/video/36167827/" target="_blank" rel="noopener">Mumtaz Niazi</a>, <a href="https://www.pexels.com/video/10008388/" target="_blank" rel="noopener">Andrey Kirievskiy</a>, <a href="https://www.pexels.com/video/32088352/" target="_blank" rel="noopener">ttudays</a>, <a href="https://www.pexels.com/video/32966305/" target="_blank" rel="noopener">Jakub Zerdzicki</a>, <a href="https://www.pexels.com/video/36498924/" target="_blank" rel="noopener">Gylfi Gylfason</a>, <a href="https://www.pexels.com/video/30556132/" target="_blank" rel="noopener">AK Goldenesia</a>.</p></details></div>
   </div>
 </footer>
+
+<dialog class="dlg" id="dlg" aria-labelledby="dt"></dialog>
 
 <div class="mnav" id="mn" role="dialog" aria-modal="true" aria-label="Menu">
   <button class="mnav-x" id="mx" aria-label="Close menu">&times;</button>
@@ -300,20 +358,38 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
   new IntersectionObserver(function(e){e.forEach(function(x){seen[x.target===hv?'h':'p']=x.isIntersecting});play()},{threshold:.15}).observe(hv);
   new IntersectionObserver(function(e){seen.p=e[e.length-1].isIntersecting;play()},{threshold:.15}).observe($('pnl'));
 
-  // Experts
-  $('pg').innerHTML=EXPERT_ORDER.slice().sort(function(a,b){return (EXPERTS[b].pos?1:0)-(EXPERTS[a].pos?1:0)}).map(function(id){var e=EXPERTS[id];
-    return '<a class="pc" href="expert.html?id='+id+'"><div class="ph">'+(e.img?'<img loading="lazy" src="'+esc(e.img)+'" alt="" width="640" height="640">':esc(e.ini||''))+'</div><b>'+esc(e.short||e.name)+'</b><span>'+esc(e.card||'')+'</span></a>'}).join('');
+  // Leadership (experts with a firm position), then everyone else
+  function face(e){return e.img?'<img loading="lazy" src="'+esc(e.img)+'" alt="" width="640" height="640">':esc(e.ini||'')}
+  var mail={qh:'qashtalani.haramaini@envisor.org'};
+  $('ld').innerHTML=EXPERT_ORDER.filter(function(id){return EXPERTS[id].pos}).map(function(id){var e=EXPERTS[id];
+    return '<article class="lc"><div class="ph">'+face(e)+'</div><div class="tx"><span class="po">'+esc(e.pos)+'</span><h3>'+esc(e.short)+'</h3><p>'+esc(e.brief)+'</p><ul>'
+      +(id==='qh'?[0,3,4]:[0,1,4]).map(function(i){return e.credentials[i]}).filter(Boolean).map(function(c){return '<li><b>'+esc(c.k)+'</b><br>'+esc(c.v)+'</li>'}).join('')+'</ul><div class="lk"><a class="lnk" href="expert.html?id='+id+'">View full CV</a>'
+      +(mail[id]?'<a class="lnk" href="mailto:'+mail[id]+'">Email</a>':'')+'</div></div></article>'}).join('');
+  $('pg').innerHTML=EXPERT_ORDER.filter(function(id){return !EXPERTS[id].pos}).map(function(id){var e=EXPERTS[id];
+    return '<a class="pc" href="expert.html?id='+id+'"><div class="ph">'+face(e)+'</div><b>'+esc(e.short||e.name)+'</b><span>'+esc(e.card||'')+'</span></a>'}).join('');
 
   // Track record, same method as portfolio.html
-  var all=[];EXPERT_ORDER.forEach(function(id){(EXPERTS[id].projects||[]).forEach(function(p){all.push(p)})});
-  var pv=0,mw=0;all.forEach(function(p){pv+=p.pv||0;mw+=p.mw||0});
+  var all=[];EXPERT_ORDER.forEach(function(id){(EXPERTS[id].projects||[]).forEach(function(p){all.push({p:p,team:p.team||[[id,p.role]]})})});
+  var pv=0,mw=0;all.forEach(function(r){pv+=r.p.pv||0;mw+=r.p.mw||0});
   var dd=$('st').querySelectorAll('dd');
   dd[0].textContent=all.length;dd[2].firstChild.data=(pv/1000).toFixed(1);dd[3].firstChild.data=Math.round(mw).toLocaleString('en');
 
-  // Selected projects, matched by title in experts.js
-  $('gr').innerHTML=[["Sumatra-Java and Sumatra-Batam HVDC", "grid"], ["Floating PV 425 MWp", "floating-pv"], ["Investment Grade Audits", "audit-work"], ["Hybrid PV 100 MWp", "battery"], ["MR OLTC Field Service", "transformer"], ["Low-Emission Growth", "policy"]].map(function(k){
-    var p=all.filter(function(x){return x.t.indexOf(k[0])===0})[0];if(!p)return '';
-    return '<a class="pj" href="portfolio.html"><div class="vis"><img loading="lazy" src="assets/media/prj-'+k[1]+'.webp" alt="" width="840" height="630"></div><em>'+esc(p.y.replace(/-/g,'\u2013'))+'</em><b>'+esc(p.t)+'</b></a>'}).join('');
+  // Selected projects, matched by title in experts.js; each opens its detail
+  var yrs=function(p){return esc(p.y.replace(/-/g,'\u2013'))};
+  var sel=[["Diesel-to-Renewables Pre-Feasibility Study, Sabu", "sabu"], ["HDV Operational Behaviour", "hdv"], ["Diesel-to-Renewables Pre-Feasibility Study, Rote", "rote"], ["Green Industrial Estate Framework", "industrial"], ["Sumatra-Java and Sumatra-Batam HVDC", "grid"], ["Floating PV 425 MWp", "floating-pv"], ["Investment Grade Audits", "audit-work"], ["MR OLTC Field Service", "transformer"], ["Low-Emission Growth", "policy"]].map(function(k){
+    var r=all.filter(function(x){return x.p.t.indexOf(k[0])===0})[0];return r&&{p:r.p,team:r.team,img:'assets/media/prj-'+k[1]+'.webp'}}).filter(Boolean);
+  $('gr').innerHTML=sel.map(function(r,i){var p=r.p;
+    return '<button type="button" class="pj" data-i="'+i+'" aria-haspopup="dialog"><span class="vis" style="display:block"><img loading="lazy" src="'+r.img+'" alt="" width="1200" height="900"></span><em>'+yrs(p)+'</em><b>'+esc(p.t)+'</b><span class="by">View details</span></button>'}).join('');
+  var dlg=$('dlg');
+  function row(k,v){return v?'<dt>'+k+'</dt><dd>'+esc(v)+'</dd>':''}
+  $('gr').addEventListener('click',function(ev){var b=ev.target.closest('.pj');if(!b)return;var r=sel[+b.getAttribute('data-i')],p=r.p;
+    dlg.innerHTML='<button class="cl" type="button" aria-label="Close project">&times;</button><div class="im"><img src="'+r.img+'" alt=""></div><div class="bd" tabindex="0"><span class="yr">'+yrs(p)+'</span><h2 id="dt">'+esc(p.t)+'</h2><dl>'
+      +row('Client',p.client)+row('Location',p.loc)+row('Organisation',p.org)+row('Technology',(p.tech||[]).join(', '))+'</dl>'
+      +'<h3>Scope of work</h3><ul class="sco">'+(p.scope||[p.d]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'
+      +'<h3>Carried out by</h3><div class="tm">'+r.team.map(function(m){var e=EXPERTS[m[0]];return '<a href="expert.html?id='+m[0]+'"><i>'+face(e)+'</i><span><b>'+esc(e.short)+'</b>'+esc(m[1]||e.card)+'</span></a>'}).join('')+'</div></div>';
+    dlg.showModal();document.documentElement.style.overflow='hidden';dlg.scrollTop=0});
+  dlg.addEventListener('close',function(){document.documentElement.style.overflow=''});
+  dlg.addEventListener('click',function(ev){if(ev.target===dlg||ev.target.closest('.cl'))dlg.close()});
 })();
 </script>
 </body>

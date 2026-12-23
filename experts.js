@@ -45,7 +45,13 @@ window.EXPERTS = {
       '8+ publications (IEEE / IOP / Elsevier) on smart metering, solar PV and load forecasting',
       'Speaker at international conferences in Kuala Lumpur, Bali, Istanbul and Nagoya'
     ],
-    tags: ['Power Systems', 'Distribution & Losses', 'Renewable Energy', 'Energy Policy', 'Data Analytics', 'Smart Grid', 'Energy Efficiency', 'Power Quality']
+    tags: ['Power Systems', 'Distribution & Losses', 'Renewable Energy', 'Energy Policy', 'Data Analytics', 'Smart Grid', 'Energy Efficiency', 'Power Quality'],
+    projects: [
+      {"t": "HDV Operational Behaviour Survey and National Truck Depot & Substation Mapping", "loc": "Indonesia", "y": "2026", "cat": "Grid, Metering & Analytics", "img": "hdv", "role": "Team Leader", "org": "Envisor", "client": "Institute for Essential Services Reform (IESR)", "tech": ["Heavy-duty vehicles", "Truck telematics", "Depot charging", "GIS mapping"], "scope": ["Survey of how heavy-duty trucks operate in practice, across several freight use cases.", "National mapping of truck depots against the grid substations that could supply them.", "Assessment of depot charging needs and grid readiness for truck electrification."], "team": [["qh", "Team Leader"], ["rm", "Deputy Team Leader"]]},
+      {"t": "Diesel-to-Renewables Pre-Feasibility Study, Sabu Raijua", "loc": "Sabu Raijua, East Nusa Tenggara, Indonesia", "y": "2026-2027 (ongoing)", "cat": "Hybrid & BESS", "img": "sabu", "role": "Team Leader, Power Systems & Energy Economics", "org": "CV Trafohaus Service (Envisor)", "client": "Institute for Essential Services Reform (IESR)", "tech": ["Solar PV", "BESS", "Diesel hybrid", "Island grids"], "scope": ["Baseline of the island power system and electricity demand projections.", "Solar resource and site screening, with solar PV and battery configuration options.", "Grid integration, economic, financial and business-model analysis.", "Stakeholder consultation, recommendations and an implementation roadmap."], "team": [["qh", "Team Leader, Power Systems & Energy Economics"], ["ca", "Deputy Team Leader, Solar PV, BESS & Hybrid Systems"], ["rm", "Project Manager, Electrical Equipment & Field Work"]]},
+      {"t": "Diesel-to-Renewables Pre-Feasibility Study, Rote Ndao", "loc": "Rote Ndao, East Nusa Tenggara, Indonesia", "y": "2026-2027 (ongoing)", "cat": "Hybrid & BESS", "img": "rote", "role": "Team Leader, Power Systems & Energy Economics", "org": "CV Trafohaus Service (Envisor)", "client": "Institute for Essential Services Reform (IESR)", "tech": ["Solar PV", "BESS", "Diesel hybrid", "Island grids"], "scope": ["Baseline and demand projections for the Rote and Ndao island power systems.", "Solar resource and site screening, with solar PV and battery configuration options.", "Grid integration, economic, financial and business-model analysis.", "Stakeholder consultation, recommendations and an implementation roadmap."], "team": [["qh", "Team Leader, Power Systems & Energy Economics"], ["ca", "Deputy Team Leader, Solar PV, BESS & Hybrid Systems"], ["rm", "Project Manager, Electrical Equipment & Field Work"]]},
+      {"t": "Green Industrial Estate Framework (GIEF) Training Modules", "loc": "Indonesia", "y": "2026-2027 (ongoing)", "cat": "Policy, Regulation & ESG", "img": "industrial", "role": "Consultant", "org": "Envisor", "client": "Institute for Essential Services Reform (IESR)", "tech": ["Industrial decarbonisation", "Green industrial estates", "Capacity building"], "scope": ["Development of training modules on green industrial estates.", "Learning materials for industrial estate managers."], "team": [["qh", "Consultant"]]}
+    ]
   },
 
   da: {
@@ -860,3 +866,15 @@ window.EXPERTS = {
   }
 };
 window.EXPERT_ORDER = ['qh', 'da', 'fn', 'rm', 'dh', 'ca', 'ma', 'am', 'yg', 'ab', 'nz', 'pp', 'ea'];
+
+// Projects shown on one expert's CV: their own, plus shared projects that name them in `team`.
+window.expertProjects = function (id) {
+  var out = [];
+  EXPERT_ORDER.forEach(function (o) {
+    if (o === id) return;
+    (EXPERTS[o].projects || []).forEach(function (p) {
+      (p.team || []).forEach(function (m) { if (m[0] === id) { var c = Object.assign({}, p); c.role = m[1]; out.push(c); } });
+    });
+  });
+  return out.concat(EXPERTS[id].projects || []);
+};
