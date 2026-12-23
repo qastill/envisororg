@@ -271,7 +271,7 @@ footer{margin:clamp(8px,1vw,16px) clamp(8px,1vw,16px) clamp(8px,1vw,16px);border
   new IntersectionObserver(function(e){e.forEach(function(x){seen[x.target===hv?'h':'p']=x.isIntersecting});play()},{threshold:.15}).observe(hv);
   new IntersectionObserver(function(e){seen.p=e[e.length-1].isIntersecting;play()},{threshold:.15}).observe($('pnl'));
 
-  Projects.slides($('prj'),Projects.selected,{team:true});
+  Projects.slides($('prj'),Projects.picked,{team:true,round:7});
 })();
 </script>
 </body>

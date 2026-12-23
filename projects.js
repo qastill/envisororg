@@ -127,6 +127,10 @@
     return out;
   })();
 
+  // Homepage: one project from each group per round, with storage and solar kept apart
+  var picked = [];
+  [0, 1, 2, 3].forEach(function (i) { [0, 3, 1, 6, 2, 4, 5].forEach(function (g) { var r = selected[g].items[i]; if (r) picked.push({ r: r, field: selected[g].name }); }); });
+
   var calm = matchMedia('(prefers-reduced-motion: reduce)').matches, small = innerWidth < 800;
   var lean = calm || !!(navigator.connection && navigator.connection.saveData);
   function still(k, t) { return 'assets/projects/' + k + (t ? '-t' : '') + '.webp'; }
@@ -180,40 +184,33 @@
   }
 
   /* ---------- Slideshow: one project at a time over its footage ----------
-     groups: [{name, items}] shows the names on top as buttons.
-     opt.mixed: rows of {r, field} play as one run, without the buttons. */
-  function slides(box, groups, opt) {
-    var flat = [], mix = opt.mixed, round = 12;
-    if (mix) for (groups = []; groups.length * round < mix.length;) groups.push({ items: mix.slice(groups.length * round, (groups.length + 1) * round).map(function (m) { return m.r; }) });
-    groups.forEach(function (g, n) { g.items.forEach(function (r, i) { flat.push({ r: r, g: n, i: i }); }); });
+     rows: {r, field}, played as one run in rounds of opt.round (one progress bar each). */
+  function slides(box, rows, opt) {
+    var round = opt.round || 12, projects = rows.map(function (x) { return x.r; });
     var I = function (d) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>'; };
-    box.innerHTML = (mix ? '' : '<div class="chips" role="group" aria-label="Project categories">' + groups.map(function (g, n) { return '<button type="button" data-g="' + n + '">' + esc(g.name) + ' <small>' + g.items.length + '</small></button>'; }).join('') + '</div>')
-      + '<div class="sld" role="group" aria-roledescription="carousel" aria-label="Projects"><div class="vs"><video muted playsinline loop aria-hidden="true" tabindex="-1"></video><video muted playsinline loop aria-hidden="true" tabindex="-1"></video></div>'
+    box.innerHTML = '<div class="sld" role="group" aria-roledescription="carousel" aria-label="Projects"><div class="vs"><video muted playsinline loop aria-hidden="true" tabindex="-1"></video><video muted playsinline loop aria-hidden="true" tabindex="-1"></video></div>'
       + '<div class="tx"></div><div class="ctl"><div class="bars"></div><span class="cn"></span><div class="ar">'
       + '<button type="button" class="pp" aria-label="Pause slides"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>'
       + '<button type="button" data-s="-1" aria-label="Previous project">' + I('M15 5l-7 7 7 7') + '</button><button type="button" data-s="1" aria-label="Next project">' + I('M9 5l7 7-7 7') + '</button></div></div></div>';
-    var q = function (s) { return box.querySelector(s); }, sld = q('.sld'), tx = q('.tx'), bars = q('.bars'), cn = q('.cn'), chips = q('.chips'), vs = sld.querySelectorAll('video');
+    var q = function (s) { return box.querySelector(s); }, sld = q('.sld'), tx = q('.tx'), bars = q('.bars'), cn = q('.cn'), vs = sld.querySelectorAll('video');
     var cur = -1, top = 0, holds = { off: true }, stop = calm, ahead;
 
     function set(v, k) { if (v.k === k) return; v.k = k; v.poster = still(k); if (lean) { v.removeAttribute('src'); return; } v.src = clip(k); }
     function go() { if (!lean) { if (stop || holds.off || holds.dlg) vs[top].pause(); else run(vs[top]); } }
     function to(n) {
-      n = (n + flat.length) % flat.length; if (n === cur) return;
-      var s = flat[n], g = groups[s.g], r = s.r, p = r.p, fresh = cur < 0 || flat[cur].g !== s.g; cur = n;
+      n = (n + rows.length) % rows.length; if (n === cur) return;
+      var from = n - n % round, batch = projects.slice(from, from + round), r = projects[n], p = r.p, fresh = cur < 0 || cur - cur % round !== from; cur = n;
       if (vs[top].k !== r.v) { top = 1 - top; set(vs[top], r.v); if (!lean && vs[top].readyState) vs[top].currentTime = 0; vs[top].classList.add('on'); vs[1 - top].classList.remove('on'); }
       go();
-      clearTimeout(ahead); ahead = setTimeout(function () { vs[1 - top].pause(); if (!holds.off) set(vs[1 - top], flat[(cur + 1) % flat.length].r.v); }, 1300);
-      tx.innerHTML = '<div class="tl"><p class="mt">' + (mix ? '<b>' + esc(mix[cur].field) + '</b>' : '') + dash(p.loc) + ', ' + dash(p.y) + '</p><h3>' + esc(p.t) + '</h3><p>' + esc(r.d) + '</p><button type="button" class="btn btn-o" data-o aria-haspopup="dialog">View details</button></div>'
+      clearTimeout(ahead); ahead = setTimeout(function () { vs[1 - top].pause(); if (!holds.off) set(vs[1 - top], projects[(cur + 1) % rows.length].v); }, 1300);
+      tx.innerHTML = '<div class="tl"><p class="mt">' + '<b>' + esc(rows[n].field) + '</b>' + dash(p.loc) + ', ' + dash(p.y) + '</p><h3>' + esc(p.t) + '</h3><p>' + esc(r.d) + '</p><button type="button" class="btn btn-o" data-o aria-haspopup="dialog">View details</button></div>'
         + (opt.facts ? '<dl>' + row('Client', p.client) + row('Capacity', size(p)) + row('Technology', (p.tech || []).slice(0, 4).join(', ')) + row('Our role', p.role) + '</dl>' : '');
       if (fresh) {
-        bars.innerHTML = g.items.map(function (x, i) { return '<button type="button" data-n="' + i + '" aria-label="' + esc(x.p.t) + '"><span><i></i></span></button>'; }).join('');
-        if (chips) [].forEach.call(chips.children, function (c, i) { c.setAttribute('aria-pressed', i === s.g); });
-        var c = chips && chips.children[s.g]; if (c) chips.scrollTo({ left: c.offsetLeft - parseFloat(getComputedStyle(chips).paddingLeft), behavior: calm ? 'auto' : 'smooth' });
+        bars.innerHTML = batch.map(function (x, i) { return '<button type="button" data-n="' + i + '" aria-label="' + esc(x.p.t) + '"><span><i></i></span></button>'; }).join('');
       }
-      [].forEach.call(bars.children, function (b, i) { b.className = i < s.i ? 'done' : i === s.i ? 'on' : ''; if (i === s.i) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
-      cn.textContent = mix ? (cur + 1) + ' / ' + flat.length : (s.i + 1) + ' / ' + g.items.length;
+      [].forEach.call(bars.children, function (b, i) { b.className = i < n - from ? 'done' : i === n - from ? 'on' : ''; if (i === n - from) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+      cn.textContent = (n + 1) + ' / ' + rows.length;
     }
-    function first(g) { for (var i = 0; i < flat.length; i++) if (flat[i].g === g) return i; }
     function hold(k, v) { holds[k] = v; sld.classList.toggle('hold', Object.keys(holds).some(function (x) { return holds[x]; })); go(); }
     function pause(v) { stop = v; sld.classList.toggle('still', v); q('.pp').setAttribute('aria-label', v ? 'Play slides' : 'Pause slides'); go(); }
 
@@ -222,10 +219,9 @@
     bars.addEventListener('animationend', function () { to(cur + 1); });
     box.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
-      if (b.hasAttribute('data-g')) { to(first(+b.getAttribute('data-g'))); }
-      else if (b.hasAttribute('data-n')) to(first(flat[cur].g) + +b.getAttribute('data-n'));
+      if (b.hasAttribute('data-n')) to(cur - cur % round + +b.getAttribute('data-n'));
       else if (b.hasAttribute('data-s')) to(cur + +b.getAttribute('data-s'));
-      else if (b.hasAttribute('data-o')) { onDlg = function (v) { hold('dlg', v); if (!v) { hold('foc', false); hold('ptr', false); } }; if (mix) open(mix.map(function (m) { return m.r; }), cur, opt.team); else open(groups[flat[cur].g].items, flat[cur].i, opt.team); }
+      else if (b.hasAttribute('data-o')) { onDlg = function (v) { hold('dlg', v); if (!v) { hold('foc', false); hold('ptr', false); } }; open(projects, cur, opt.team); }
       else if (b.classList.contains('pp')) pause(!stop);
     });
     tx.addEventListener('pointerover', function (e) { if (e.pointerType === 'mouse') hold('ptr', !!e.target.closest('.tl,dl')); });
@@ -240,5 +236,5 @@
     sld.classList.add('hold'); if (calm) pause(true);
   }
 
-  window.Projects = { all: all, selected: selected, categories: categories, mixed: mixed, slides: slides, open: open, still: still, size: size, esc: esc, dash: dash };
+  window.Projects = { all: all, picked: picked, categories: categories, mixed: mixed, slides: slides, open: open, still: still, size: size, esc: esc, dash: dash };
 })();

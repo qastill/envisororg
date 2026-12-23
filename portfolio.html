@@ -189,7 +189,7 @@ footer{margin:clamp(8px,1vw,16px) clamp(8px,1vw,16px) clamp(8px,1vw,16px);border
     String(r.p.loc).split(/,|&/).forEach(function(l){var m=l.match(/New Zealand|China|Malaysia|Australia|Taiwan|United States|Switzerland|Cambodia|Philippines/);if(m)land[m[0]]=1;else if(!/remote/i.test(l))land.Indonesia=1})});
   $('sum').textContent=P.all.length+' projects in '+Object.keys(land).length+' countries, with '+(pv/1000).toFixed(1)+' GWp of solar and '+Math.round(wh)+' MWh of storage among them.';
 
-  P.slides($('prj'),null,{facts:true,mixed:P.mixed});
+  P.slides($('prj'),P.mixed,{facts:true});
 
   // The full list: six per category until opened, or one category in full
   $('sel').innerHTML='<option value="">All categories ('+P.all.length+')</option>'+C.map(function(g,i){return '<option value="'+i+'">'+P.esc(g.name)+' ('+g.items.length+')</option>'}).join('');
