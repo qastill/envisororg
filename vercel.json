@@ -21,6 +21,11 @@
       "source": "/academy",
       "destination": "https://electraacademy.com",
       "permanent": false
+    },
+    {
+      "source": "/maps",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }

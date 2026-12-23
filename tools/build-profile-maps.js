@@ -24,7 +24,7 @@ function build(file, world, W, H, bbox, hi, opts) {
 }
 const w50 = require('world-atlas/countries-50m.json'), w110 = require('world-atlas/countries-110m.json');
 build('map-sea.svg', w50, 1000, 560, [92, -12, 142, 22], ['Indonesia', 'Malaysia', 'Philippines', 'Cambodia'],
-  { sea: '#F7F3EA', land: '#E4DCCB', hi: '#D8C69C', stroke: '#FBF8F2', sw: 0.8 });
+  { sea: '#F2F7FD', land: '#D3E2F0', hi: '#B5DBF2', stroke: '#FAFCFF', sw: 0.8 });
 build('map-world.svg', w110, 1000, 460, null,
   ['Indonesia', 'Malaysia', 'Philippines', 'Cambodia', 'Australia', 'Taiwan', 'China', 'New Zealand', 'United States of America', 'Switzerland'],
-  { sea: '#16233A', land: '#2A3A55', hi: '#C5A15A', stroke: '#16233A', sw: 0.5, manual: { rotate: [-10, 0], k: 159.155, tx: 500, ty: 296 } });
+  { sea: '#0C2B57', land: '#2A3A55', hi: '#3E9BDB', stroke: '#0C2B57', sw: 0.5, manual: { rotate: [-10, 0], k: 159.155, tx: 500, ty: 296 } });

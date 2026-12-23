@@ -5,18 +5,18 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Envisor — Electrical &amp; Energy Experts</title>
-<meta name="description" content="Envisor is a network of certified electrical and energy experts: home energy audits, industrial efficiency, expert consulting, Electra Academy training, and Trafohaus EPC & transformer services.">
-<link rel="preload" as="image" href="assets/hero-grid.webp" type="image/webp">
+<meta name="description" content="Envisor is a network of certified electrical and energy experts: home energy audits, industrial efficiency, expert consulting, and Electra Academy training.">
+<link rel="preload" as="image" href="assets/media/hero.webp" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --ivory:#F4EFE4;--paper:#FBF9F4;--ink:#0E1726;--muted:#515967;
-  --navy:#0E1726;--navy-2:#16233A;
-  --gold:#C5A15A;--champagne:#E3CB95;--gold-ink:#86642F;
-  --line:rgba(14,23,38,.14);
+  --ivory:#EEF5FC;--paper:#FFFFFF;--ink:#071B3A;--muted:#515967;
+  --navy:#071B3A;--navy-2:#0C2B57;
+  --gold:#3E9BDB;--champagne:#A9D8F5;--gold-ink:#0049AB;
+  --line:rgba(7,27,58,.14);
   --font-d:'Cormorant Garamond',Georgia,serif;
   --font-b:'DM Sans',Helvetica,sans-serif;
   --gut:clamp(20px,5vw,80px);--max:1280px;--sec:clamp(72px,10vw,136px);
@@ -46,8 +46,8 @@ header.solid{background:var(--paper);color:var(--ink);height:72px;box-shadow:0 1
 .btn{display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:600;padding:12px 20px;border-radius:8px;white-space:nowrap;transition:background .25s,color .25s,transform .15s}
 .btn:active{transform:translateY(1px)}
 .btn svg{width:17px;height:17px}
-.btn-g{background:var(--champagne);color:var(--navy)}.btn-g:hover{background:#F0DDB0}
-.btn-n{background:var(--navy);color:#fff}.btn-n:hover{background:#22344F}
+.btn-g{background:var(--champagne);color:var(--navy)}.btn-g:hover{background:#CBE8FB}
+.btn-n{background:var(--navy);color:#fff}.btn-n:hover{background:#0049AB}
 .btn-o{border:1px solid rgba(255,255,255,.4);color:#fff}.btn-o:hover{background:rgba(255,255,255,.12)}
 .solid .nav .btn-g{background:var(--navy);color:#fff}
 .ham{display:none;background:none;border:0;color:inherit;cursor:pointer;width:44px;height:44px;margin-right:-10px;flex-direction:column;align-items:center;justify-content:center;gap:6px}
@@ -56,10 +56,10 @@ header.solid{background:var(--paper);color:var(--ink);height:72px;box-shadow:0 1
 /* Hero */
 .hero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:var(--navy);color:#fff;display:flex;align-items:flex-end}
 .hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
-.hero .cur{position:absolute;inset:0;width:100%;height:100%;max-width:none}
-.fl{fill:none;stroke:#FFE3A6;stroke-width:2;stroke-linecap:round;stroke-dasharray:14 986;animation:run 7s linear infinite}
-@keyframes run{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}
-.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,17,29,.62),rgba(10,17,29,0) 62%)}
+.pz{position:absolute;z-index:2;right:max(var(--gut),calc((100% - var(--max))/2));bottom:clamp(44px,8vh,84px);width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(7,27,58,.35);color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .25s}
+.pz:hover{background:rgba(7,27,58,.7)}.pz svg{width:20px;height:20px;fill:currentColor}
+.pz .i-play,.pz.off .i-pause{display:none}.pz.off .i-play{display:inline}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,21,48,.62),rgba(5,21,48,0) 62%)}
 .hero-t{position:relative;z-index:1;width:100%;padding:0 max(var(--gut),calc((100% - var(--max))/2)) clamp(44px,8vh,84px)}
 h1{font-size:clamp(40px,5.7vw,84px);font-weight:600;line-height:1.05;letter-spacing:-.03em;max-width:13ch;text-wrap:balance}
 
@@ -89,30 +89,9 @@ h2{font-family:var(--font-d);font-size:clamp(38px,4.4vw,60px);font-weight:500;li
 .lnks{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:16px}
 .lnk{font-weight:600;border-bottom:1.5px solid var(--gold);padding:4px 0}
 .lnk:hover{color:var(--gold-ink)}
-.pnl{position:relative;aspect-ratio:1/1;max-height:560px;width:100%;border-radius:20px;overflow:hidden;background:radial-gradient(circle at 50% 42%,#263A5B,#0E1726 72%)}
-.pn{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:scale(.96);transition:opacity .45s,transform .6s cubic-bezier(.2,.8,.2,1)}
+.pnl{position:relative;aspect-ratio:1/1;max-height:560px;width:100%;border-radius:20px;overflow:hidden;background:var(--navy)}
+.pn{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .6s,transform 1.2s cubic-bezier(.2,.8,.2,1)}
 .pn.on{opacity:1;transform:none}
-.pn:not(.on) *{animation-play-state:paused!important}
-.pn .art{width:80%}
-.art .ln,.art .ln-s{fill:none;stroke:#E3CB95;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
-.art .ln circle{fill:#0E1726}
-.art .dim{stroke-opacity:.45}
-.art .flow{fill:none;stroke:#C5A15A;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:3 7;animation:dash 2.4s linear infinite}
-.art .bolt{fill:#E3CB95;filter:drop-shadow(0 0 6px rgba(227,203,149,.7));animation:glow 2.6s ease-in-out infinite}
-.art .wave{fill:none;stroke:#E3CB95;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:180;animation:draw 4s ease-in-out infinite}
-.art .wave2{fill:none;stroke:#C5A15A;stroke-width:1;stroke-opacity:.45}
-.art .dot{fill:#E3CB95;animation:glow 2s ease-in-out infinite}
-.art .rays{stroke:#E3CB95;stroke-width:1.4;stroke-linecap:round;transform-origin:164px 32px;animation:spin 18s linear infinite}
-.art .needle{stroke:#E3CB95;stroke-width:1.6;stroke-linecap:round;transform-origin:133px 107px;animation:needle 3s ease-in-out infinite}
-.art .typing{fill:#E3CB95;animation:type 1.4s ease-in-out infinite}.art .t2{animation-delay:.2s}.art .t3{animation-delay:.4s}
-.art .tassel{transform-origin:162px 78px;animation:swing 3s ease-in-out infinite}
-@keyframes dash{to{stroke-dashoffset:-40}}
-@keyframes glow{0%,100%{opacity:.75}50%{opacity:1}}
-@keyframes draw{0%{stroke-dashoffset:180}50%{stroke-dashoffset:0}100%{stroke-dashoffset:-180}}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes needle{0%,100%{transform:rotate(-35deg)}50%{transform:rotate(35deg)}}
-@keyframes type{0%,100%{opacity:.25}50%{opacity:1}}
-@keyframes swing{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
 
 /* Organisations */
 .org{padding:0 0 var(--sec)}
@@ -126,7 +105,7 @@ h2{font-family:var(--font-d);font-size:clamp(38px,4.4vw,60px);font-weight:500;li
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* Track record */
-.num{color:#fff;background:radial-gradient(ellipse 60% 90% at 22% 30%,#2B4164,transparent 75%),radial-gradient(ellipse 40% 60% at 96% 100%,rgba(197,161,90,.28),transparent 75%),var(--navy);padding:var(--sec) var(--gut)}
+.num{color:#fff;background:radial-gradient(ellipse 60% 90% at 22% 30%,#0B4FA8,transparent 75%),radial-gradient(ellipse 40% 60% at 96% 100%,rgba(62,155,219,.28),transparent 75%),var(--navy);padding:var(--sec) var(--gut)}
 .num .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(40px,7vw,112px);align-items:start}
 .num h2{font-family:var(--font-b);font-weight:600;letter-spacing:-.03em;font-size:clamp(38px,5vw,70px)}
 .num .sub{margin-top:24px;font-size:clamp(17px,1.4vw,20px);color:#D5DAE3;max-width:30em}
@@ -142,7 +121,7 @@ h2{font-family:var(--font-d);font-size:clamp(38px,4.4vw,60px);font-weight:500;li
 .hd p{color:var(--muted);margin-top:12px;max-width:36em}
 .pg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(196px,1fr);gap:20px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 4px 18px;margin:0 -4px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
 .pc{scroll-snap-align:start}
-.pc .ph{aspect-ratio:1/1.08;border-radius:12px;overflow:hidden;background:#E8E2D4;display:grid;place-items:center;font-family:var(--font-d);font-size:52px;font-weight:600;color:var(--gold-ink)}
+.pc .ph{aspect-ratio:1/1.08;border-radius:12px;overflow:hidden;background:#E0EFFA;display:grid;place-items:center;font-family:var(--font-d);font-size:52px;font-weight:600;color:var(--gold-ink)}
 .pc img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
 .pc:hover img{transform:scale(1.04)}
 .pc b{display:block;font-weight:600;line-height:1.3;margin-top:14px}
@@ -154,21 +133,21 @@ h2{font-family:var(--font-d);font-size:clamp(38px,4.4vw,60px);font-weight:500;li
 .prj .side{align-self:start;position:sticky;top:112px}
 .prj .side p{margin:16px 0 26px;color:var(--muted);font-size:19px}
 .gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 22px}
-.pj .vis{aspect-ratio:4/3;border-radius:12px;display:grid;place-items:center;color:var(--champagne);background:linear-gradient(160deg,#2A3F61,#0E1726 78%);transition:color .3s}
-.pj:nth-child(3n+2) .vis{background:linear-gradient(200deg,#5B4A2C,#17202F 80%)}
-.pj:hover .vis{color:#fff}
-.pj .vis svg{width:42%;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.pj .vis{aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--navy)}
+.pj .vis img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.pj:hover .vis img{transform:scale(1.05)}
 .pj em{display:block;font-style:normal;font-size:15px;color:var(--muted);margin-top:14px}
 .pj b{display:block;font-weight:600;line-height:1.35;margin-top:4px}
 
 /* Footer */
-footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color:#fff;background:radial-gradient(ellipse 55% 90% at 24% 40%,#2B4164,transparent 75%),radial-gradient(ellipse 40% 70% at 100% 0,rgba(197,161,90,.22),transparent 75%),#0B1220;padding:clamp(44px,6vw,88px) clamp(20px,5vw,72px) 28px}
+footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color:#fff;background:radial-gradient(ellipse 55% 90% at 24% 40%,#0B4FA8,transparent 75%),radial-gradient(ellipse 40% 70% at 100% 0,rgba(62,155,219,.22),transparent 75%),#051530;padding:clamp(44px,6vw,88px) clamp(20px,5vw,72px) 28px}
 .ft{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr) minmax(0,1fr);gap:40px clamp(32px,5vw,80px)}
 .ft img{height:58px;width:auto;margin-bottom:22px}
 .ft p{font-size:20px;line-height:1.5;max-width:24em;color:#E6E9EF}
 .ft h2{font-family:var(--font-b);font-size:15px;font-weight:600;letter-spacing:0;color:var(--champagne);margin-bottom:12px}
 .ft li a{display:inline-block;padding:5px 0}.ft li a:hover{color:var(--champagne)}
 .ft .btn{margin-top:16px}
+.fb details{margin-top:8px}.fb summary{cursor:pointer;width:max-content}.fb p{font-size:14px;max-width:none;color:inherit;margin-top:6px}.fb p a{text-decoration:underline}
 .fb{margin-top:clamp(40px,6vw,80px);padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:14px;color:#A9B1BF}
 
 /* Mobile menu */
@@ -183,7 +162,7 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
 }
 @media(max-width:820px){
   .svc-g,.num .in{grid-template-columns:1fr}
-  .pnl{order:-1;aspect-ratio:4/3}.pn .art{width:auto;height:84%}
+  .pnl{order:-1;aspect-ratio:4/3}
   .ft{grid-template-columns:1fr 1fr}.ft>div:first-child{grid-column:1/-1}
   .gr{grid-template-columns:1fr 1fr}
   header{height:72px}.logo img{height:40px}
@@ -192,9 +171,9 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
   .ft{grid-template-columns:1fr}
   .gr{gap:28px 16px}
   .pg{grid-auto-columns:62%}
-  .hero::after{background:linear-gradient(0deg,rgba(10,17,29,.7),rgba(10,17,29,0) 60%)}
+  .hero::after{background:linear-gradient(0deg,rgba(5,21,48,.7),rgba(5,21,48,0) 60%)}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.fl{display:none}.mq{overflow-x:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.mq{overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -206,8 +185,6 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
     <a href="advisor.html">Experts</a>
     <a href="portfolio.html">Projects</a>
     <a href="https://electraacademy.com" target="_blank" rel="noopener">Academy</a>
-    <a href="https://trafohausservice.com/contact/" target="_blank" rel="noopener">EPC &amp; Service</a>
-    <a href="maps.html">World Map</a>
     <a class="btn btn-g" href="https://wa.me/6285121532407?text=Hello%20Envisor%2C%20I%27d%20like%20to%20discuss%20my%20electrical%20%2F%20energy%20needs." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Contact Us</a>
     <button class="ham" id="hm" aria-label="Open menu" aria-expanded="false" aria-controls="mn"><span></span><span></span></button>
   </nav>
@@ -215,13 +192,13 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
 
 <main id="main">
   <section class="hero">
-    <img class="bg" src="assets/hero-grid.webp" alt="" width="2400" height="1350" fetchpriority="high">
-    <svg class="cur" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="fl" style="animation-delay:-0.0s" pathLength="1000" d="M2350.0 122.5Q1918.2 406.4 1486.4 437.9Q1250.2 549.5 1014.0 549.0Q916.6 596.7 819.2 581.2Q768.2 608.4 717.2 596.1Q686.8 613.1 656.4 604.0Q636.6 615.4 616.8 608.4"/><path class="fl" style="animation-delay:-2.3s" pathLength="1000" d="M1682.5 -80.0Q1419.4 255.0 1156.2 337.8Q1011.7 477.2 867.1 504.4Q801.8 561.9 736.4 556.1Q701.0 588.0 665.6 580.5Q643.9 600.1 622.1 593.6Q607.5 606.5 592.8 601.1"/><path class="fl" style="animation-delay:-4.6s" pathLength="1000" d="M2312.5 -282.5Q1890.2 103.7 1467.8 237.6Q1236.8 404.8 1005.8 459.9Q910.1 527.0 814.5 531.0Q764.4 567.6 714.3 564.8Q684.4 587.1 654.5 583.2Q635.0 597.7 615.5 593.8"/></svg>
+    <video class="bg" id="hv" poster="assets/media/hero.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <button class="pz" id="pz" type="button" aria-label="Pause background video"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
     <div class="hero-t"><h1>Certified experts for every electrical need.</h1></div>
   </section>
 
   <section class="say"><div class="in">
-    <p>From a single home to an industrial plant, from advice to a finished substation, Envisor connects you with the right practitioner.</p>
+    <p>From a single home to an industrial plant, Envisor connects you with the right practitioner.</p>
     <div class="cta"><a class="btn btn-g" href="advisor.html">Meet the experts</a><a class="btn btn-o" href="Envisor-Company-Profile.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Company Profile</a></div>
   </div></section>
 
@@ -241,56 +218,8 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
           <h3><button type="button" aria-expanded="false" aria-controls="ac2" id="ab2"><span>Electra Academy</span><i aria-hidden="true"></i></button></h3>
           <div class="ac-w" id="ac2" role="region" aria-labelledby="ab2"><div class="ac-in"><div class="ac-card"><h4>Skills for your team</h4><p>Practitioner-led training in electrical safety, distribution, transformers, and energy auditing.</p><div class="lnks"><a class="lnk" href="https://electraacademy.com" target="_blank" rel="noopener">Visit Electra Academy <span aria-hidden="true">&#8599;</span></a></div></div></div></div>
         </div>
-        <div class="ac">
-          <h3><button type="button" aria-expanded="false" aria-controls="ac3" id="ab3"><span>Substation &amp; Transformer</span><i aria-hidden="true"></i></button></h3>
-          <div class="ac-w" id="ac3" role="region" aria-labelledby="ab3"><div class="ac-in"><div class="ac-card"><h4>EPC and service by Trafohaus</h4><p>Engineering, procurement, and construction of substations, plus transformer service and maintenance.</p><div class="lnks"><a class="lnk" href="https://trafohausservice.com/contact/" target="_blank" rel="noopener">Contact Trafohaus <span aria-hidden="true">&#8599;</span></a></div></div></div></div>
-        </div>
       </div>
-      <div class="pnl" id="pnl" aria-hidden="true"><div class="pn on"><svg class="art" viewBox="0 0 200 150" aria-hidden="true">
-        <path class="wave" d="M20 30c10-18 20-18 30 0s20 18 30 0 20-18 30 0 20 18 30 0 20-18 30 0 20 18 30 0"/>
-        <path class="wave2" d="M20 30c10-14 18-22 30 0s18 10 30 0 22-20 30 0 14 14 30 0 20-24 30 0 22 12 30 0"/>
-        <g class="ln">
-          <path d="M12 128H188" class="dim"/>
-          <path d="M20 128V96l26-20 26 20v32"/>
-          <rect x="39" y="108" width="14" height="20" rx="1"/>
-          <rect x="25" y="102" width="10" height="9" rx="1"/><path d="M30 102v9M25 106.5h10" class="dim"/>
-          <path d="M84 128V98l18 10V98l18 10V98l18 10V86h14v42"/>
-          <path d="M160 128V66h10v62"/>
-          <path d="M92 118h7M110 118h7M128 118h7" class="dim"/>
-        </g>
-        <circle class="dot" cx="165" cy="56" r="2.5"/>
-        <path class="bolt" d="M47 112l-4 7h3l-1.5 5.5 5.5-8h-3l1.5-4.5z"/>
-      </svg></div><div class="pn"><svg class="art" viewBox="0 0 200 150" aria-hidden="true">
-        <g class="ln">
-          <path d="M30 34h84a10 10 0 0 1 10 10v30a10 10 0 0 1-10 10H62l-16 14v-14H30a10 10 0 0 1-10-10V44a10 10 0 0 1 10-10z"/>
-          <path d="M96 82h74a10 10 0 0 1 10 10v22a10 10 0 0 1-10 10h-8v12l-14-12H96a10 10 0 0 1-10-10V92a10 10 0 0 1 10-10z"/>
-          <path d="M40 52h44M40 64h30" class="dim"/>
-        </g>
-        <path class="bolt" d="M100 46l-9 15h7l-3 12 11-17h-7l3-10z"/>
-        <circle class="typing t1" cx="118" cy="103" r="3"/><circle class="typing t2" cx="133" cy="103" r="3"/><circle class="typing t3" cx="148" cy="103" r="3"/>
-      </svg></div><div class="pn"><svg class="art" viewBox="0 0 200 150" aria-hidden="true">
-        <g class="ln">
-          <path d="M100 26l62 26-62 26-62-26z"/>
-          <path d="M64 63v24c10 12 62 12 72 0V63"/>
-          <path d="M162 52v26"/>
-          <path d="M100 92v14M76 100v10H52M124 100v10h24M100 106v14" class="dim"/>
-          <circle cx="52" cy="110" r="3"/><circle cx="148" cy="110" r="3"/><circle cx="100" cy="123" r="3"/>
-        </g>
-        <g class="tassel"><path class="ln-s" d="M162 78v8"/><path class="bolt" d="M159 86h6l-1 8h-4z"/></g>
-        <path class="flow" d="M100 92v14M76 100v10H52M124 100v10h24M100 106v14"/>
-      </svg></div><div class="pn"><svg class="art" viewBox="0 0 200 150" aria-hidden="true">
-        <g class="ln">
-          <path d="M14 128H186" class="dim"/>
-          <path d="M22 128V52l10-18 10 18v76M22 52h20M24 72h16M26 92h12M22 52l20 22M42 52l-20 22M22 74l20 22M42 74l-20 22"/>
-          <path d="M158 128V52l10-18 10 18v76M158 52h20M160 72h16M162 92h12M158 52l20 22M178 52l-20 22M158 74l20 22M178 74l-20 22"/>
-          <rect x="70" y="80" width="60" height="44" rx="2"/>
-          <path d="M70 92h60M78 100h44M78 108h44M78 116h44" class="dim"/>
-          <path d="M80 80v-8h8v8M96 80v-11h8v11M112 80v-8h8v8"/>
-          <circle cx="84" cy="69" r="3"/><circle cx="100" cy="65" r="3"/><circle cx="116" cy="69" r="3"/>
-        </g>
-        <path class="flow" d="M32 34C60 54 80 56 84 66M168 34C140 54 120 56 116 66"/>
-        <path class="bolt" d="M103 94l-8 13h6l-3 10 10-15h-6l3-8z"/>
-      </svg></div></div>
+      <div class="pnl" id="pnl" aria-hidden="true"><video class="pn on" src="assets/media/audit.mp4" poster="assets/media/audit.webp" muted loop playsinline preload="none" tabindex="-1"></video><video class="pn" src="assets/media/advisory.mp4" poster="assets/media/advisory.webp" muted loop playsinline preload="none" tabindex="-1"></video><video class="pn" src="assets/media/academy.mp4" poster="assets/media/academy.webp" muted loop playsinline preload="none" tabindex="-1"></video></div>
     </div>
   </div></section>
 
@@ -325,12 +254,12 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
     <div class="ft">
       <div><img src="assets/brand/envisor-logo-white.svg" alt="Envisor Consulting" width="153" height="58"><p>Electrical and energy experts for homes, industry and the grid.</p></div>
       <div><h2>Explore</h2><ul>
-        <li><a href="home.html">Energy Audit: Homes</a></li><li><a href="industries.html">Energy Audit: Industry</a></li><li><a href="advisor.html">Experts</a></li><li><a href="portfolio.html">Projects</a></li><li><a href="maps.html">World Map</a></li></ul></div>
+        <li><a href="home.html">Energy Audit: Homes</a></li><li><a href="industries.html">Energy Audit: Industry</a></li><li><a href="advisor.html">Experts</a></li><li><a href="portfolio.html">Projects</a></li></ul></div>
       <div><h2>Contact</h2><ul>
         <li><a href="https://wa.me/6285121532407" target="_blank" rel="noopener">+62 851-2153-2407</a></li><li><a href="mailto:hello@envisorai.com">hello@envisorai.com</a></li></ul>
         <a class="btn btn-o" href="Envisor-Company-Profile.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Company Profile</a></div>
     </div>
-    <div class="fb">&copy; 2026 Envisor Group</div>
+    <div class="fb">&copy; 2026 Envisor Group<details><summary>Footage credits</summary><p>Illustrative stock footage from Pexels, not Envisor project sites: <a href="https://www.pexels.com/video/35440558/" target="_blank" rel="noopener">Tom Schönmann</a>, <a href="https://www.pexels.com/video/7134472/" target="_blank" rel="noopener">Rhys Abel</a>, <a href="https://www.pexels.com/video/32475814/" target="_blank" rel="noopener">Toàn BDS</a>, <a href="https://www.pexels.com/video/28886877/" target="_blank" rel="noopener">ranjeet</a>, <a href="https://www.pexels.com/video/8135792/" target="_blank" rel="noopener">Antoni Shkraba</a>, <a href="https://www.pexels.com/video/5762400/" target="_blank" rel="noopener">RDNE Stock project</a>, <a href="https://www.pexels.com/video/7796797/" target="_blank" rel="noopener">Edouard Matte</a>, <a href="https://www.pexels.com/video/36167827/" target="_blank" rel="noopener">Mumtaz Niazi</a>, <a href="https://www.pexels.com/video/10008388/" target="_blank" rel="noopener">Andrey Kirievskiy</a>, <a href="https://www.pexels.com/video/32088352/" target="_blank" rel="noopener">ttudays</a>, <a href="https://www.pexels.com/video/32966305/" target="_blank" rel="noopener">Jakub Zerdzicki</a>, <a href="https://www.pexels.com/video/36498924/" target="_blank" rel="noopener">Gylfi Gylfason</a>, <a href="https://www.pexels.com/video/30556132/" target="_blank" rel="noopener">AK Goldenesia</a>.</p></details></div>
   </div>
 </footer>
 
@@ -341,8 +270,6 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
   <a href="advisor.html">Experts</a>
   <a href="portfolio.html">Projects</a>
   <a href="https://electraacademy.com" target="_blank" rel="noopener">Electra Academy</a>
-  <a href="https://trafohausservice.com/contact/" target="_blank" rel="noopener">EPC &amp; Service</a>
-  <a href="maps.html">World Map</a>
   <a href="Envisor-Company-Profile.pdf" download>Company Profile</a>
   <a href="https://wa.me/6285121532407" target="_blank" rel="noopener">WhatsApp Us</a>
 </div>
@@ -360,8 +287,18 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
   // Services: one open at a time, the panel follows
   var ac=[].slice.call(document.querySelectorAll('.ac')),pn=$('pnl').children;
   ac.forEach(function(a,i){a.querySelector('button').onclick=function(){
-    ac.forEach(function(b,j){var on=i===j;b.classList.toggle('on',on);b.querySelector('button').setAttribute('aria-expanded',on);pn[j].classList.toggle('on',on)});
+    ac.forEach(function(b,j){var on=i===j;b.classList.toggle('on',on);b.querySelector('button').setAttribute('aria-expanded',on);pn[j].classList.toggle('on',on)});play();
   }});
+
+  // Footage runs only while it is on screen, and never under reduced motion
+  var calm=matchMedia('(prefers-reduced-motion: reduce)').matches,hv=$('hv'),pz=$('pz'),stop=calm,seen={};
+  function go(v,on){if(on){var q=v.play();if(q)q.catch(function(){})}else v.pause()}
+  function play(){go(hv,seen.h&&!stop);[].forEach.call(pn,function(v){go(v,seen.p&&!calm&&v.classList.contains('on'))});
+    pz.classList.toggle('off',stop);pz.setAttribute('aria-label',stop?'Play background video':'Pause background video')}
+  hv.src=innerWidth<800?'assets/media/hero-small.mp4':'assets/media/hero.mp4';
+  pz.onclick=function(){stop=!stop;play()};
+  new IntersectionObserver(function(e){e.forEach(function(x){seen[x.target===hv?'h':'p']=x.isIntersecting});play()},{threshold:.15}).observe(hv);
+  new IntersectionObserver(function(e){seen.p=e[e.length-1].isIntersecting;play()},{threshold:.15}).observe($('pnl'));
 
   // Experts
   $('pg').innerHTML=EXPERT_ORDER.slice().sort(function(a,b){return (EXPERTS[b].pos?1:0)-(EXPERTS[a].pos?1:0)}).map(function(id){var e=EXPERTS[id];
@@ -374,10 +311,9 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
   dd[0].textContent=all.length;dd[2].firstChild.data=(pv/1000).toFixed(1);dd[3].firstChild.data=Math.round(mw).toLocaleString('en');
 
   // Selected projects, matched by title in experts.js
-  var IC={"grid": "<path d=\"M15 44L20 8h8l5 36M17.5 26h13M16 35h16M20 8l-8 6h24l-8-6M18 26l12 9M30 26l-12 9\"/><path d=\"M2 14h10M36 14h10\"/>", "fpv": "<path d=\"M10 30l4-11h22l-4 11z\"/><path d=\"M12 24.5h22M22 19l-4 11M29 19l-4 11\"/><g><path d=\"M6 38c3-3 6-3 9 0s6 3 9 0 6-3 9 0 6 3 9 0\"/><path d=\"M6 44c3-3 6-3 9 0s6 3 9 0 6-3 9 0 6 3 9 0\" opacity=\".6\"/></g>", "bess": "<rect x=\"8\" y=\"14\" width=\"30\" height=\"22\" rx=\"3\"/><path d=\"M38 21h3v8h-3\"/><rect x=\"12\" y=\"18\" width=\"6\" height=\"14\" rx=\"1\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"18\" width=\"6\" height=\"14\" rx=\"1\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"28\" y=\"18\" width=\"6\" height=\"14\" rx=\"1\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M22 4l-3 6h5l-3 6\"/>", "trafo": "<rect x=\"9\" y=\"14\" width=\"30\" height=\"24\" rx=\"2\"/><path d=\"M15 38v5M33 38v5M14 8v6M24 8v6M34 8v6\"/><path d=\"M25 18l-5 8h6l-4 8\"/>", "audit": "<path d=\"M7 34a17 17 0 0 1 34 0\"/><path d=\"M11 34h26M24 17v3M12 22l2 2M36 22l-2 2\"/><g style=\"transform-origin:24px 34px\"><path d=\"M24 34V21\"/></g><circle cx=\"24\" cy=\"34\" r=\"2.4\" fill=\"currentColor\"/><path d=\"M15 42h18\"/>", "policy": "<path d=\"M24 8v34M15 42h18\"/><circle cx=\"24\" cy=\"8\" r=\"2\"/><g style=\"transform-origin:24px 13px\"><path d=\"M9 13h30\"/><path d=\"M9 13l-5 11h10zM39 13l-5 11h10z\"/></g>"};
-  $('gr').innerHTML=[["Sumatra-Java and Sumatra-Batam HVDC", "grid"], ["Floating PV 425 MWp", "fpv"], ["Investment Grade Audits", "audit"], ["Hybrid PV 100 MWp", "bess"], ["MR OLTC Field Service", "trafo"], ["Low-Emission Growth", "policy"]].map(function(k){
+  $('gr').innerHTML=[["Sumatra-Java and Sumatra-Batam HVDC", "grid"], ["Floating PV 425 MWp", "floating-pv"], ["Investment Grade Audits", "audit-work"], ["Hybrid PV 100 MWp", "battery"], ["MR OLTC Field Service", "transformer"], ["Low-Emission Growth", "policy"]].map(function(k){
     var p=all.filter(function(x){return x.t.indexOf(k[0])===0})[0];if(!p)return '';
-    return '<a class="pj" href="portfolio.html"><div class="vis"><svg viewBox="0 0 48 48" aria-hidden="true">'+IC[k[1]]+'</svg></div><em>'+esc(p.y.replace(/-/g,'\u2013'))+'</em><b>'+esc(p.t)+'</b></a>'}).join('');
+    return '<a class="pj" href="portfolio.html"><div class="vis"><img loading="lazy" src="assets/media/prj-'+k[1]+'.webp" alt="" width="840" height="630"></div><em>'+esc(p.y.replace(/-/g,'\u2013'))+'</em><b>'+esc(p.t)+'</b></a>'}).join('');
 })();
 </script>
 </body>
