@@ -106,48 +106,17 @@ h2{font-family:var(--font-d);font-size:clamp(38px,4.4vw,60px);font-weight:500;li
 .mq small{font-family:var(--font-b);font-size:13px;font-weight:500}
 @keyframes mq{to{transform:translateX(-50%)}}
 
-/* Track record */
-.num{color:#fff;background:radial-gradient(ellipse 60% 90% at 22% 30%,#0B4FA8,transparent 75%),radial-gradient(ellipse 40% 60% at 96% 100%,rgba(62,155,219,.28),transparent 75%),var(--navy);padding:var(--sec) var(--gut)}
-.num .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(40px,7vw,112px);align-items:start}
-.num h2{font-family:var(--font-b);font-weight:600;letter-spacing:-.03em;font-size:clamp(38px,5vw,70px)}
-.num .sub{margin-top:24px;font-size:clamp(17px,1.4vw,20px);color:#D5DAE3;max-width:30em}
-.num dl{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,4vw,56px) 28px}
-.num dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
-.num dd{font-family:var(--font-d);font-size:clamp(48px,6vw,86px);font-weight:600;line-height:1;color:var(--champagne);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
-.num dd small{font-size:.45em;font-weight:600;margin-left:.15em}
-.num dt{margin-top:8px;color:#D5DAE3}
-
-/* People */
-.ppl{padding:var(--sec) var(--gut) 0}
-.hd{display:flex;align-items:flex-end;justify-content:space-between;gap:24px 48px;flex-wrap:wrap;margin-bottom:clamp(28px,3.6vw,48px)}
-.hd p{color:var(--muted);margin-top:12px;max-width:36em}
-.pg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(196px,1fr);gap:20px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 4px 18px;margin:0 -4px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
-.pc{scroll-snap-align:start}
-.pc .ph{aspect-ratio:1/1.08;border-radius:12px;overflow:hidden;background:#E0EFFA;display:grid;place-items:center;font-family:var(--font-d);font-size:52px;font-weight:600;color:var(--gold-ink)}
-.pc img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-.pc:hover img{transform:scale(1.04)}
-.pc b{display:block;font-weight:600;line-height:1.3;margin-top:14px}
-.pc span{display:block;font-size:15px;line-height:1.4;color:var(--muted);margin-top:3px}
-
-/* Leadership */
-.ld{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,2vw,28px);margin-top:clamp(28px,3.6vw,48px)}
-.lc{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);border-radius:20px;overflow:hidden;color:#fff;background:radial-gradient(ellipse 90% 80% at 100% 0,#0B4FA8,transparent 75%),var(--navy)}
-.lc .ph{min-height:400px;background:#CBE8FB;overflow:hidden}
-.lc .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
-.lc .tx{padding:clamp(22px,2.2vw,34px);display:flex;flex-direction:column;align-items:flex-start}
-.lc .po{color:var(--champagne);font-weight:600;font-size:15px}
-.lc h3{font-family:var(--font-d);font-size:clamp(28px,2.5vw,36px);font-weight:600;line-height:1.1;margin:8px 0 12px}
-.lc p{font-size:16px;color:#D5DAE3;line-height:1.5}
-.lc ul{margin:16px 0 22px;padding-top:16px;border-top:1px solid rgba(255,255,255,.18);width:100%;font-size:15px;line-height:1.4;color:#D5DAE3;display:grid;gap:8px}
-.lc ul b{color:#fff;font-weight:600}
-.lc .lk{margin-top:auto;display:flex;flex-wrap:wrap;gap:4px 22px}
-.lc .lnk{border-color:var(--champagne)}.lc .lnk:hover{color:var(--champagne)}
-.xp{padding-top:clamp(56px,7vw,96px)}
+/* Founder */
+.fdr{padding:0 var(--gut) var(--sec)}
+.fdr .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:center}
+.fdr figure{border-radius:20px;overflow:hidden;background:#E9F2FA;aspect-ratio:4/5}
+.fdr figure img{width:100%;height:100%;object-fit:cover;object-position:46% 50%}
+.fdr blockquote{font-family:var(--font-d);font-size:clamp(29px,3vw,43px);font-weight:500;line-height:1.18;letter-spacing:-.01em;color:var(--gold-ink);margin:18px 0 24px;text-wrap:pretty}
+.fdr .bio{color:var(--muted);max-width:40em;text-wrap:pretty}
+.fdr .who{margin-top:24px;font-size:19px;font-weight:600;line-height:1.35}.fdr .who span{display:block;font-size:16px;font-weight:400;color:var(--muted)}
+.fdr .lnks{margin-top:14px}
 
 /* Project detail */
-.pj{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;width:100%;padding:0;background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
-.pj .by{display:block;font-size:15px;color:var(--gold-ink);font-weight:600;margin-top:8px}
-.pj .vis{position:relative}
 .dlg{width:min(1040px,calc(100vw - 32px));max-width:none;max-height:min(860px,calc(100dvh - 32px));margin:auto;padding:0;border:0;border-radius:20px;overflow:hidden;color:var(--ink);background:#fff}
 .dlg::backdrop{background:rgba(5,21,48,.72)}
 .dlg[open]{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);animation:dl .3s cubic-bezier(.2,.8,.2,1)}
@@ -169,20 +138,38 @@ h2{font-family:var(--font-d);font-size:clamp(38px,4.4vw,60px);font-weight:500;li
 .dlg .cl{position:absolute;top:14px;right:14px;z-index:1;width:44px;height:44px;border:0;border-radius:50%;background:var(--ivory);color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
 .dlg .cl:hover{background:#D9EAF8}
 
-/* Projects */
-.prj{padding:var(--sec) var(--gut)}
-.prj .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:clamp(32px,5vw,80px)}
-.prj .side{align-self:start;position:sticky;top:112px}
-.prj .side p{margin:16px 0 26px;color:var(--muted);font-size:19px}
-.gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 22px}
-.pj .vis{aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--navy)}
-.pj .vis img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
-.pj:hover .vis img{transform:scale(1.05)}
-.pj em{display:block;font-style:normal;font-size:15px;color:var(--muted);margin-top:14px}
-.pj b{display:block;font-weight:600;line-height:1.35;margin-top:4px}
+/* Projects: one large slide at a time */
+.prj{color:#fff;background:var(--navy);padding:var(--sec) 0 0}
+.prj .hd{display:flex;align-items:flex-end;justify-content:space-between;gap:20px 48px;flex-wrap:wrap;padding:0 max(var(--gut),calc((100% - var(--max))/2));margin-bottom:clamp(28px,3.6vw,48px)}
+.sld{position:relative;height:min(86vh,860px);min-height:560px;overflow:hidden;touch-action:pan-y}
+.sl{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1s,visibility 0s 1s}
+.sl.on{opacity:1;visibility:visible;transition:opacity 1s}
+.sl>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.09);transition:transform 9s linear}
+.sl.on>img{transform:none}
+.sl::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,21,48,.92),rgba(5,21,48,.5) 48%,rgba(5,21,48,0) 82%),linear-gradient(90deg,rgba(5,21,48,.45),rgba(5,21,48,0) 65%)}
+.sl .tx{position:absolute;z-index:1;inset:auto 0 0;padding:0 max(var(--gut),calc((100% - var(--max))/2)) 124px}
+.sl .tx>*{opacity:0;transform:translateY(16px);transition:opacity .7s .35s,transform .9s .35s cubic-bezier(.2,.8,.2,1)}
+.sl.on .tx>*{opacity:1;transform:none}
+.sl .mt{font-weight:500;color:var(--champagne)}
+.sl h3{font-size:clamp(28px,3.7vw,54px);font-weight:600;line-height:1.08;letter-spacing:-.03em;max-width:19em;margin:8px 0 12px;text-wrap:balance}
+.sl p:not(.mt){font-size:clamp(17px,1.4vw,20px);line-height:1.5;max-width:36em;color:#E6EDF6}
+.sl button{margin-top:20px;font-family:inherit;cursor:pointer;background:rgba(5,21,48,.3)}
+.ctl{position:absolute;z-index:2;inset:auto 0 0;padding:0 max(var(--gut),calc((100% - var(--max))/2)) 34px;display:flex;align-items:center;gap:20px}
+.bars{flex:1;display:flex;gap:8px}
+.bars button{flex:1;height:44px;padding:0;background:none;border:0;cursor:pointer;display:flex;align-items:center}
+.bars span{display:block;width:100%;height:3px;border-radius:2px;background:rgba(255,255,255,.34);overflow:hidden}
+.bars i{display:block;height:100%;background:#fff;transform:scaleX(0);transform-origin:left}
+.bars .done i{transform:none}.bars .on i{animation:br 7s linear forwards}
+.hold .bars .on i{animation-play-state:paused}.still .bars .on i{animation:none;transform:none}
+@keyframes br{to{transform:none}}
+.ar{display:flex;gap:8px}
+.ar button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(7,27,58,.35);color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .25s}
+.ar button:hover{background:rgba(7,27,58,.8)}.ar svg{width:20px;height:20px}
+#pp .i-play,.still #pp .i-pause{display:none}.still #pp .i-play{display:inline}
+.prj+*{margin-top:0}
 
 /* Footer */
-footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color:#fff;background:radial-gradient(ellipse 55% 90% at 24% 40%,#0B4FA8,transparent 75%),radial-gradient(ellipse 40% 70% at 100% 0,rgba(62,155,219,.22),transparent 75%),#051530;padding:clamp(44px,6vw,88px) clamp(20px,5vw,72px) 28px}
+footer{margin:clamp(8px,1vw,16px) clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color:#fff;background:radial-gradient(ellipse 55% 90% at 24% 40%,#0B4FA8,transparent 75%),radial-gradient(ellipse 40% 70% at 100% 0,rgba(62,155,219,.22),transparent 75%),#051530;padding:clamp(44px,6vw,88px) clamp(20px,5vw,72px) 28px}
 .ft{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr) minmax(0,1fr);gap:40px clamp(32px,5vw,80px)}
 .ft img{height:58px;width:auto;margin-bottom:22px}
 .ft p{font-size:20px;line-height:1.5;max-width:24em;color:#E6E9EF}
@@ -200,27 +187,22 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
 
 @media(max-width:1100px){
   .nav a{display:none}.ham{display:flex}
-  .prj .in{grid-template-columns:1fr}.prj .side{position:static}
 }
 @media(max-width:820px){
-  .svc-g,.num .in{grid-template-columns:1fr}
+  .svc-g,.fdr .in{grid-template-columns:minmax(0,1fr)}.fdr figure{aspect-ratio:1/1}
   .pnl{order:-1;aspect-ratio:4/3}
   .ft{grid-template-columns:1fr 1fr}.ft>div:first-child{grid-column:1/-1}
-  .gr{grid-template-columns:1fr 1fr}
   header{height:72px}.logo img{height:40px}
 }
-@media(max-width:1180px){.ld{grid-template-columns:1fr}}
 @media(max-width:760px){
   .dlg[open]{display:block;overflow:auto}
   .dlg .im{min-height:0;aspect-ratio:16/9}.dlg .bd{overflow:visible;max-height:none}
   .dlg .cl{position:fixed;top:28px;right:28px}
 }
 @media(max-width:560px){
-  .lc{grid-template-columns:1fr}.lc .ph{min-height:0;aspect-ratio:1/1}
   .dlg dl{grid-template-columns:1fr;gap:0}.dlg dd{margin-bottom:10px}
   .ft{grid-template-columns:1fr}
-  .gr{gap:28px 16px}
-  .pg{grid-auto-columns:62%}
+  .sld{height:640px}.bars{gap:5px}.ctl{padding-bottom:22px;gap:14px}.sl .tx{padding-bottom:96px}
   .hero::after{background:linear-gradient(0deg,rgba(5,21,48,.7),rgba(5,21,48,0) 60%)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.mq{overflow-x:auto}}
@@ -279,30 +261,26 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
     <div class="mq mq-t"><div><ul><li>Huaming Power</li><li>Chevron</li><li>UNIDO</li><li>WWF</li><li>FAO</li><li>EU SWITCH-Asia</li><li>CAPRED</li><li>Geres</li><li>Department of Energy <small>Philippines</small></li><li>NEA <small>Philippines</small></li><li>KEPCO KINGS</li><li>Sintra Power</li></ul><ul aria-hidden="true"><li>Huaming Power</li><li>Chevron</li><li>UNIDO</li><li>WWF</li><li>FAO</li><li>EU SWITCH-Asia</li><li>CAPRED</li><li>Geres</li><li>Department of Energy <small>Philippines</small></li><li>NEA <small>Philippines</small></li><li>KEPCO KINGS</li><li>Sintra Power</li></ul></div></div>
   </section>
 
-  <section class="num"><div class="in">
-    <div><h2>Experience you can measure</h2><p class="sub">The combined project record of our experts, across generation, grid, efficiency and policy.</p></div>
-    <dl id="st">
-      <div><dt>Projects</dt><dd>101</dd></div>
-      <div><dt>Countries</dt><dd>10</dd></div>
-      <div><dt>Solar PV</dt><dd>2.0<small>GWp</small></dd></div>
-      <div><dt>Wind and hydro</dt><dd>4,013<small>MW</small></dd></div>
-    </dl>
+  <section class="fdr"><div class="in">
+    <figure><img loading="lazy" src="avatar-qashtalani.webp" alt="Dr. Qashtalani Haramaini" width="640" height="640"></figure>
+    <div><h2>Our founder</h2>
+      <blockquote>&ldquo;I built Envisor to solve energy problems, and to help children understand the energy transition.&rdquo;</blockquote>
+      <p class="bio">I am an electrical engineer and have spent most of my career in the power sector. I began in operations at ENGIE, then worked in key accounts, engineering, energy transactions and unit management at PLN. My units at PLN were named best for loss reduction in 2019 and for cash recovery in 2020. I hold a doctorate in electrical engineering from Universitas Indonesia, and studied waste to energy at Griffith University through Australia Awards. My research on smart metering, solar PV and load forecasting has been published with IEEE, IOP and Elsevier. I also founded Electra Academy, where practitioners teach electrical safety, distribution and energy auditing. At Envisor, I lead our studies on replacing diesel with renewables on small islands and on preparing the grid for electric trucks.</p>
+      <p class="who">Dr. Qashtalani Haramaini<span>Founder &amp; Managing Partner</span></p>
+      <div class="lnks"><a class="lnk" href="expert.html?id=qh">View full CV</a><a class="lnk" href="mailto:qashtalani.haramaini@envisor.org">Email</a></div>
+    </div>
   </div></section>
 
-  <section class="ppl"><div class="in">
-    <h2>Our leadership</h2>
-    <div class="ld" id="ld"></div>
-  </div></section>
-
-  <section class="ppl xp"><div class="in">
-    <div class="hd"><div><h2>Our experts</h2><p>Practitioners from Indonesia, Malaysia, the Philippines and Cambodia.</p></div><a class="btn btn-n" href="advisor.html">All experts</a></div>
-    <div class="pg" id="pg" tabindex="0" role="group" aria-label="Experts"></div>
-  </div></section>
-
-  <section class="prj"><div class="in">
-    <div class="side"><h2>Selected projects</h2><p>From island microgrids to national grid planning. Select a project for its scope and the experts behind it.</p><a class="btn btn-n" href="portfolio.html">View all projects</a></div>
-    <div class="gr" id="gr"></div>
-  </div></section>
+  <section class="prj" aria-labelledby="ph">
+    <div class="hd"><h2 id="ph">Selected projects</h2><a class="btn btn-g" href="portfolio.html">View all projects</a></div>
+    <div class="sld" id="sld" role="group" aria-roledescription="carousel" aria-label="Selected projects">
+      <div id="ss"></div>
+      <div class="ctl"><div class="bars" id="bars"></div><div class="ar">
+        <button type="button" id="pp" aria-label="Pause slides"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+        <button type="button" id="pv" aria-label="Previous project"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" id="nx" aria-label="Next project"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -358,37 +336,54 @@ footer{margin:0 clamp(8px,1vw,16px) clamp(8px,1vw,16px);border-radius:24px;color
   new IntersectionObserver(function(e){e.forEach(function(x){seen[x.target===hv?'h':'p']=x.isIntersecting});play()},{threshold:.15}).observe(hv);
   new IntersectionObserver(function(e){seen.p=e[e.length-1].isIntersecting;play()},{threshold:.15}).observe($('pnl'));
 
-  // Leadership (experts with a firm position), then everyone else
   function face(e){return e.img?'<img loading="lazy" src="'+esc(e.img)+'" alt="" width="640" height="640">':esc(e.ini||'')}
-  var mail={qh:'qashtalani.haramaini@envisor.org'};
-  $('ld').innerHTML=EXPERT_ORDER.filter(function(id){return EXPERTS[id].pos}).map(function(id){var e=EXPERTS[id];
-    return '<article class="lc"><div class="ph">'+face(e)+'</div><div class="tx"><span class="po">'+esc(e.pos)+'</span><h3>'+esc(e.short)+'</h3><p>'+esc(e.brief)+'</p><ul>'
-      +(id==='qh'?[0,3,4]:[0,1,4]).map(function(i){return e.credentials[i]}).filter(Boolean).map(function(c){return '<li><b>'+esc(c.k)+'</b><br>'+esc(c.v)+'</li>'}).join('')+'</ul><div class="lk"><a class="lnk" href="expert.html?id='+id+'">View full CV</a>'
-      +(mail[id]?'<a class="lnk" href="mailto:'+mail[id]+'">Email</a>':'')+'</div></div></article>'}).join('');
-  $('pg').innerHTML=EXPERT_ORDER.filter(function(id){return !EXPERTS[id].pos}).map(function(id){var e=EXPERTS[id];
-    return '<a class="pc" href="expert.html?id='+id+'"><div class="ph">'+face(e)+'</div><b>'+esc(e.short||e.name)+'</b><span>'+esc(e.card||'')+'</span></a>'}).join('');
-
-  // Track record, same method as portfolio.html
   var all=[];EXPERT_ORDER.forEach(function(id){(EXPERTS[id].projects||[]).forEach(function(p){all.push({p:p,team:p.team||[[id,p.role]]})})});
-  var pv=0,mw=0;all.forEach(function(r){pv+=r.p.pv||0;mw+=r.p.mw||0});
-  var dd=$('st').querySelectorAll('dd');
-  dd[0].textContent=all.length;dd[2].firstChild.data=(pv/1000).toFixed(1);dd[3].firstChild.data=Math.round(mw).toLocaleString('en');
 
   // Selected projects, matched by title in experts.js; each opens its detail
   var yrs=function(p){return esc(p.y.replace(/-/g,'\u2013'))};
-  var sel=[["Diesel-to-Renewables Pre-Feasibility Study, Sabu", "sabu"], ["HDV Operational Behaviour", "hdv"], ["Diesel-to-Renewables Pre-Feasibility Study, Rote", "rote"], ["Wind Farm 60 MW + BESS 13 MWh", "wind"], ["Sumatra-Java and Sumatra-Batam HVDC", "grid"], ["Floating PV 425 MWp", "floating-pv"], ["Investment Grade Audits", "audit-work"], ["MR OLTC Field Service", "transformer"], ["Low-Emission Growth", "policy"]].map(function(k){
-    var r=all.filter(function(x){return x.p.t.indexOf(k[0])===0})[0];return r&&{p:r.p,team:r.team,img:'assets/media/prj-'+k[1]+'.webp'}}).filter(Boolean);
-  $('gr').innerHTML=sel.map(function(r,i){var p=r.p;
-    return '<button type="button" class="pj" data-i="'+i+'" aria-haspopup="dialog"><span class="vis" style="display:block"><img loading="lazy" src="'+r.img+'" alt="" width="1200" height="900"></span><em>'+yrs(p)+'</em><b>'+esc(p.t)+'</b><span class="by">View details</span></button>'}).join('');
+  var sel=[["Diesel-to-Renewables Pre-Feasibility Study, Sabu","sabu","How solar PV and batteries could replace diesel power on the island of Sabu, from demand and sites to the business model."],
+    ["HDV Operational Behaviour","hdv","How heavy trucks really operate, and which substations could power the depots when freight goes electric."],
+    ["Diesel-to-Renewables Pre-Feasibility Study, Rote","rote","Solar and battery options for the Rote and Ndao island grids, with a roadmap to move away from diesel."],
+    ["Wind Farm 60 MW + BESS 13 MWh","wind","Grid interconnection study, electrical design and tender support for a wind farm with battery storage."],
+    ["Sumatra-Java and Sumatra-Batam HVDC","grid","Planning and financing materials for high-voltage links between Sumatra, Java and Batam."],
+    ["Floating PV 425 MWp","floating-pv","Plant sizing, design and yield simulation for a large floating solar plant in Lampung."],
+    ["Investment Grade Audits","audit-work","On-site measurements and financial analysis that show agro-processors which energy savings are worth the investment."],
+    ["MR OLTC Field Service","transformer","Inspection, repair and retrofit of on-load tap changers, the moving part that keeps transformer voltage steady."],
+    ["Low-Emission Growth","policy","Policy and incentive advice for low-emission growth in Indonesia\u2019s energy and infrastructure sectors."]].map(function(k){
+    var r=all.filter(function(x){return x.p.t.indexOf(k[0])===0})[0];return r&&{p:r.p,team:r.team,d:k[2],img:'assets/media/slide-'+k[1]+'.webp'}}).filter(Boolean);
+  $('ss').innerHTML=sel.map(function(r,i){var p=r.p;
+    return '<article class="sl" role="group" aria-roledescription="slide" aria-label="'+(i+1)+' of '+sel.length+'"><img '+(i?'data-src':'loading="lazy" src')+'="'+r.img+'" alt="" width="1760" height="990"><div class="tx"><p class="mt">'+esc(p.loc)+', '+yrs(p)+'</p><h3>'+esc(p.t)+'</h3><p>'+esc(r.d)+'</p><button type="button" class="btn btn-o" data-i="'+i+'" aria-haspopup="dialog">View details</button></div></article>'}).join('');
+  $('bars').innerHTML=sel.map(function(r,i){return '<button type="button" aria-label="Project '+(i+1)+': '+esc(r.p.t).replace(/"/g,'&quot;')+'"><span><i></i></span></button>'}).join('');
+
+  // Autoplay follows the progress bar: when the bar fills, the next slide shows.
+  // It holds while the pointer or keyboard focus is on the slides, off screen, or a dialog is open.
+  var sld=$('sld'),sls=$('ss').children,brs=$('bars').children,cur=-1,holds={off:true};
+  function load(i){var m=sls[i].querySelector('img');if(m.dataset.src){m.src=m.dataset.src;m.removeAttribute('data-src')}}
+  function to(i){i=(i+sel.length)%sel.length;if(i===cur)return;cur=i;load(i);
+    [].forEach.call(sls,function(s,j){s.classList.toggle('on',j===i)});
+    [].forEach.call(brs,function(b,j){b.className=j<i?'done':j===i?'on':'';if(j===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')})}
+  function hold(k,v){holds[k]=v;sld.classList.toggle('hold',Object.keys(holds).some(function(x){return holds[x]}));if(k==='off'&&!v)load((cur+1)%sel.length)}
+  function still(v){sld.classList.toggle('still',v);$('pp').setAttribute('aria-label',v?'Play slides':'Pause slides')}
+  $('bars').addEventListener('animationend',function(){to(cur+1);load((cur+1)%sel.length)});
+  $('bars').addEventListener('click',function(e){var b=e.target.closest('button');if(b)to([].indexOf.call(brs,b))});
+  $('nx').onclick=function(){to(cur+1)};$('pv').onclick=function(){to(cur-1)};
+  $('pp').onclick=function(){still(!sld.classList.contains('still'))};
+  sld.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')hold('ptr',true)});sld.addEventListener('pointerleave',function(){hold('ptr',false)});
+  sld.addEventListener('focusin',function(e){hold('foc',e.target.matches(':focus-visible'))});sld.addEventListener('focusout',function(){hold('foc',false)});
+  sld.addEventListener('keydown',function(e){if(e.key==='ArrowRight')to(cur+1);else if(e.key==='ArrowLeft')to(cur-1)});
+  var x0=null;sld.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  sld.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>50)to(cur+(d<0?1:-1))});
+  new IntersectionObserver(function(e){hold('off',!e[e.length-1].isIntersecting)},{threshold:.3}).observe(sld);
+  to(0);hold('off',true);if(calm)still(true);
   var dlg=$('dlg');
   function row(k,v){return v?'<dt>'+k+'</dt><dd>'+esc(v)+'</dd>':''}
-  $('gr').addEventListener('click',function(ev){var b=ev.target.closest('.pj');if(!b)return;var r=sel[+b.getAttribute('data-i')],p=r.p;
+  $('ss').addEventListener('click',function(ev){var b=ev.target.closest('[data-i]');if(!b)return;var r=sel[+b.getAttribute('data-i')],p=r.p;
     dlg.innerHTML='<button class="cl" type="button" aria-label="Close project">&times;</button><div class="im"><img src="'+r.img+'" alt=""></div><div class="bd" tabindex="0"><span class="yr">'+yrs(p)+'</span><h2 id="dt">'+esc(p.t)+'</h2><dl>'
       +row('Client',p.client)+row('Location',p.loc)+row('Organisation',p.org)+row('Technology',(p.tech||[]).join(', '))+'</dl>'
       +'<h3>Scope of work</h3><ul class="sco">'+(p.scope||[p.d]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'
       +'<h3>Carried out by</h3><div class="tm">'+r.team.map(function(m){var e=EXPERTS[m[0]];return '<a href="expert.html?id='+m[0]+'"><i>'+face(e)+'</i><span><b>'+esc(e.short)+'</b>'+esc(m[1]||e.card)+'</span></a>'}).join('')+'</div></div>';
-    dlg.showModal();document.documentElement.style.overflow='hidden';dlg.scrollTop=0});
-  dlg.addEventListener('close',function(){document.documentElement.style.overflow=''});
+    hold('dlg',true);dlg.showModal();document.documentElement.style.overflow='hidden';dlg.scrollTop=0});
+  dlg.addEventListener('close',function(){hold('dlg',false);document.documentElement.style.overflow=''});
   dlg.addEventListener('click',function(ev){if(ev.target===dlg||ev.target.closest('.cl'))dlg.close()});
 })();
 </script>
