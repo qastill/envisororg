@@ -862,9 +862,66 @@ window.EXPERTS = {
       'International stakeholder coordination with MDBs, ministries and partners'
     ],
     tags: ['Transmission Planning', 'HVDC', 'ASEAN Power Grid', 'RUPTL', 'Renewable Integration', 'Virtual Power Plant', 'PowerFactory', 'ETAP']
+  },
+
+  as: {
+    name: 'Alexander Junior Yahya Simbolon, S.T.', short: 'Alexander J. Y. Simbolon', country: 'ID',
+    role: 'Transport & Logistics Expert', card: 'Transport & Logistics Expert',
+    brief: 'Transport network design, fleet and control-tower operations, and cutting empty trips and cost in distribution.',
+    img: 'avatar-simbolon.webp',
+    deg: 'S.T. Ocean Engineering (ITB)',
+    specialist: 'Transport Solution Design, Fleet & Control Tower Operations, and Distribution Efficiency',
+    headline: 'Solution Design and Project Implementation, ASSA Logistic (Triputra Group) · Former Control Tower Manager, Energy Mining Sector, DHL Supply Chain Indonesia',
+    credentials: [
+      { k: 'ASSA Logistic (Triputra Group)', v: 'Warehouse and transport solution design for 3PL and 4PL customers' },
+      { k: 'DHL Supply Chain Indonesia', v: 'Transport, warehousing and control tower management, 2021 - 2025' },
+      { k: 'Energy & mining transport', v: 'Led a 28-person control tower team' },
+      { k: 'PT Puninar Logistics', v: 'Transport Head, then Branch Manager' },
+      { k: 'S.T. - Ocean Engineering', v: 'Institut Teknologi Bandung' }
+    ],
+    specializations: [
+      { t: 'Transport Solution Design', d: 'Transport loss analysis and network redesign: crossdock or direct delivery, multidrop routes, backhaul shuttles, delivery consolidation across channels and volume allocation between vendors.', s: ['Loss analysis', 'Crossdock & direct delivery', 'Backhaul', 'Consolidation'] },
+      { t: 'Fleet & Control Tower Operations', d: 'Planning, tracing, proof of delivery and billing, fleet and driver management and safety run as one team, including nationwide transport for the energy and mining sector.', s: ['Control tower', 'Fleet management', 'Driver management', 'EHS'] },
+      { t: 'Logistics Data & Performance', d: 'Dashboards that show where trucks can be consolidated or return loaded, truck allocation by area matched to demand, and KPI and operating-cost control.', s: ['Power BI', 'KPI dashboards', 'Fleet allocation', 'Cost control'] },
+      { t: 'Warehousing & Implementation', d: 'Warehouse layout, picking flow and ABC analysis, and project implementation from cost, layout and process specification to go-live.', s: ['Layout design', 'ABC analysis', '3PL / 4PL', 'Go-live'] }
+    ],
+    summary: 'Transport and logistics specialist with more than eight years in Indonesian supply chains, from running fleets and drivers to designing the networks they serve. Currently designs warehouse and transport solutions at ASSA Logistic (Triputra Group). Previously held transport, warehousing and solution design roles at DHL Supply Chain Indonesia, most recently as Control Tower Manager for the energy and mining sector, and led general industry transport at PT Puninar Logistics.',
+    experience: [
+      { role: 'Solution Design and Project Implementation', org: 'ASSA Logistic (Triputra Group), Greater Jakarta', period: 'Dec 2025 - Present',
+        points: ['Designs end-to-end warehouse and transport solutions for enterprise 3PL and 4PL customers, turning operational requirements into cost, layout and process specifications', 'Leads project implementation, operational finance and data analytics', 'Warehouse and transport loss analysis for key accounts to find inefficiencies and savings', 'Solution partner for strategic accounts, including HM Sampoerna'] },
+      { role: 'Control Tower Manager, Energy Mining Sector', org: 'DHL Supply Chain Indonesia', period: 'Jun 2025 - Nov 2025',
+        points: ['Managed nationwide transport operations for SLB, supporting exploration and exploitation projects', 'Led a 28-person control tower team across planning, tracing, proof of delivery and billing, fleet and driver management, and safety', 'Initiated a Power BI dashboard and workflow to surface truck consolidation and backhaul opportunities', 'Designed dedicated-truck-by-area mapping matched to demand across Sumatra and Java'] },
+      { role: 'Operation Manager (Warehousing)', org: 'DHL Supply Chain Indonesia', period: 'Jul 2022 - May 2025',
+        points: ['Ran end-to-end warehouse operations for a retail customer', 'Redesigned layout, picking flow and pick faces, raising productivity by up to 20% and cutting fulfilment lead time by up to 50%', 'Streamlined the operating model, cutting store complaints by up to 50%'] },
+      { role: 'Transport Manager (Distribution)', org: 'DHL Supply Chain Indonesia', period: 'Jan 2022 - May 2025',
+        points: ['Responsible for service levels and financial performance across 9 transport and distribution projects', 'Managed daily distribution for on-time, in-full delivery', 'Led cost-saving initiatives with customers and company stakeholders'] },
+      { role: 'Value Creation Manager (Transport Solution Design)', org: 'DHL Supply Chain Indonesia', period: 'Mar 2021 - May 2025',
+        points: ['End-to-end transport loss analysis across customer accounts', 'Implemented crossdock and direct-delivery changes, multidrop, backhaul shuttles, cross-channel consolidation and vendor volume reallocation', 'Delivered annual savings equal to 3.2% of one customer\'s national transport spend'] },
+      { role: 'Branch Manager', org: 'PT Puninar Logistics, Greater Jakarta', period: 'Jan 2021 - Mar 2021',
+        points: ['Oversaw daily warehousing, transport and export-import operations, and set up new projects'] },
+      { role: 'Transport Head, General Industry', org: 'PT Puninar Logistics, Greater Jakarta', period: 'Apr 2018 - Dec 2020',
+        points: ['Developed the transport operating model from order intake to billing, supported by driver and fleet management systems', 'Maintained fleet and driver availability, safe driving practice and on-time delivery', 'Controlled operating costs and built the dashboard used to track KPIs'] },
+      { role: 'Marine / Structure Junior Engineer', org: 'PT Zekon Indonesia, Bandung', period: 'Oct 2017 - Mar 2018',
+        points: ['Tidal, current, wave and structural analysis for design development', 'Prepared bills of quantity and construction budget plans'] }
+    ],
+    education: [
+      { degree: 'Bachelor of Engineering (S.T.), Ocean Engineering', inst: 'Institut Teknologi Bandung · Faculty of Civil and Environmental Engineering · GPA 3.56/4.00', period: '2013 - 2017' }
+    ],
+    achievements: [
+      'President, North Sumatera Art Organization (UKSU), Institut Teknologi Bandung (2016 - 2017)'
+    ],
+    training: [],
+    projects: [],
+    skills: [
+      'Transport and warehouse solution design for 3PL and 4PL operations',
+      'Transport loss analysis, route and network optimisation, vendor negotiation',
+      'Control tower, fleet and driver management; EHS in delivery operations',
+      'Operational finance, data analytics and Power BI dashboards'
+    ],
+    tags: ['Transport', 'Logistics', 'Supply Chain', 'Fleet Management', 'Control Tower', 'Distribution', 'Warehousing', 'Power BI']
   }
 };
-window.EXPERT_ORDER = ['qh', 'da', 'fn', 'rm', 'dh', 'ca', 'ma', 'am', 'yg', 'ab', 'nz', 'pp', 'ea'];
+window.EXPERT_ORDER = ['qh', 'da', 'fn', 'rm', 'dh', 'ca', 'ma', 'am', 'yg', 'ab', 'nz', 'pp', 'ea', 'as'];
 
 // Projects shown on one expert's CV: their own, plus shared projects that name them in `team`.
 window.expertProjects = function (id) {
@@ -945,5 +1002,10 @@ ea:{photo:"assets/people/andaswara.webp",title:"Connecting islands, grids and co
 "Indonesia's best renewable resources are often an ocean away from the people who need the power. M. Elyan Andaswara plans the connections between them. At PLN Head Office, Elyan is a core member of the task teams for the Sumatra–Java HVDC interconnection and for the roadmap to bring 100 GW of solar power into the grid.",
 "Projects of this size have to convince more than engineers. Elyan prepares the studies behind them, from demand forecasts to reliability and cost, and then turns the findings into material for decision-makers and lenders. That has included feasibility analysis for the ADB-financed 500 kV backbone in Kalimantan, and financing material presented to Danantara and the IFC.",
 "The planning is grounded in operations. Elyan spent more than five years with PLN in Central Java, in protection systems, safety and network operation, and led a team that served over one million customers while outages fell by about 30 percent a year. A Gold Flag Award for zero accidents, from the Ministry of Manpower, dates from the same period.",
-"Elyan holds a master's with distinction from Curtin University and a degree from ITB, and has worked in Perth with Western Power on Project Encore, where homes with solar panels and batteries act together as a virtual power plant. For clients working on transmission, interconnection or renewable integration, Elyan brings the national view and the operator's experience together."]}
+"Elyan holds a master's with distinction from Curtin University and a degree from ITB, and has worked in Perth with Western Power on Project Encore, where homes with solar panels and batteries act together as a virtual power plant. For clients working on transmission, interconnection or renewable integration, Elyan brings the national view and the operator's experience together."]},
+as:{photo:"assets/people/simbolon.webp",title:"Making every truck trip count",story:[
+"A truck that drives home empty burns fuel and earns nothing. Alexander J. Y. Simbolon has spent more than eight years in transport and logistics, first running fleets and drivers, then redesigning the networks they serve so that fewer trips are wasted.",
+"At DHL Supply Chain Indonesia, Alexander compared crossdocks with direct delivery, combined loads across sales channels and set up shuttles that return loaded. For one customer, the changes saved 3.2 percent of its national transport spend each year. Alexander was also responsible for nine distribution projects and ran a warehouse where a new layout raised productivity by up to 20 percent.",
+"Energy came next. As Control Tower Manager for the energy and mining sector, Alexander led a team of 28 handling transport for exploration and exploitation projects across Indonesia, where demand changes quickly and safety standards are strict. Alexander also started a dashboard there to show which trucks could share a load, or carry one on the way back.",
+"Alexander studied ocean engineering at ITB and now designs warehouse and transport solutions at ASSA Logistic, part of Triputra Group. For companies that want to cut the cost and waste in how their goods move, Alexander brings the numbers and the experience of having run the operation."]}
 });
