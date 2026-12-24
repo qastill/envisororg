@@ -63,14 +63,8 @@ header.solid{background:var(--paper);color:var(--ink);height:72px;box-shadow:0 1
 .hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,21,48,.62),rgba(5,21,48,0) 62%)}
 .hero-h{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
 .hero-t{position:relative;z-index:1;width:100%;padding:0 max(var(--gut),calc((100% - var(--max))/2)) clamp(28px,5vh,56px);padding-top:110px}
-h1{font-size:clamp(40px,5.7vw,84px);font-weight:600;line-height:1.05;letter-spacing:-.03em;max-width:13ch;text-wrap:balance}
+h1{font-size:clamp(40px,5.7vw,84px);font-weight:600;line-height:1.05;letter-spacing:-.03em;max-width:15ch;text-wrap:balance}
 
-/* The two services, in the hero */
-.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.4vw,20px);margin-top:clamp(28px,4.5vh,48px)}
-.two article{background:rgba(5,21,48,.74);border-radius:14px;padding:clamp(20px,2vw,30px)}
-.two h2{font-size:clamp(29px,2.7vw,40px);font-weight:600}
-.two p{color:#E6EDF6;line-height:1.5;margin-top:8px;max-width:34em;text-wrap:pretty}
-.two .lnk:hover{color:var(--champagne)}
 
 h2{font-family:var(--font-d);font-size:clamp(38px,4.4vw,60px);font-weight:500;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
 .lnks{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:16px}
@@ -123,7 +117,6 @@ footer{margin:clamp(8px,1vw,16px) clamp(8px,1vw,16px) clamp(8px,1vw,16px);border
 @media(max-width:820px){
   .fdr .in{grid-template-columns:minmax(0,1fr)}.fdr figure{aspect-ratio:1/1}
   .ft{grid-template-columns:1fr 1fr}.ft>div:first-child{grid-column:1/-1}
-  .two{grid-template-columns:minmax(0,1fr)}
   header{height:72px}.logo img{height:40px}
 }
 @media(max-width:560px){
@@ -138,9 +131,10 @@ footer{margin:clamp(8px,1vw,16px) clamp(8px,1vw,16px) clamp(8px,1vw,16px);border
 <header id="hd">
   <a href="index.html" class="logo" aria-label="Envisor Consulting home"><img class="lg-w" src="assets/brand/envisor-logo-white.svg" alt="" width="121" height="46"><img class="lg-d" src="assets/brand/envisor-logo.svg" alt="" width="121" height="46"></a>
   <nav class="nav" aria-label="Main">
-    <a href="industries.html">Energy Audit</a>
     <a href="advisor.html">Expert Advisory</a>
-    <a href="portfolio.html">Projects</a>
+    <a href="industries.html">Energy Audit</a>
+    <a href="https://electraacademy.com" target="_blank" rel="noopener">Academy</a>
+    <a href="portfolio.html">Our Projects</a>
     <a class="btn btn-g" href="https://wa.me/6285121532407?text=Hello%20Envisor%2C%20I%27d%20like%20to%20discuss%20my%20electrical%20%2F%20energy%20needs." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Contact Us</a>
     <button class="ham" id="hm" aria-label="Open menu" aria-expanded="false" aria-controls="mn"><span></span><span></span></button>
   </nav>
@@ -150,11 +144,7 @@ footer{margin:clamp(8px,1vw,16px) clamp(8px,1vw,16px) clamp(8px,1vw,16px);border
   <section class="hero">
     <video class="bg" id="hv" poster="assets/media/hero.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
     <div class="hero-t">
-      <div class="hero-h"><h1>Energy Solutions</h1><button class="pz" id="pz" type="button" aria-label="Pause background video"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button></div>
-      <div class="two" id="services">
-        <article><h2>Energy Audit</h2><p>Measured audits for homes, plants and buildings: bills, power quality, power factor, harmonics and transformers.</p><div class="lnks"><a class="lnk" href="home.html">Homes</a><a class="lnk" href="industries.html">Industry</a></div></article>
-        <article><h2>Expert Advisory</h2><p>Everything beyond the audit: power systems, safety, regulation, ESG, carbon and CBAM, and training for your team.</p><div class="lnks"><a class="lnk" href="advisor.html">Meet the experts</a></div></article>
-      </div>
+      <div class="hero-h"><h1>Energy solutions, from your home to the grid.</h1><button class="pz" id="pz" type="button" aria-label="Pause background video"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button></div>
     </div>
   </section>
 
@@ -186,7 +176,7 @@ footer{margin:clamp(8px,1vw,16px) clamp(8px,1vw,16px) clamp(8px,1vw,16px);border
     <div class="ft">
       <div><img src="assets/brand/envisor-logo-white.svg" alt="Envisor Consulting" width="153" height="58"><p>Electrical and energy experts for homes, industry and the grid.</p></div>
       <div><h2>Explore</h2><ul>
-        <li><a href="home.html">Energy Audit: Homes</a></li><li><a href="industries.html">Energy Audit: Industry</a></li><li><a href="advisor.html">Expert Advisory</a></li><li><a href="portfolio.html">Projects</a></li><li><a href="https://electraacademy.com" target="_blank" rel="noopener">Electra Academy</a></li></ul></div>
+        <li><a href="home.html">Energy Audit: Homes</a></li><li><a href="industries.html">Energy Audit: Industry</a></li><li><a href="advisor.html">Expert Advisory</a></li><li><a href="portfolio.html">Projects</a></li><li><a href="https://electraacademy.com" target="_blank" rel="noopener">Electra Academy</a></li><li><a href="cbam.html">CBAM Calculators</a></li></ul></div>
       <div><h2>Contact</h2><ul>
         <li><a href="https://wa.me/6285121532407" target="_blank" rel="noopener">+62 851-2153-2407</a></li><li><a href="mailto:qashtalani.haramaini@envisor.org">qashtalani.haramaini@envisor.org</a></li></ul>
         <a class="btn btn-o" href="Envisor-Company-Profile.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Company Profile</a></div>
@@ -198,11 +188,10 @@ footer{margin:clamp(8px,1vw,16px) clamp(8px,1vw,16px) clamp(8px,1vw,16px);border
 
 <div class="mnav" id="mn" role="dialog" aria-modal="true" aria-label="Menu">
   <button class="mnav-x" id="mx" aria-label="Close menu">&times;</button>
-  <a href="home.html">Energy Audit: Homes</a>
-  <a href="industries.html">Energy Audit: Industry</a>
   <a href="advisor.html">Expert Advisory</a>
-  <a href="portfolio.html">Projects</a>
-  <a href="Envisor-Company-Profile.pdf" download>Company Profile</a>
+  <a href="industries.html">Energy Audit</a>
+  <a href="https://electraacademy.com" target="_blank" rel="noopener">Academy</a>
+  <a href="portfolio.html">Our Projects</a>
   <a href="https://wa.me/6285121532407" target="_blank" rel="noopener">WhatsApp Us</a>
 </div>
 <script src="experts.js"></script>
