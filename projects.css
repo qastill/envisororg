@@ -30,12 +30,6 @@
 /* Slideshow */
 .prj{color:#fff;background:var(--navy);padding:var(--sec) 0 0}
 .prj .hd{display:flex;align-items:flex-end;justify-content:space-between;gap:20px 48px;flex-wrap:wrap;padding:0 max(var(--gut),calc((100% - var(--max))/2));margin-bottom:clamp(20px,2.4vw,32px)}
-.chips{display:flex;gap:4px 26px;overflow-x:auto;scrollbar-width:none;padding:0 max(var(--gut),calc((100% - var(--max))/2))}
-.chips::-webkit-scrollbar{display:none}
-.chips button{flex-shrink:0;font:500 16px var(--font-b);color:#B9C7DA;background:none;border:0;border-bottom:2px solid transparent;padding:12px 0 14px;white-space:nowrap;cursor:pointer;transition:color .25s,border-color .25s}
-.chips small{font-size:13px;font-variant-numeric:tabular-nums;opacity:.75}
-.chips button:hover{color:#fff}.chips [aria-pressed=true]{color:#fff;border-color:var(--champagne)}
-.chips button:focus-visible{outline-offset:-3px}
 .sld{position:relative;height:min(84vh,840px);min-height:580px;overflow:hidden;touch-action:pan-y;background:var(--navy)}
 .vs video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s}
 .vs video.on{opacity:1}
