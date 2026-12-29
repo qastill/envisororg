@@ -237,6 +237,7 @@ footer{margin:clamp(8px,1vw,16px) clamp(8px,1vw,16px) clamp(8px,1vw,16px);border
   m.innerHTML='<section class="stg top"><div class="pt">'+(e.photo?'<img src="'+e.photo+'" alt="Portrait of '+esc(e.short)+'" width="1000" height="1100">':'<b aria-hidden="true">'+esc(e.ini)+'</b>')+'</div><div class="in"><div class="wt"><a class="bk" href="advisor.html"><span aria-hidden="true">&larr;</span> All experts</a><p class="fl">'+esc(e.role)+'</p><h1 class="nm">'+esc(e.short)+'</h1><p class="hl">'+esc(e.title)+'</p><p class="fr">'+from(e)+(e.pos?' <span aria-hidden="true">&middot;</span> '+esc(e.pos):'')+'</p><p class="act"><a class="btn btn-g" href="'+book+'" target="_blank" rel="noopener">Book a session</a><button class="btn btn-o" type="button" id="pr">Save as PDF</button></p></div></div></section>'
     +'<section class="ny"><div class="in"><div class="st">'+e.story.map(function(p){return '<p>'+esc(p)+'</p>'}).join('')+'</div><aside class="sd" aria-label="At a glance">'
       +side('Speciality','<p>'+esc(e.specialist)+'</p>')
+      +side('Certified by BNSP',e.bnsp?'<ul>'+e.bnsp.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ul>':'')
       +side('Education','<ul>'+e.education.map(function(d){return '<li>'+esc(d.degree)+(d.inst?'<small>'+esc(d.inst.split(' \u00b7 ')[0])+'</small>':'')+'</li>'}).join('')+'</ul>')
       +side('Languages',e.languages&&'<p>'+esc(e.languages.join(', '))+'</p>')
       +side('Links',e.links&&e.links.map(function(l){return '<p><a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.label)+'</a></p>'}).join(''))
