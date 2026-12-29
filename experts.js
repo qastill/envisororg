@@ -12,6 +12,7 @@ window.EXPERTS = {
       { k: 'M.T.', v: 'Electrical Engineering · Universitas Indonesia' },
       { k: 'S.T.', v: 'Electrical Engineering · Universitas Indonesia' },
       { k: 'Australia Awards', v: 'Waste to Energy · Griffith University' },
+      { k: 'BNSP certified', v: 'Energy Manager · Energy Auditor' },
       { k: '8+ Publications', v: 'IEEE · IOP · Elsevier' }
     ],
     specializations: [
@@ -23,7 +24,7 @@ window.EXPERTS = {
     img: 'avatar-qashtalani.webp',
     headline: 'Unit Manager, PLN · ENGIE (GDF SUEZ) alumnus · Australia Awards awardee · Founder, Electra Academy',
     links: [{ label: 'qashtalani-haramaini.com', url: 'https://qashtalani-haramaini.com' }],
-    summary: 'Power systems and energy professional with a career at PLN spanning key-account marketing, engineering, energy transactions and unit management, preceded by operations experience at ENGIE (GDF SUEZ). Doctorate and master\'s in electrical engineering from Universitas Indonesia, with waste-to-energy study at Griffith University under Australia Awards. Published researcher in smart metering, solar PV and load forecasting, and founder of Electra Academy.',
+    summary: 'Power systems and energy professional with a career at PLN spanning key-account marketing, engineering, energy transactions and unit management, preceded by operations experience at ENGIE (GDF SUEZ). Certified Energy Manager and Energy Auditor (BNSP). Doctorate and master\'s in electrical engineering from Universitas Indonesia, with waste-to-energy study at Griffith University under Australia Awards. Published researcher in smart metering, solar PV and load forecasting, and founder of Electra Academy.',
     experience: [
       { role: 'Unit Manager', org: 'PLN', period: '2021 – Present' },
       { role: 'Energy Transaction Supervisor', org: 'PLN', period: '2020 – 2021' },
@@ -38,6 +39,11 @@ window.EXPERTS = {
       { degree: 'Waste to Energy (Australia Awards)', inst: 'Griffith University, Australia', period: '' },
       { degree: 'S.T., Electrical Engineering', inst: 'Universitas Indonesia', period: '2012 – 2015' }
     ],
+    bnsp: ['Energy Manager', 'Energy Auditor'], // shown in the profile sidebar
+    certifications: [
+      'Certified Energy Manager (BNSP, Indonesian Professional Certification Authority)',
+      'Certified Energy Auditor (BNSP, Indonesian Professional Certification Authority)'
+    ],
     achievements: [
       'Best PLN Unit — Cash Recovery (2020)',
       'Best PLN Unit — Losses Reduction (2019)',
@@ -45,7 +51,7 @@ window.EXPERTS = {
       '8+ publications (IEEE / IOP / Elsevier) on smart metering, solar PV and load forecasting',
       'Speaker at international conferences in Kuala Lumpur, Bali, Istanbul and Nagoya'
     ],
-    tags: ['Power Systems', 'Distribution & Losses', 'Renewable Energy', 'Energy Policy', 'Data Analytics', 'Smart Grid', 'Energy Efficiency', 'Power Quality'],
+    tags: ['Power Systems', 'Distribution & Losses', 'Renewable Energy', 'Energy Policy', 'Energy Audits', 'Data Analytics', 'Smart Grid', 'Energy Efficiency', 'Power Quality'],
     projects: [
       {"t": "HDV Operational Behaviour Survey and National Truck Depot & Substation Mapping", "loc": "Indonesia", "y": "2026", "cat": "Grid, Metering & Analytics", "img": "hdv", "role": "Team Leader", "org": "Envisor", "client": "Institute for Essential Services Reform (IESR)", "tech": ["Heavy-duty vehicles", "Truck telematics", "Depot charging", "GIS mapping"], "scope": ["Survey of how heavy-duty trucks operate in practice, across several freight use cases.", "National mapping of truck depots against the grid substations that could supply them.", "Assessment of depot charging needs and grid readiness for truck electrification."], "team": [["qh", "Team Leader"], ["rm", "Deputy Team Leader"]]},
       {"t": "Diesel-to-Renewables Pre-Feasibility Study, Sabu Raijua", "loc": "Sabu Raijua, East Nusa Tenggara, Indonesia", "y": "2026-2027 (ongoing)", "cat": "Hybrid & BESS", "img": "sabu", "role": "Team Leader, Power Systems & Energy Economics", "org": "CV Trafohaus Service (Envisor)", "client": "Institute for Essential Services Reform (IESR)", "tech": ["Solar PV", "BESS", "Diesel hybrid", "Island grids"], "scope": ["Baseline of the island power system and electricity demand projections.", "Solar resource and site screening, with solar PV and battery configuration options.", "Grid integration, economic, financial and business-model analysis.", "Stakeholder consultation, recommendations and an implementation roadmap."], "team": [["qh", "Team Leader, Power Systems & Energy Economics"], ["ca", "Deputy Team Leader, Solar PV, BESS & Hybrid Systems"], ["rm", "Project Manager, Electrical Equipment & Field Work"]]},
@@ -942,7 +948,7 @@ qh:{photo:"assets/people/qashtalani.webp",title:"Making every kilowatt-hour coun
 "Ask Dr. Qashtalani Haramaini where the energy goes, and the answer usually starts with a meter. In a career at PLN that has moved through key accounts, engineering, energy transactions and unit management, the question has stayed the same: how much electricity leaves the network, how much is paid for, and what happens to the rest. The units answered it well. They were named best at PLN for loss reduction in 2019 and for cash recovery in 2020.",
 "Behind the field work is a researcher. Qashtalani holds a doctorate and a master's in electrical engineering from Universitas Indonesia, studied waste to energy at Griffith University through Australia Awards, and has more than eight publications with IEEE, IOP and Elsevier on smart metering, solar PV and load forecasting. That work has been presented at conferences in Kuala Lumpur, Bali, Istanbul and Nagoya.",
 "As Founder and Managing Partner of Envisor, Qashtalani now leads the firm's studies with the Institute for Essential Services Reform: replacing diesel with renewables on the islands of Sabu Raijua and Rote Ndao, and mapping the depots and substations that electric trucks will depend on.",
-"Clients get someone who has run a utility unit, worked in operations at ENGIE and defended a doctorate, and who can explain a technical finding to the people who have to act on it. The same instinct for teaching led to Electra Academy, which Qashtalani founded to pass practical electrical knowledge on."]},
+"Clients get an energy manager and energy auditor certified by BNSP, Indonesia's national professional certification authority: someone who has run a utility unit, worked in operations at ENGIE and defended a doctorate, and who can explain a technical finding to the people who have to act on it. The same instinct for teaching led to Electra Academy, which Qashtalani founded to pass practical electrical knowledge on."]},
 rm:{photo:"assets/people/rizky.webp",title:"Keeping power transformers in service",story:[
 "A power transformer can run for decades, provided someone understands the one part of it that keeps moving. M. Rizky Maulanda has built a career around that part, the on-load tap changer, and has spent more than nine years with transformers from the factory test bay to the customer's substation.",
 "It began in quality control at Sintra Power, running high-voltage tests from factory acceptance to site acceptance with the customer watching. Five years at Reinhausen followed, as a field service engineer and the main technical contact for customers in Indonesia, Malaysia, Australia and Taiwan. Rizky inspected, repaired, retrofitted and modified tap changers across that territory, and qualified three times at the manufacturer's home in Regensburg, Germany.",
