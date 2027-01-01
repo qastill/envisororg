@@ -925,9 +925,65 @@ window.EXPERTS = {
       'Operational finance, data analytics and Power BI dashboards'
     ],
     tags: ['Transport', 'Logistics', 'Supply Chain', 'Fleet Management', 'Control Tower', 'Distribution', 'Warehousing', 'Power BI']
+  },
+
+  aa: {
+    name: 'Alefya Abrar, S.T., M.Eng.', short: 'Alefya Abrar', country: 'ID',
+    role: 'Environmental Permitting Specialist', card: 'Environmental Permitting Specialist',
+    brief: 'AMDAL, UKL-UPL and environmental approvals for transmission lines, substations and hydropower.',
+    img: 'avatar-alefya.webp',
+    deg: 'M.Eng. Environmental Systems Engineering (UGM) · S.T. Civil Engineering (USU)',
+    specialist: 'AMDAL, UKL-UPL & Environmental Approvals for Power Infrastructure',
+    headline: 'Assistant Manager, PT PLN (Persero) UIP Sumbagut · 10 years in environmental roles for power infrastructure',
+    bnsp: ['Responsible Person for Air Pollution Control'],
+    credentials: [
+      { k: 'PT PLN (Persero)', v: '13+ years, 10 of them in environmental roles' },
+      { k: 'BNSP certified', v: 'Responsible Person for Air Pollution Control' },
+      { k: 'AMDAL & ESIA', v: 'Fundamentals course · PSLH Universitas Gadjah Mada' },
+      { k: 'ISO 14001:2015', v: 'Integrated management system internal auditor training' },
+      { k: 'M.Eng.', v: 'Environmental Systems Engineering · Universitas Gadjah Mada' },
+      { k: 'S.T.', v: 'Civil Engineering · Universitas Sumatera Utara' }
+    ],
+    specializations: [
+      { t: 'AMDAL & UKL-UPL', d: 'Environmental impact assessments and management plans for transmission lines and substations, followed from project data through to approval on behalf of the project owner.', s: ['AMDAL', 'UKL-UPL', 'RKL-RPL', 'Project owner oversight'] },
+      { t: 'Environmental Approval Updates', d: 'Updating existing approvals under Government Regulation 22/2021 for transmission and hydropower projects, including technical details for hazardous waste storage.', s: ['GR 22/2021', 'Hazardous waste storage', 'DELH & DPLH'] },
+      { t: 'Environmental Management Systems', d: 'Setting up environmental management in a power construction office, with internal auditor training that covers ISO 14001:2015.', s: ['ISO 14001:2015', 'Internal audit', 'Air pollution control'] },
+      { t: 'Routes, Land & Site Engineering', d: 'A civil engineering background with training in transmission line route survey and land acquisition, where many permitting questions begin.', s: ['Route survey', 'Land acquisition', 'Civil engineering'] }
+    ],
+    summary: 'Environmental professional with more than 13 years at PT PLN (Persero), Indonesia\'s state electricity company, including 10 years in dedicated environmental positions in power infrastructure development. Has represented the project owner on AMDAL, UKL-UPL and environmental approvals for transmission lines, substations and hydropower plants in Aceh and North Sumatra. Holds a Master of Engineering in Environmental Systems Engineering and a civil engineering degree.',
+    experience: [
+      { role: 'Assistant Manager, Engineering Administration', org: 'PT PLN (Persero), UIP Sumbagut (Northern Sumatra)', period: 'May 2026 - Present',
+        points: ['Engineering administration, Construction Operations II'] },
+      { role: 'Assistant Manager, Environment', org: 'PT PLN (Persero), UIP Sumbagut', period: 'Oct 2020 - Apr 2026',
+        points: ['Managed AMDAL, UKL-UPL and environmental approval updates under GR 22/2021', 'Oversaw the new AMDAL for the 275 kV Pangkalan Susu - Arun line and substations, prepared with consultants (approved 2023)', 'Updated approvals for the Peusangan 1 & 2 and Asahan-3 (2x87 MW) hydropower plants (2024)', 'Updated approvals for the 275 kV Lhokseumawe - Sigli - Ulee Kareng, 150 kV Subulussalam - Singkil and 150 kV Nagan Raya - Blangpidie lines (2023 - 2025)', 'In charge of environmental documents (DELH and DPLH) for a head office and two warehouses in Medan (2023)', 'Initiated the office\'s first environmental management system (2025)'] },
+      { role: 'Supervisor, Project Management Information', org: 'PT PLN (Persero), UIP Sumbagut, Aceh Network Project', period: 'Oct 2018 - Sep 2020',
+        points: ['Supervised the project information system section'] },
+      { role: 'Assistant Engineer, Civil Engineering', org: 'PT PLN (Persero), UIP Sumbagut, Aceh Network Project', period: 'Nov 2017 - Sep 2018' },
+      { role: 'Assistant Engineer, Environment', org: 'PT PLN (Persero), including Development Unit II', period: 'May 2013 - Oct 2017',
+        points: ['Project owner\'s representative for 11 AMDAL and UKL-UPL approvals for 150 kV and 275 kV transmission lines and substations in Aceh and North Sumatra (2015 - 2017)'] },
+      { role: 'Assistant Engineer, Civil Engineering', org: 'PT PLN (Persero), Sumatra Network Development Unit I', period: 'Apr 2013 - May 2013' }
+    ],
+    education: [
+      { degree: 'Master of Engineering (M.Eng.), Environmental Systems Engineering', inst: 'Universitas Gadjah Mada', period: '2023 - 2025' },
+      { degree: 'Bachelor of Engineering (S.T.), Civil Engineering', inst: 'Universitas Sumatera Utara', period: '2007 - 2012' }
+    ],
+    certifications: ['Responsible Person for Air Pollution Control (BNSP, through LSP Lingkungan Hidup Envirotama), valid to September 2028'],
+    training: [
+      'Fundamentals of AMDAL and ESIA, Center for Environmental Studies (PSLH), Universitas Gadjah Mada (2022)',
+      'Integrated Management System Internal Auditor, PT Surveyor Indonesia (2025)',
+      'Internal Audit of Environmental Management Systems, PLN (2026)',
+      'FIDIC-based Contracts, PLN (2020)',
+      'Environmental Permitting Process at PT PLN, Media Edutama Indonesia (2017, 2019)',
+      'Transmission Line (SUTT/SUTET) Route Survey, PLN (2015)',
+      'Land Acquisition, PLN (2013)'
+    ],
+    languages: ['Indonesian (native)', 'English (fluent)'],
+    tags: ['AMDAL', 'UKL-UPL', 'Environmental Approval', 'GR 22/2021', 'ISO 14001', 'Air Pollution Control', 'Transmission Lines', 'Hydropower', 'Route Survey', 'Land Acquisition'],
+    projects: []
   }
 };
-window.EXPERT_ORDER = ['qh', 'da', 'fn', 'rm', 'dh', 'ca', 'ma', 'am', 'yg', 'ab', 'nz', 'pp', 'ea', 'as'];
+
+window.EXPERT_ORDER = ['qh', 'da', 'fn', 'rm', 'dh', 'ca', 'ma', 'am', 'yg', 'ab', 'nz', 'pp', 'ea', 'as', 'aa'];
 
 // Projects shown on one expert's CV: their own, plus shared projects that name them in `team`.
 window.expertProjects = function (id) {
@@ -1013,5 +1069,10 @@ as:{photo:"assets/people/simbolon.webp",title:"Making every truck trip count",st
 "A truck that drives home empty burns fuel and earns nothing. Alexander J. Y. Simbolon has spent more than eight years in transport and logistics, first running fleets and drivers, then redesigning the networks they serve so that fewer trips are wasted.",
 "At DHL Supply Chain Indonesia, Alexander compared crossdocks with direct delivery, combined loads across sales channels and set up shuttles that return loaded. For one customer, the changes saved 3.2 percent of its national transport spend each year. Alexander was also responsible for nine distribution projects and ran a warehouse where a new layout raised productivity by up to 20 percent.",
 "Energy came next. As Control Tower Manager for the energy and mining sector, Alexander led a team of 28 handling transport for exploration and exploitation projects across Indonesia, where demand changes quickly and safety standards are strict. Alexander also started a dashboard there to show which trucks could share a load, or carry one on the way back.",
-"Alexander studied ocean engineering at ITB and now designs warehouse and transport solutions at ASSA Logistic, part of Triputra Group. For companies that want to cut the cost and waste in how their goods move, Alexander brings the numbers and the experience of having run the operation."]}
+"Alexander studied ocean engineering at ITB and now designs warehouse and transport solutions at ASSA Logistic, part of Triputra Group. For companies that want to cut the cost and waste in how their goods move, Alexander brings the numbers and the experience of having run the operation."]},
+aa:{photo:"assets/people/alefya.webp",title:"Getting power projects approved",story:[
+"A transmission line can be designed, funded and ready to build, and still wait for its environmental approval. Alefya Abrar has spent ten years on that step. At PLN, Indonesia's state electricity company, Alefya represented the project owner on the environmental documents behind power lines, substations and hydropower plants in Aceh and North Sumatra.",
+"The work began in 2013. Between 2015 and 2017 Alefya saw 11 transmission projects through to approval, supplying the data and overseeing the consultants who prepared the studies. Later, as Assistant Manager for Environment, Alefya oversaw a new impact assessment for the 275 kV line from Pangkalan Susu to Arun, and updates for the Asahan-3 and Peusangan hydropower plants under the 2021 environmental regulation.",
+"Alefya also looked beyond single permits, and in 2025 initiated the office's first environmental management system. A master's in environmental systems engineering from Universitas Gadjah Mada came the same year, along with BNSP certification in air pollution control.",
+"For developers and asset owners, Alefya can say which environmental document a project needs, what the study has to cover and how to update an approval when the design changes. A civil engineering degree and training in route survey and land acquisition help Alefya raise those questions while the route can still be moved."]}
 });
